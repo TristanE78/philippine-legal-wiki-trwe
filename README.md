@@ -38,6 +38,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1078 | [Co-ownership before partition](03-civil-law/civil-code/book-3-title-04-succession/art-1078.md) |
 | Civil Code, Article 1141 | [Prescription of Real Actions Over Immovables](03-civil-law/civil-code/book-3-title-05-prescription/art-1141.md) |
 | Civil Code, Article 1144 | [Actions Prescribing in Ten Years](03-civil-law/civil-code/book-3-title-05-prescription/art-1144.md) |
+| Civil Code, Article 1145 | [Actions upon Oral Contracts and Quasi-Contracts](03-civil-law/civil-code/book-3-title-05-prescription/art-1145.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
