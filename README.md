@@ -42,6 +42,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1145 | [Actions upon Oral Contracts and Quasi-Contracts](03-civil-law/civil-code/book-3-title-05-prescription/art-1145.md) |
 | Civil Code, Article 1159 | [Contractual Obligations](03-civil-law/civil-code/book-4-title-01-obligations/art-1159.md) |
 | Civil Code, Article 1169 | [Delay or Default (Mora)](03-civil-law/civil-code/book-4-title-01-obligations/art-1169.md) |
+| Civil Code, Article 1171 | [Responsibility arising from fraud](03-civil-law/civil-code/book-4-title-01-obligations/art-1171.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
