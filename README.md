@@ -36,6 +36,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 712 | [Modes of Acquiring Ownership](03-civil-law/civil-code/book-3-general-provisions/art-0712.md) |
 | Civil Code, Article 774 | [Definition of Succession](03-civil-law/civil-code/book-3-title-04-succession/art-0774.md) |
 | Civil Code, Article 1078 | [Co-ownership before partition](03-civil-law/civil-code/book-3-title-04-succession/art-1078.md) |
+| Civil Code, Article 1118 | [Character of possession for prescription](03-civil-law/civil-code/book-3-title-05-prescription/art-1118.md) |
 | Civil Code, Article 1141 | [Prescription of Real Actions Over Immovables](03-civil-law/civil-code/book-3-title-05-prescription/art-1141.md) |
 | Civil Code, Article 1144 | [Actions Prescribing in Ten Years](03-civil-law/civil-code/book-3-title-05-prescription/art-1144.md) |
 | Civil Code, Article 1145 | [Actions upon Oral Contracts and Quasi-Contracts](03-civil-law/civil-code/book-3-title-05-prescription/art-1145.md) |
