@@ -44,6 +44,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1169 | [Delay or Default (Mora)](03-civil-law/civil-code/book-4-title-01-obligations/art-1169.md) |
 | Civil Code, Article 1170 | [Liability for Damages for Breach of Obligations](03-civil-law/civil-code/book-4-title-01-obligations/art-1170.md) |
 | Civil Code, Article 1171 | [Responsibility arising from fraud](03-civil-law/civil-code/book-4-title-01-obligations/art-1171.md) |
+| Civil Code, Article 1293 | [Novation by Substitution of Debtor](03-civil-law/civil-code/book-4-title-01-obligations/art-1293.md) |
 | Civil Code, Article 1305 | [Definition of a Contract](03-civil-law/civil-code/book-4-title-02-contracts/art-1305.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
