@@ -50,6 +50,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1308 | [Mutuality of Contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1308.md) |
 | Civil Code, Article 1311 | [Relativity of Contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1311.md) |
 | Civil Code, Article 1315 | [Perfection of Contracts by Mere Consent](03-civil-law/civil-code/book-4-title-02-contracts/art-1315.md) |
+| Civil Code, Article 1318 | [Essential Requisites of Contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1318.md) |
 | Civil Code, Article 1319 | [Offer and Acceptance](03-civil-law/civil-code/book-4-title-02-contracts/art-1319.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
