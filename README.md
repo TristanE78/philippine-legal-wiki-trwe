@@ -55,6 +55,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1319 | [Offer and Acceptance](03-civil-law/civil-code/book-4-title-02-contracts/art-1319.md) |
 | Civil Code, Article 1345 | [Simulation of contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1345.md) |
 | Civil Code, Article 1346 | [Effects of simulation](03-civil-law/civil-code/book-4-title-02-contracts/art-1346.md) |
+| Civil Code, Article 1358 | [Form of contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1358.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
