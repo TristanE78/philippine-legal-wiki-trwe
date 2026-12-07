@@ -77,6 +77,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1736 | [Duration of the Common Carrier's Extraordinary Responsibility](03-civil-law/civil-code/book-4-title-08-lease/art-1736.md) |
 | Civil Code, Article 1756 | [Presumption of Fault or Negligence in Passenger Death or Injury](03-civil-law/civil-code/book-4-title-08-lease/art-1756.md) |
 | Civil Code, Article 1759 | [Passenger Death or Injury Caused by Carrier Employees](03-civil-law/civil-code/book-4-title-08-lease/art-1759.md) |
+| Civil Code, Article 1767 | [Contract of Partnership](03-civil-law/civil-code/book-4-title-09-partnership/art-1767.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
