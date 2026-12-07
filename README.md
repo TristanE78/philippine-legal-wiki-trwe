@@ -71,6 +71,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1479 | [Reciprocal Promises and Options](03-civil-law/civil-code/book-4-title-06-sales/art-1479.md) |
 | Civil Code, Article 1602 | [Presumption of Equitable Mortgage](03-civil-law/civil-code/book-4-title-06-sales/art-1602.md) |
 | Civil Code, Article 1620 | [Legal Redemption by Co-owners](03-civil-law/civil-code/book-4-title-06-sales/art-1620.md) |
+| Civil Code, Article 1732 | [Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1732.md) |
 | Civil Code, Article 1733 | [Extraordinary Diligence of Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1733.md) |
 | Civil Code, Article 1735 | [Presumption of Fault or Negligence of Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1735.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
