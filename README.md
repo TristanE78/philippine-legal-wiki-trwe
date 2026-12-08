@@ -70,6 +70,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1475 | [Perfection of the Contract of Sale](03-civil-law/civil-code/book-4-title-06-sales/art-1475.md) |
 | Civil Code, Article 1479 | [Reciprocal Promises and Options](03-civil-law/civil-code/book-4-title-06-sales/art-1479.md) |
 | Civil Code, Article 1602 | [Presumption of Equitable Mortgage](03-civil-law/civil-code/book-4-title-06-sales/art-1602.md) |
+| Civil Code, Article 1616 | [Price and expenses of conventional redemption](03-civil-law/civil-code/book-4-title-06-sales/art-1616.md) |
 | Civil Code, Article 1620 | [Legal Redemption by Co-owners](03-civil-law/civil-code/book-4-title-06-sales/art-1620.md) |
 | Civil Code, Article 1732 | [Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1732.md) |
 | Civil Code, Article 1733 | [Extraordinary Diligence of Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1733.md) |
