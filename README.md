@@ -72,6 +72,7 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1602 | [Presumption of Equitable Mortgage](03-civil-law/civil-code/book-4-title-06-sales/art-1602.md) |
 | Civil Code, Article 1616 | [Price and expenses of conventional redemption](03-civil-law/civil-code/book-4-title-06-sales/art-1616.md) |
 | Civil Code, Article 1620 | [Legal Redemption by Co-owners](03-civil-law/civil-code/book-4-title-06-sales/art-1620.md) |
+| Civil Code, Article 1643 | [Lease of things](03-civil-law/civil-code/book-4-title-08-lease/art-1643.md) |
 | Civil Code, Article 1732 | [Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1732.md) |
 | Civil Code, Article 1733 | [Extraordinary Diligence of Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1733.md) |
 | Civil Code, Article 1735 | [Presumption of Fault or Negligence of Common Carriers](03-civil-law/civil-code/book-4-title-08-lease/art-1735.md) |
