@@ -103,5 +103,6 @@ The pages are study aids. They are not legal advice.
 | Revised Penal Code, Article 148 | [Direct assault](06-criminal-law/revised-penal-code/book-2-title-03-crimes-against-public-order/art-148.md) |
 | Revised Penal Code, Article 248 | [Murder](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-248.md) |
 | Revised Penal Code, Article 266-A | [Rape](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-266a.md) |
+| Revised Penal Code, Article 315 | [Swindling (Estafa)](06-criminal-law/revised-penal-code/book-2-title-10-crimes-against-property/art-315.md) |
 | Revised Penal Code, Article 353 | [Definition of libel](06-criminal-law/revised-penal-code/book-2-title-13-crimes-against-honor/art-353.md) |
 | RA 10175, Section 4 | [Cybercrime offenses and cyberlibel](06-criminal-law/cybercrime-prevention-act-of-2012-ra-10175/chapter-02-punishable-acts/sec-04.md) |
