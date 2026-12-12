@@ -44,8 +44,8 @@ The pages are study aids. They are not legal advice.
 | Civil Code, Article 1169 | [Delay or Default (Mora)](03-civil-law/civil-code/book-4-title-01-obligations/art-1169.md) |
 | Civil Code, Article 1170 | [Liability for Damages for Breach of Obligations](03-civil-law/civil-code/book-4-title-01-obligations/art-1170.md) |
 | Civil Code, Article 1171 | [Responsibility arising from fraud](03-civil-law/civil-code/book-4-title-01-obligations/art-1171.md) |
-| Civil Code, Article 1293 | [Novation by Substitution of Debtor](03-civil-law/civil-code/book-4-title-01-obligations/art-1293.md) |
 | Civil Code, Article 1291 | [Modes of novation](03-civil-law/civil-code/book-4-title-01-obligations/art-1291.md) |
+| Civil Code, Article 1293 | [Novation by Substitution of Debtor](03-civil-law/civil-code/book-4-title-01-obligations/art-1293.md) |
 | Civil Code, Article 1305 | [Definition of a Contract](03-civil-law/civil-code/book-4-title-02-contracts/art-1305.md) |
 | Civil Code, Article 1306 | [Autonomy of Contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1306.md) |
 | Civil Code, Article 1308 | [Mutuality of Contracts](03-civil-law/civil-code/book-4-title-02-contracts/art-1308.md) |
