@@ -14,6 +14,7 @@ The pages are study aids. They are not legal advice.
 | 1987 Constitution, Article III, Section 2 | [Searches, Seizures and Warrants](01-political-law/1987-constitution/article-03-bill-of-rights/sec-02.md) |
 | 1987 Constitution, Article III, Section 3 | [Privacy of Communication and Correspondence](01-political-law/1987-constitution/article-03-bill-of-rights/sec-03.md) |
 | 1987 Constitution, Article III, Section 4 | [Freedom of Speech, Expression, Press and Assembly](01-political-law/1987-constitution/article-03-bill-of-rights/sec-04.md) |
+| 1987 Constitution, Article III, Section 7 | [Right to Information on Matters of Public Concern](01-political-law/1987-constitution/article-03-bill-of-rights/sec-07.md) |
 | Civil Code, Article 2 | [Publication and effectivity of laws](03-civil-law/civil-code/preliminary-title/art-0002.md) |
 | Civil Code, Article 3 | [Ignorance of the law](03-civil-law/civil-code/preliminary-title/art-0003.md) |
 | Civil Code, Article 4 | [Non-retroactivity of laws](03-civil-law/civil-code/preliminary-title/art-0004.md) |
