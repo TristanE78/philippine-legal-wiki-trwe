@@ -6,6 +6,8 @@ Each page explains one provision and quotes the Supreme Court majority with a li
 
 The pages are study aids. They are not legal advice.
 
+For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.com).
+
 ## Pages
 
 | Provision | Page |
