@@ -26,6 +26,7 @@ The pages are study aids. They are not legal advice.
 | 1987 Constitution, Article IV, Section 3 | [Loss and reacquisition of citizenship](01-political-law/1987-constitution/article-04-citizenship/sec-03.md) |
 | 1987 Constitution, Article IV, Section 4 | [Citizenship after marriage to an alien](01-political-law/1987-constitution/article-04-citizenship/sec-04.md) |
 | 1987 Constitution, Article V, Section 1 | [Suffrage and voter qualifications](01-political-law/1987-constitution/article-05-suffrage/sec-01.md) |
+| 1987 Constitution, Article VI, Section 24 | [Bills originating in the House of Representatives](01-political-law/1987-constitution/article-06-the-legislative-department/sec-24.md) |
 | Civil Code, Article 2 | [Publication and effectivity of laws](03-civil-law/civil-code/preliminary-title/art-0002.md) |
 | Civil Code, Article 3 | [Ignorance of the law](03-civil-law/civil-code/preliminary-title/art-0003.md) |
 | Civil Code, Article 4 | [Non-retroactivity of laws](03-civil-law/civil-code/preliminary-title/art-0004.md) |
