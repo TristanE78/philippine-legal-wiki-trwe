@@ -28,6 +28,7 @@ The pages are study aids. They are not legal advice.
 | 1987 Constitution, Article V, Section 1 | [Suffrage and voter qualifications](01-political-law/1987-constitution/article-05-suffrage/sec-01.md) |
 | 1987 Constitution, Article VI, Section 24 | [Bills originating in the House of Representatives](01-political-law/1987-constitution/article-06-the-legislative-department/sec-24.md) |
 | 1987 Constitution, Article VI, Section 25 | [Constitutional rules on appropriations](01-political-law/1987-constitution/article-06-the-legislative-department/sec-25.md) |
+| 1987 Constitution, Article VI, Section 26 | [Requirements for passing bills](01-political-law/1987-constitution/article-06-the-legislative-department/sec-26.md) |
 | Civil Code, Article 2 | [Publication and effectivity of laws](03-civil-law/civil-code/preliminary-title/art-0002.md) |
 | Civil Code, Article 3 | [Ignorance of the law](03-civil-law/civil-code/preliminary-title/art-0003.md) |
 | Civil Code, Article 4 | [Non-retroactivity of laws](03-civil-law/civil-code/preliminary-title/art-0004.md) |
