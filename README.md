@@ -20,6 +20,7 @@ The pages are study aids. They are not legal advice.
 | 1987 Constitution, Article III, Section 9 | [Eminent Domain and Just Compensation](01-political-law/1987-constitution/article-03-bill-of-rights/sec-09.md) |
 | 1987 Constitution, Article II, Section 6 | [Separation of Church and State](01-political-law/1987-constitution/article-02-declaration-of-principles-and-state-policies/sec-06.md) |
 | 1987 Constitution, Article III, Section 14 | [Rights of the accused](01-political-law/1987-constitution/article-03-bill-of-rights/sec-14.md) |
+| 1987 Constitution, Article III, Section 15 | [Suspension of the privilege of the writ of habeas corpus](01-political-law/1987-constitution/article-03-bill-of-rights/sec-15.md) |
 | 1987 Constitution, Article IV, Section 1 | [Citizens of the Philippines](01-political-law/1987-constitution/article-04-citizenship/sec-01.md) |
 | 1987 Constitution, Article IV, Section 2 | [Natural-born citizens](01-political-law/1987-constitution/article-04-citizenship/sec-02.md) |
 | 1987 Constitution, Article IV, Section 3 | [Loss and reacquisition of citizenship](01-political-law/1987-constitution/article-04-citizenship/sec-03.md) |
