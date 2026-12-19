@@ -103,6 +103,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Civil Code, Article 1767 | [Contract of Partnership](03-civil-law/civil-code/book-4-title-09-partnership/art-1767.md) |
 | Civil Code, Article 1869 | [Express and Implied Agency](03-civil-law/civil-code/book-4-title-10-agency/art-1869.md) |
 | Civil Code, Article 1874 | [Written Authority for Sale of Land Through an Agent](03-civil-law/civil-code/book-4-title-10-agency/art-1874.md) |
+| Civil Code, Article 1919 | [Extinguishment of Agency](03-civil-law/civil-code/book-4-title-10-agency/art-1919.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
