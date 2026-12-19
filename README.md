@@ -106,6 +106,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Civil Code, Article 1878 | [Special Powers of Attorney](03-civil-law/civil-code/book-4-title-10-agency/art-1878.md) |
 | Civil Code, Article 1919 | [Extinguishment of Agency](03-civil-law/civil-code/book-4-title-10-agency/art-1919.md) |
 | Civil Code, Article 1934 | [Promise to Lend and Perfection by Delivery](03-civil-law/civil-code/book-4-title-11-loan/art-1934.md) |
+| Civil Code, Article 2035 | [Questions Not Subject to Compromise](03-civil-law/civil-code/book-4-title-14-compromises-and-arbitrations/art-2035.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
