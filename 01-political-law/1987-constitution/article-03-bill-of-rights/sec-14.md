@@ -324,10 +324,10 @@ sources:
     citation: "Dela Cruz v. People, G.R. No. 266371 [Formerly UDK No. 17775] (August 13, 2025)"
     resource: "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140"
     local: "cases/2025/Aug/G.R. No. 266371 [Formerly UDK No. 17775], August 13, 2025.txt"
-    lines: "1-64; 66-81; 83-158; 440-543"
-    majority_end: 543
+    lines: "1-81; 83-158; 440-518"
+    majority_end: 518
     separate_opinions_start: null
-    sha256: "c09063976e051bcca589c60717edf9536ebd26684cee9288d6a8bfad08fd4133"
+    sha256: "32fd73569e102666bfa1695686f776b122990996913ccf94e41c4d8841296338"
     check: pass
   - id: "people-v-hernandez-2006"
     kind: case
@@ -505,6 +505,22 @@ sources:
     separate_opinions_start: null
     sha256: "78b5cf348811ecded2fbb4a6f2afdaf9cc13dac965caff4c9deeb2d8a2f8f41f"
     check: pass
+  - id: "rules-criminal-procedure-2000"
+    kind: "statute"
+    title: "Revised Rules of Criminal Procedure"
+    resource: "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/369"
+    local: "laws/Rules of Court/From Supreme Court/REVISED RULES OF CRIMINAL PROCEDURE, December 01, 2000.txt"
+    lines: "250-277; 283-285"
+    sha256: "29bf7d3c51b6fb4a15b8679d5e74cb2a17c7b606a378bb0d8b93169fa607a803"
+    check: pass
+  - id: "speedy-trial-act-1998"
+    kind: "statute"
+    title: "Republic Act No. 8493 (Speedy Trial Act of 1998)"
+    resource: "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4634"
+    local: "laws/Republic Acts/1998/Feb/Republic Act No. 8493, February 12, 1998.txt"
+    lines: "44-46; 52"
+    sha256: "08855f0b3a23bd466310049491c0fa4de48e07ef74a52debbb625b83042a5aec"
+    check: pass
 ---
 
 > SECTION 14. (1) No person shall be held to answer for a criminal offense without due process of law.
@@ -569,284 +585,286 @@ Article III, Section 14(2) guarantees the accused a speedy, impartial and public
 
 The Supreme Court evaluates Section 14(2) speedy trial claims through a four-factor balancing test rather than mere mathematical counting, weighing the length of delay, the reasons for delay, the accused's assertion of the right and prejudice suffered, as stated in [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535),[^51] [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886)[^52] and [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140).[^53] In [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535),[^54] a nearly 12-year gap from arraignment to initial trial and nearly seven years of court and prosecutorial inactivity violated Section 14(2) and required dismissal tantamount to acquittal. In [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140),[^55] over 14 years of prosecution presentation and nearly 17 years of total trial duration caused by absent prosecutors, judges, witnesses and missing records violated Section 14(2) and Section 7 of Republic Act No. 8493. Notably, the Supreme Court held that PAO counsel's failure to invoke speedy trial below constituted gross negligence that could not bind layperson petitioners as a waiver.[^56]
 
-By contrast, accused who cause or acquiesce in trial delays cannot claim a Section 14(2) violation. In [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886),[^57] although the Sandiganbayan delayed years in resolving motions, the accused triggered the delay by submitting mere photocopies instead of a formal offer of evidence, sought extensions themselves and raised delay only on appeal. Statutory time limits under the Speedy Trial Act (Republic Act No. 8493) and Rule 119 reinforce the constitutional guarantee. In [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186),[^58] 111 days elapsed after arraignment due to unjustified prosecutorial refusals and absences without any temporary restraining order, exceeding the 80-day limit under Rule 119, Section 6 and justifying dismissal without grave abuse of discretion.
+By contrast, accused who cause or acquiesce in trial delays cannot claim a Section 14(2) violation. In [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886),[^57] although the Sandiganbayan delayed years in resolving motions, the accused triggered the delay by submitting mere photocopies instead of a formal offer of evidence, sought extensions themselves and raised delay only on appeal. The Speedy Trial Act and Rule 119 reinforce the constitutional guarantee. The 80-day arraignment-to-trial limit in [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186) belonged to the third year of the transition that began on September 15, 1998. It applied to the June 2001 arraignment in that case and is not a general deadline today.[^58]
 
-Speedy trial protections also extend to military proceedings and bar the remand of void judgments after prolonged pendency. In [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html),[^59] the Supreme Court En Banc ruled that military personnel do not waive constitutional rights upon taking up uniform. The absence of statutory review deadlines in the Articles of War cannot justify detaining an officer for over three years after a General Court Martial dismissed the charge on prescription. In [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467),[^60] the Supreme Court En Banc annulled a Sandiganbayan conviction rendered after an informal restaurant lunch discussion that excluded two members of a Special Division. Because over six years had elapsed since indictment, Sections 14(2) and 16 barred a remand and required outright acquittal.[^61]
+Under the ordinary schedule in Rule 119, Section 1 measures the time to start trial from receipt of the pre-trial order. Section 2 measures the 180-day limit on the entire trial from the first day of trial, except as otherwise authorized by the Supreme Court. Check for shorter periods in special laws or Supreme Court issuances and identify any applicable exclusions or continuances under Sections 3 and 4.[^59] Sections 6 and 7 of the Speedy Trial Act distinguish the time to complete trial from the time to start it. Section 9 set the historical transition.[^60] These calculations do not replace the constitutional balancing test.
+
+Speedy trial protections also extend to military proceedings and bar the remand of void judgments after prolonged pendency. In [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html),[^61] the Supreme Court En Banc ruled that military personnel do not waive constitutional rights upon taking up uniform. The absence of statutory review deadlines in the Articles of War cannot justify detaining an officer for over three years after a General Court Martial dismissed the charge on prescription. In [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467),[^62] the Supreme Court En Banc annulled a Sandiganbayan conviction rendered after an informal restaurant lunch discussion that excluded two members of a Special Division. Because over six years had elapsed since indictment, Sections 14(2) and 16 barred a remand and required outright acquittal.[^63]
 
 ## Right to Meet the Witnesses Face to Face
 
-Article III, Section 14(2) guarantees the accused the right to meet the witnesses face to face, which encompasses the right to cross-examine adverse witnesses under Rule 115, Section 1(f) and allows the trial judge to observe witness demeanor. In [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069),[^62] the Supreme Court barred taking an infirm complaining witness's oral deposition before a Philippine consul in Laos under Rule 23. Conditional examination of an unavailable prosecution witness who is sick or leaving the Philippines is governed strictly by Section 15, Rule 119 before the trial court or judge. Deposing a prosecution witness abroad violates the accused's rights to a public trial and face-to-face confrontation.[^63]
+Article III, Section 14(2) guarantees the accused the right to meet the witnesses face to face, which encompasses the right to cross-examine adverse witnesses under Rule 115, Section 1(f) and allows the trial judge to observe witness demeanor. In [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069),[^64] the Supreme Court barred taking an infirm complaining witness's oral deposition before a Philippine consul in Laos under Rule 23. Conditional examination of an unavailable prosecution witness who is sick or leaving the Philippines is governed strictly by Section 15, Rule 119 before the trial court or judge. Deposing a prosecution witness abroad violates the accused's rights to a public trial and face-to-face confrontation.[^65]
 
-In [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855),[^64] however, the Supreme Court distinguished [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^65] under extraordinary circumstances where a vital prosecution witness was detained on death row in Indonesia under strict foreign reprieve conditions prohibiting her travel or the presence of lawyers. Allowing her deposition by written interrogatories under Rule 23 satisfied Section 14(2) because the defense could submit written cross-interrogatories, receive verbatim transcripts and have the trial judge preside in Indonesia to observe her demeanor under oath.[^66]
+In [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855),[^66] however, the Supreme Court distinguished [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^67] under extraordinary circumstances where a vital prosecution witness was detained on death row in Indonesia under strict foreign reprieve conditions prohibiting her travel or the presence of lawyers. Allowing her deposition by written interrogatories under Rule 23 satisfied Section 14(2) because the defense could submit written cross-interrogatories, receive verbatim transcripts and have the trial judge preside in Indonesia to observe her demeanor under oath.[^68]
 
-Confrontation rights forbid convictions resting on uncross-examined hearsay or abruptly foreclosed cross-examination, though the right may be waived by dilatory conduct. In [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625),[^67] a rape complainant never testified. Her out-of-court statements to barangay tanods and police lacked the spontaneity required for *res gestae* under Rule 130, Section 42. Recounting those statements violated Section 14(2) confrontation and required acquittal.[^68] In [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256),[^69] after repeated resets due to counsel's illness, judge's leave, a typhoon and missing subpoenas, the trial judge refused to let PAO counsel cross-examine the lone eyewitness. The Supreme Court held that uncross-examined direct testimony should have been expunged and acquitted the accused.[^70] Conversely, in [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209),[^71] an accused who engaged in a patent pattern of postponements and frequent changes of counsel impliedly waived his right to cross-examine under Section 14(2), leaving the witness's direct testimony on record.
+Confrontation rights forbid convictions resting on uncross-examined hearsay or abruptly foreclosed cross-examination, though the right may be waived by dilatory conduct. In [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625),[^69] a rape complainant never testified. Her out-of-court statements to barangay tanods and police lacked the spontaneity required for *res gestae* under Rule 130, Section 42. Recounting those statements violated Section 14(2) confrontation and required acquittal.[^70] In [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256),[^71] after repeated resets due to counsel's illness, judge's leave, a typhoon and missing subpoenas, the trial judge refused to let PAO counsel cross-examine the lone eyewitness. The Supreme Court held that uncross-examined direct testimony should have been expunged and acquitted the accused.[^72] Conversely, in [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209),[^73] an accused who engaged in a patent pattern of postponements and frequent changes of counsel impliedly waived his right to cross-examine under Section 14(2), leaving the witness's direct testimony on record.
 
 ## Right to Compulsory Process
 
-Article III, Section 14(2) guarantees the accused compulsory process to secure the attendance of witnesses and the production of evidence in his behalf. A related due process concern arises when an accused needs forensic testing of original prosecution documents to prove forgery. In [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879),[^72] the Sandiganbayan refused to refer original prosecution vouchers in court custody to the NBI Questioned Documents Section. Quoting Section 14 in full, the Supreme Court reversed for grave abuse of discretion. It grounded the ruling on due process and the reasonable opportunity to present a defense, holding that denying access to the originals prevented the accused from producing evidence of his choice to meet the clear and convincing standard for forgery.[^73]
+Article III, Section 14(2) guarantees the accused compulsory process to secure the attendance of witnesses and the production of evidence in his behalf. A related due process concern arises when an accused needs forensic testing of original prosecution documents to prove forgery. In [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879),[^74] the Sandiganbayan refused to refer original prosecution vouchers in court custody to the NBI Questioned Documents Section. Quoting Section 14 in full, the Supreme Court reversed for grave abuse of discretion. It grounded the ruling on due process and the reasonable opportunity to present a defense, holding that denying access to the originals prevented the accused from producing evidence of his choice to meet the clear and convincing standard for forgery.[^75]
 
-Denying a similar motion for government forensic re-examination also triggers administrative liability for a trial judge. In [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html),[^74] an indigent accused in a grave threats case could not afford a private handwriting expert and moved to transmit NBI-examined documents to the PC Crime Laboratory. Even without manifest ill motive, the trial judge's refusal violated the accused's right to compulsory process under Section 14(2) and contributed to his dismissal from the service across consolidated administrative complaints.[^75] However, an accused cannot claim that the prosecution suppressed a witness's testimony when the witness was equally available to both sides and the accused never invoked compulsory process under Section 14(2), as held in [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947).[^76]
+Denying a similar motion for government forensic re-examination also triggers administrative liability for a trial judge. In [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html),[^76] an indigent accused in a grave threats case could not afford a private handwriting expert and moved to transmit NBI-examined documents to the PC Crime Laboratory. Even without manifest ill motive, the trial judge's refusal violated the accused's right to compulsory process under Section 14(2) and contributed to his dismissal from the service across consolidated administrative complaints.[^77] However, an accused cannot claim that the prosecution suppressed a witness's testimony when the witness was equally available to both sides and the accused never invoked compulsory process under Section 14(2), as held in [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947).[^78]
 
 ## Trial in Absentia
 
-The final sentence of Article III, Section 14(2) permits trial to proceed after arraignment despite the accused's absence if he has been duly notified and his failure to appear is unjustifiable. In [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^77] and the Office of the Court Administrator report quoted and adopted in [*Visbal v. Vanilla*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058),[^78] three requisites govern trial in absentia:
+The final sentence of Article III, Section 14(2) permits trial to proceed after arraignment despite the accused's absence if he has been duly notified and his failure to appear is unjustifiable. In [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^79] and the Office of the Court Administrator report quoted and adopted in [*Visbal v. Vanilla*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058),[^80] three requisites govern trial in absentia:
 
 1. the accused has been arraigned;
 
 2. he has been duly notified of the trial; and
 
-3. his failure to appear is unjustified.[^79]
+3. his failure to appear is unjustified.[^81]
 
-Arraignment is an indispensable constitutional prerequisite. Certain stages remain mandatory even after arraignment. In [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147),[^80] the Supreme Court vacated the conviction of an unarraigned co-accused who remained at large throughout the trial, holding that trial in absentia is void before arraignment. In [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093),[^81] the Supreme Court invalidated a bail condition requiring arraignment prior to bail approval, while explaining that Section 14(2) still requires the accused's non-waivable presence at three stages:
+Arraignment is an indispensable constitutional prerequisite. Certain stages remain mandatory even after arraignment. In [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147),[^82] the Supreme Court vacated the conviction of an unarraigned co-accused who remained at large throughout the trial, holding that trial in absentia is void before arraignment. In [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093),[^83] the Supreme Court invalidated a bail condition requiring arraignment prior to bail approval, while explaining that Section 14(2) still requires the accused's non-waivable presence at three stages:
 
 1. at arraignment and plea, whether of innocence or of guilt;
 
 2. during trial whenever necessary for identification purposes; and
 
-3. at the promulgation of sentence, unless it is for a light offense, in which case the accused may appear by counsel or representative.[^82]
+3. at the promulgation of sentence, unless it is for a light offense, in which case the accused may appear by counsel or representative.[^84]
 
-An accused who jumps bail or escapes after arraignment waives both actual notice and the right to seek appellate relief while at large. In [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521),[^83] jumping bail after supplying a vacant-lot address waived presence at trial and presentation of defense evidence, charged the accused and counsel with constructive notice and validated promulgation by docket recording under Rule 120, Section 6. In [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html),[^84] an accused who escaped from custody after arraignment and identification was validly tried and sentenced in absentia under Section 14(2), but lost standing to appeal unless he surrendered or was arrested within 15 days from notice of judgment.
+An accused who jumps bail or escapes after arraignment waives both actual notice and the right to seek appellate relief while at large. In [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521),[^85] jumping bail after supplying a vacant-lot address waived presence at trial and presentation of defense evidence, charged the accused and counsel with constructive notice and validated promulgation by docket recording under Rule 120, Section 6. In [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html),[^86] an accused who escaped from custody after arraignment and identification was validly tried and sentenced in absentia under Section 14(2), but lost standing to appeal unless he surrendered or was arrested within 15 days from notice of judgment.
 
-Where a trial judge immediately archived a post-arraignment criminal case upon issuing an arrest warrant, as in [*Visbal v. Vanilla*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058),[^85] the Supreme Court quoted the Office of the Court Administrator report citing Section 14(2) and fined the judge for gross ignorance of Administrative Circular No. 7-A-92.
+Where a trial judge immediately archived a post-arraignment criminal case upon issuing an arrest warrant, as in [*Visbal v. Vanilla*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058),[^87] the Supreme Court quoted the Office of the Court Administrator report citing Section 14(2) and fined the judge for gross ignorance of Administrative Circular No. 7-A-92.
 
 ## Charter Continuity and Earlier Constitutions
 
-The criminal due process and trial guarantees in Article III, Section 14 trace directly to earlier Philippine charters. In [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html),[^86] the Supreme Court applied Article IV, Section 19 of the 1973 Constitution, which was reproduced verbatim in Article III, Section 14(2) of the 1987 Constitution, to uphold a 1985 conviction rendered after the accused jumped bail in 1984. That constitutional proviso modified the older doctrine in *People v. Avanceña* (as cited in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^87]), under which an escapee could halt trial indefinitely, by allowing trial in absentia subject only to the identification-stage exception.[^88] Similarly, in [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655),[^89] the Supreme Court En Banc observed that except for the trial in absentia proviso, the right to counsel under the 1973 Constitution remained essentially unchanged in the 1987 Constitution.
+The criminal due process and trial guarantees in Article III, Section 14 trace directly to earlier Philippine charters. In [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html),[^88] the Supreme Court applied Article IV, Section 19 of the 1973 Constitution, which was reproduced verbatim in Article III, Section 14(2) of the 1987 Constitution, to uphold a 1985 conviction rendered after the accused jumped bail in 1984. That constitutional proviso modified the older doctrine in *People v. Avanceña* (as cited in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^89]), under which an escapee could halt trial indefinitely, by allowing trial in absentia subject only to the identification-stage exception.[^90] Similarly, in [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655),[^91] the Supreme Court En Banc observed that except for the trial in absentia proviso, the right to counsel under the 1973 Constitution remained essentially unchanged in the 1987 Constitution.
 
 
 ## Case Discussions
 
 ### [*Guo v. Senate*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70182): Non-Application to Legislative Inquiries
 
-After a March 13, 2024 raid on an offshore gaming compound, the Senate Committee on Women, Children, Family Relations and Gender Equality invited Bamban Mayor Alice Leal Guo as a resource person in its inquiry in aid of legislation on human trafficking and offshore gaming operations.[^90] She attended the May 7 and 22, 2024 hearings, then failed to attend the June 26 and July 10, 2024 hearings. The Senate Committee then ordered her arrest.[^91] She filed a direct petition for certiorari and prohibition on July 10, 2024 against the July 1, 2024 subpoena. On July 11, 2024, the Senate Committee cited her in contempt for those absences.[^92] Indonesian authorities arrested her on September 4, 2024. Following her extradition, she attended the September 9, 2024 hearing and was again cited in contempt for refusing to answer questions.[^93] The Supreme Court En Banc held that inquiries in aid of legislation are not criminal proceedings but a *sui generis* constitutional power. Guo was neither indicted as an accused nor exposed to conviction by the Senate, so Section 14(1) and (2) did not apply.[^94] She could still invoke her right against self-incrimination, which she failed to exercise. Her challenge to the July 1, 2024 subpoena became moot once the July 10, 2024 hearing passed.[^95] The Supreme Court found clear factual bases for both contempt orders: she left the country despite notice and she refused to answer even the simplest questions.[^96] It dismissed the petition and denied the application for a temporary restraining order or injunction and the Omnibus Motion to lift the contempt orders dated July 11, 2024 and September 9, 2024.[^97]
+After a March 13, 2024 raid on an offshore gaming compound, the Senate Committee on Women, Children, Family Relations and Gender Equality invited Bamban Mayor Alice Leal Guo as a resource person in its inquiry in aid of legislation on human trafficking and offshore gaming operations.[^92] She attended the May 7 and 22, 2024 hearings, then failed to attend the June 26 and July 10, 2024 hearings. The Senate Committee then ordered her arrest.[^93] She filed a direct petition for certiorari and prohibition on July 10, 2024 against the July 1, 2024 subpoena. On July 11, 2024, the Senate Committee cited her in contempt for those absences.[^94] Indonesian authorities arrested her on September 4, 2024. Following her extradition, she attended the September 9, 2024 hearing and was again cited in contempt for refusing to answer questions.[^95] The Supreme Court En Banc held that inquiries in aid of legislation are not criminal proceedings but a *sui generis* constitutional power. Guo was neither indicted as an accused nor exposed to conviction by the Senate, so Section 14(1) and (2) did not apply.[^96] She could still invoke her right against self-incrimination, which she failed to exercise. Her challenge to the July 1, 2024 subpoena became moot once the July 10, 2024 hearing passed.[^97] The Supreme Court found clear factual bases for both contempt orders: she left the country despite notice and she refused to answer even the simplest questions.[^98] It dismissed the petition and denied the application for a temporary restraining order or injunction and the Omnibus Motion to lift the contempt orders dated July 11, 2024 and September 9, 2024.[^99]
 
 ### [*Board of Commissioners of the Bureau of Immigration v. Yuan Wenle*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69039): Administrative Warrants and Criminal Boundaries
 
-After the Bureau of Immigration issued a Charge Sheet and Summary Deportation Order and arrested Yuan Wenle, Regional Trial Court Branch 16 of Manila nullified the deportation order on habeas corpus for denial of due process.[^98] On a Rule 45 petition, the Supreme Court En Banc nullified the trial court's resolution and ordered the Bureau to amend its Omnibus Rules, highlighting Section 14(2) to hold that only regular courts adjudicate criminal offenses under the beyond-reasonable-doubt standard while extending right to counsel of choice by analogy to administrative detainees.[^99]
+After the Bureau of Immigration issued a Charge Sheet and Summary Deportation Order and arrested Yuan Wenle, Regional Trial Court Branch 16 of Manila nullified the deportation order on habeas corpus for denial of due process.[^100] On a Rule 45 petition, the Supreme Court En Banc nullified the trial court's resolution and ordered the Bureau to amend its Omnibus Rules, highlighting Section 14(2) to hold that only regular courts adjudicate criminal offenses under the beyond-reasonable-doubt standard while extending right to counsel of choice by analogy to administrative detainees.[^101]
 
 ### [*Estrada v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58819): Preliminary Investigation Distinguished from Trial
 
-Senator Jinggoy Ejercito Estrada filed a direct Rule 65 certiorari petition after the Ombudsman denied his request for co-respondents' counter-affidavits in plunder and anti-graft complaints.[^100] The Supreme Court En Banc dismissed the petition, holding that preliminary investigation is statutory rather than constitutional and does not trigger Section 14(2) rights or confrontation. It also found the petition premature because he filed no motion for reconsideration of the March 27, 2014 Order before going to the Supreme Court.[^101]
+Senator Jinggoy Ejercito Estrada filed a direct Rule 65 certiorari petition after the Ombudsman denied his request for co-respondents' counter-affidavits in plunder and anti-graft complaints.[^102] The Supreme Court En Banc dismissed the petition, holding that preliminary investigation is statutory rather than constitutional and does not trigger Section 14(2) rights or confrontation. It also found the petition premature because he filed no motion for reconsideration of the March 27, 2014 Order before going to the Supreme Court.[^103]
 
 ### [*Dichaves v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62632): Confrontation Unavailable Before Indictment
 
-After fleeing the Philippines in 2000 and being impleaded in plunder complaints alleging P4,097,804,173.17 in aggregate ill-gotten wealth, GSIS Belle Corporation share purchases of P1,102,965,607.50 and SSS share purchases of P744,612,450.00 totaling P1,847,578,057.50, commissions of P189,700,000.00 and deposits of P3,233,104,173.17 in the Jose Velarde account, Jaime Dichaves challenged the Ombudsman's probable cause resolution via Rule 65 certiorari, claiming denial of cross-examination of witnesses from earlier trials.[^102] The Supreme Court dismissed the petition, affirmed the Ombudsman resolutions in toto, recalled the temporary restraining order and directed the Sandiganbayan to proceed with arraignment and trial, holding that Section 14(2) confrontation applies only after an Information is filed and the accused stands trial.[^103]
+After fleeing the Philippines in 2000 and being impleaded in plunder complaints alleging P4,097,804,173.17 in aggregate ill-gotten wealth, GSIS Belle Corporation share purchases of P1,102,965,607.50 and SSS share purchases of P744,612,450.00 totaling P1,847,578,057.50, commissions of P189,700,000.00 and deposits of P3,233,104,173.17 in the Jose Velarde account, Jaime Dichaves challenged the Ombudsman's probable cause resolution via Rule 65 certiorari, claiming denial of cross-examination of witnesses from earlier trials.[^104] The Supreme Court dismissed the petition, affirmed the Ombudsman resolutions in toto, recalled the temporary restraining order and directed the Sandiganbayan to proceed with arraignment and trial, holding that Section 14(2) confrontation applies only after an Information is filed and the accused stands trial.[^105]
 
 ### [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324): Access to Complaint-Affidavit in Ombudsman Proceedings
 
-When Ombudsman preliminary investigation notices were returned unserved on Johanne Edward B. Labay, the Ombudsman issued a probable cause resolution for P6,000,000.00 PDAF offenses and later withheld the complaint-affidavit while giving him five days for reconsideration before filing four Informations.[^104] Granting his Rule 65 petition, the Supreme Court annulled the Sandiganbayan resolutions denying reinvestigation and ordered the Office of the Special Prosecutor to file motions to withdraw Information, applying Sections 1 and 14 to safeguard his right to know the charges.[^105]
+When Ombudsman preliminary investigation notices were returned unserved on Johanne Edward B. Labay, the Ombudsman issued a probable cause resolution for P6,000,000.00 PDAF offenses and later withheld the complaint-affidavit while giving him five days for reconsideration before filing four Informations.[^106] Granting his Rule 65 petition, the Supreme Court annulled the Sandiganbayan resolutions denying reinvestigation and ordered the Office of the Special Prosecutor to file motions to withdraw Information, applying Sections 1 and 14 to safeguard his right to know the charges.[^107]
 
 ### [*Spouses Romualdez v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/45210): Fair Notice and Penal Vagueness
 
-Spouses Carlos and Erlinda Romualdez challenged COMELEC En Banc resolutions directing the filing of election-offense Informations under Section 10(g) and (j) in relation to Section 45(j) of Republic Act No. 8189, claiming Section 45(j) violated fair notice under Section 14(1) and (2).[^106] The Supreme Court En Banc denied the petition and affirmed the COMELEC resolutions with costs against petitioners, rejecting facial invalidation of criminal statutes and holding Section 45(j) sufficiently definite as applied.[^107]
+Spouses Carlos and Erlinda Romualdez challenged COMELEC En Banc resolutions directing the filing of election-offense Informations under Section 10(g) and (j) in relation to Section 45(j) of Republic Act No. 8189, claiming Section 45(j) violated fair notice under Section 14(1) and (2).[^108] The Supreme Court En Banc denied the petition and affirmed the COMELEC resolutions with costs against petitioners, rejecting facial invalidation of criminal statutes and holding Section 45(j) sufficiently definite as applied.[^109]
 
 ### [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879): Forensic Examination of Prosecution Originals
 
-Indicted on three anti-graft counts, former Parañaque Mayor Joey P. Marquez moved to refer original prosecution vouchers in court custody to the NBI Questioned Documents Section to prove forgery, which the Sandiganbayan Fifth Division denied.[^108] Granting certiorari, the Supreme Court reversed the Sandiganbayan resolutions and ordered it to allow the NBI referral and act with dispatch, after quoting Section 14(1) and (2), on the ground that due process gives the accused a reasonable opportunity to present his defense.[^109]
+Indicted on three anti-graft counts, former Parañaque Mayor Joey P. Marquez moved to refer original prosecution vouchers in court custody to the NBI Questioned Documents Section to prove forgery, which the Sandiganbayan Fifth Division denied.[^110] Granting certiorari, the Supreme Court reversed the Sandiganbayan resolutions and ordered it to allow the NBI referral and act with dispatch, after quoting Section 14(1) and (2), on the ground that due process gives the accused a reasonable opportunity to present his defense.[^111]
 
 ### [*Esponja v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70131): Presumption of Innocence Over Regularity
 
-Remie Lagaña Esponja was convicted by the trial court and the Court of Appeals of illegal possession of a hand grenade under Presidential Decree No. 1866 despite exhibit photograph timestamps contradicting police testimony on immediate marking.[^110] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals, acquitted Esponja on reasonable doubt and ordered his release, holding under Section 14(2) that the presumption of regularity cannot overcome the presumption of innocence.[^111]
+Remie Lagaña Esponja was convicted by the trial court and the Court of Appeals of illegal possession of a hand grenade under Presidential Decree No. 1866 despite exhibit photograph timestamps contradicting police testimony on immediate marking.[^112] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals, acquitted Esponja on reasonable doubt and ordered his release, holding under Section 14(2) that the presumption of regularity cannot overcome the presumption of innocence.[^113]
 
 ### [*People v. Saragena*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63489): Reasonable Doubt in Buy-Bust Operations
 
-Abundio M. Saragena was convicted by the trial court and the Court of Appeals of illegal sale of 0.03 gram of shabu in an evening buy-bust where the poseur-buyer never testified and backup officers watched from five to eight meters behind a stage.[^112] The Supreme Court reversed, acquitted Saragena for failure to prove guilt beyond reasonable doubt under Section 14(2), ordered his immediate release and directed turnover of the seized sachet for destruction.[^113]
+Abundio M. Saragena was convicted by the trial court and the Court of Appeals of illegal sale of 0.03 gram of shabu in an evening buy-bust where the poseur-buyer never testified and backup officers watched from five to eight meters behind a stage.[^114] The Supreme Court reversed, acquitted Saragena for failure to prove guilt beyond reasonable doubt under Section 14(2), ordered his immediate release and directed turnover of the seized sachet for destruction.[^115]
 
 ### [*Aguirre v. People*](https://lawphil.net/judjuris/juri1987/oct1987/gr_l-56013_1987.html): Lone Uncorroborated Witness in Bribery
 
-Deputy Sheriff Liwanag Aguirre was convicted by the Sandiganbayan First Division of direct bribery (sentenced to two months and one day of *arresto mayor*, six years and one day special temporary disqualification, a P50.00 fine with subsidiary imprisonment, P50.00 indemnity and costs) based solely on one employee's uncorroborated claim of a P50.00 demand.[^114] On Rule 45 review, the Supreme Court En Banc reversed the conviction and acquitted Aguirre under Section 14(2) because the unnatural, uncorroborated testimony did not produce conviction in an unprejudiced mind.[^115]
+Deputy Sheriff Liwanag Aguirre was convicted by the Sandiganbayan First Division of direct bribery (sentenced to two months and one day of *arresto mayor*, six years and one day special temporary disqualification, a P50.00 fine with subsidiary imprisonment, P50.00 indemnity and costs) based solely on one employee's uncorroborated claim of a P50.00 demand.[^116] On Rule 45 review, the Supreme Court En Banc reversed the conviction and acquitted Aguirre under Section 14(2) because the unnatural, uncorroborated testimony did not produce conviction in an unprejudiced mind.[^117]
 
 ### [*People v. Talaue*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69620): Information Dates and Proof in Mala Prohibita
 
-Antonio M. Talaue served as Mayor of Sto. Tomas, Isabela from 1988 to 1998 and from 2001 to 2010. From 2003, the GSIS notified him that the municipality had not remitted employee contributions for 1997 to 2003.[^116] An Information dated June 9, 2010 charged him, the Municipal Treasurer and the Municipal Accountant with failing to remit PHP 22,436,546.10 in premiums for January 1, 1997 to January 31, 2004.[^117] The Sandiganbayan dismissed the charge against the treasurer upon his death, acquitted the accountant and convicted Talaue under Section 52(g) in relation to Section 6(b) of Republic Act No. 8291 (three to five years imprisonment, a P20,000.00 fine and absolute perpetual disqualification). The Supreme Court denied his appeal on January 12, 2021.[^118] Resolving his motion for reconsideration and supplement, the Supreme Court quoted Section 14 and held that the Information stated clear material dates. His claim that it covered years when he was not mayor was a matter of defense. He also never assailed the Information before plea.[^119] It nonetheless acquitted him on reasonable doubt. The prosecution did not show that a municipal mayor, whom the Local Government Code treats as chief executive rather than head of office, had the duty to remit the premiums.[^120] It also failed to show his volition not to remit. He believed the 1997 premiums were paid through a PHP 5,000,000.00 withholding from the municipal budget, instructed the treasurer to update the accounts and entered into the 2008 memorandum of agreement that the January 7, 2009 decision of the Pasay City trial court adopted.[^121] The Supreme Court granted the motions, set aside its January 12, 2021 decision, reversed the Sandiganbayan and acquitted Talaue.[^122]
+Antonio M. Talaue served as Mayor of Sto. Tomas, Isabela from 1988 to 1998 and from 2001 to 2010. From 2003, the GSIS notified him that the municipality had not remitted employee contributions for 1997 to 2003.[^118] An Information dated June 9, 2010 charged him, the Municipal Treasurer and the Municipal Accountant with failing to remit PHP 22,436,546.10 in premiums for January 1, 1997 to January 31, 2004.[^119] The Sandiganbayan dismissed the charge against the treasurer upon his death, acquitted the accountant and convicted Talaue under Section 52(g) in relation to Section 6(b) of Republic Act No. 8291 (three to five years imprisonment, a P20,000.00 fine and absolute perpetual disqualification). The Supreme Court denied his appeal on January 12, 2021.[^120] Resolving his motion for reconsideration and supplement, the Supreme Court quoted Section 14 and held that the Information stated clear material dates. His claim that it covered years when he was not mayor was a matter of defense. He also never assailed the Information before plea.[^121] It nonetheless acquitted him on reasonable doubt. The prosecution did not show that a municipal mayor, whom the Local Government Code treats as chief executive rather than head of office, had the duty to remit the premiums.[^122] It also failed to show his volition not to remit. He believed the 1997 premiums were paid through a PHP 5,000,000.00 withholding from the municipal budget, instructed the treasurer to update the accounts and entered into the 2008 memorandum of agreement that the January 7, 2009 decision of the Pasay City trial court adopted.[^123] The Supreme Court granted the motions, set aside its January 12, 2021 decision, reversed the Sandiganbayan and acquitted Talaue.[^124]
 
 ### [*Conche v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68982): Gross Negligence of Retained Counsel
 
-Rodrigo Conche was convicted of illegal drug sale and his Court of Appeals affirmance carrying life imprisonment and a P500,000.00 fine became final after his retained counsel falsely assured him and paralegals that an appeal to the Supreme Court had been filed.[^123] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals denials, recalled the entry of judgment, ordered his appeal given due course and directed the IBP Commission on Bar Discipline to investigate his lawyer for depriving him of effective counsel under Section 14(2).[^124]
+Rodrigo Conche was convicted of illegal drug sale and his Court of Appeals affirmance carrying life imprisonment and a P500,000.00 fine became final after his retained counsel falsely assured him and paralegals that an appeal to the Supreme Court had been filed.[^125] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals denials, recalled the entry of judgment, ordered his appeal given due course and directed the IBP Commission on Bar Discipline to investigate his lawyer for depriving him of effective counsel under Section 14(2).[^126]
 
 ### [*People v. Liwanag*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52584): Standard for Effective Assistance of Counsel
 
-Lope Liwanag was charged with two co-accused with highway robbery with multiple rape. The co-accused were never rearrested, so trial proceeded against him alone.[^125] The complainant testified that the three men robbed and sexually assaulted her in a tricycle in Parañaque on April 27, 1992. Police arrested him when he came to collect a promised P2,000.00 at Guadalupe, Makati.[^126] Regional Trial Court Branch 138 of Makati convicted him under Presidential Decree No. 532 (*reclusion perpetua*, P1,000,000.00 moral damages, P20,000.00 litigation expenses and attorney's fees and return of P60.00).[^127] On appeal he claimed that his *counsel de officio* failed to contest his warrantless arrest, seek preliminary investigation or bail and hardly cross-examined the prosecution witnesses.[^128] The Supreme Court held that Section 14(2) requires effective counsel, not intelligent counsel. It found the *Strickland v. Washington* standard too stringent for the Philippine setting. Counsel is presumed to act reasonably under the Rules of Court, the Code of Professional Responsibility and the Canons of Professional Ethics. The quality of assistance may be questioned only when the accused is deprived of due process.[^129] Objections to the arrest and the lack of preliminary investigation were waived by his plea and participation. The bail issue became academic upon conviction.[^130] The alleged lapses were inconsequential because the strength of the prosecution evidence decided the case. The Supreme Court affirmed the conviction and reduced moral damages to P50,000.00.[^131]
+Lope Liwanag was charged with two co-accused with highway robbery with multiple rape. The co-accused were never rearrested, so trial proceeded against him alone.[^127] The complainant testified that the three men robbed and sexually assaulted her in a tricycle in Parañaque on April 27, 1992. Police arrested him when he came to collect a promised P2,000.00 at Guadalupe, Makati.[^128] Regional Trial Court Branch 138 of Makati convicted him under Presidential Decree No. 532 (*reclusion perpetua*, P1,000,000.00 moral damages, P20,000.00 litigation expenses and attorney's fees and return of P60.00).[^129] On appeal he claimed that his *counsel de officio* failed to contest his warrantless arrest, seek preliminary investigation or bail and hardly cross-examined the prosecution witnesses.[^130] The Supreme Court held that Section 14(2) requires effective counsel, not intelligent counsel. It found the *Strickland v. Washington* standard too stringent for the Philippine setting. Counsel is presumed to act reasonably under the Rules of Court, the Code of Professional Responsibility and the Canons of Professional Ethics. The quality of assistance may be questioned only when the accused is deprived of due process.[^131] Objections to the arrest and the lack of preliminary investigation were waived by his plea and participation. The bail issue became academic upon conviction.[^132] The alleged lapses were inconsequential because the strength of the prosecution evidence decided the case. The Supreme Court affirmed the conviction and reduced moral damages to P50,000.00.[^133]
 
 ### [*People v. Santocildes, Jr.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36931): Trial Representation by a Non-Lawyer
 
-Leoncio Santocildes, Jr. was convicted of rape by Regional Trial Court Branch 33 of Iloilo City (*reclusion perpetua*, P50,000.00 indemnity and costs) after being represented at trial by Gualberto C. Ompong, later confirmed by the Office of the Bar Confidant not to be a lawyer.[^132] Setting aside the judgment and remanding for a new trial while directing an IBP investigation, the Supreme Court held that Section 14(2) demands representation by a member of the Philippine Bar regardless of perceived courtroom skill.[^133]
+Leoncio Santocildes, Jr. was convicted of rape by Regional Trial Court Branch 33 of Iloilo City (*reclusion perpetua*, P50,000.00 indemnity and costs) after being represented at trial by Gualberto C. Ompong, later confirmed by the Office of the Bar Confidant not to be a lawyer.[^134] Setting aside the judgment and remanding for a new trial while directing an IBP investigation, the Supreme Court held that Section 14(2) demands representation by a member of the Philippine Bar regardless of perceived courtroom skill.[^135]
 
 ### [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655): Perfunctory De Officio Counsel in Capital Cases
 
-Rufino Mirandilla Bermas was sentenced to death with P75,000.00 indemnity by Regional Trial Court Branch 274 of Parañaque after three successive *de officio* lawyers gave only perfunctory trial representation.[^134] On automatic review, the Supreme Court En Banc remanded the case for trial on the original complaint, appointed new *counsel de officio* and admonished the three lawyers, holding that Section 14(2) requires active, decisive defense assistance.[^135]
+Rufino Mirandilla Bermas was sentenced to death with P75,000.00 indemnity by Regional Trial Court Branch 274 of Parañaque after three successive *de officio* lawyers gave only perfunctory trial representation.[^136] On automatic review, the Supreme Court En Banc remanded the case for trial on the original complaint, appointed new *counsel de officio* and admonished the three lawyers, holding that Section 14(2) requires active, decisive defense assistance.[^137]
 
 ### [*People v. Larrañaga*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46750): Counsel of Choice and Continuous Trial
 
-After *counsel de parte* walked out during trial in Regional Trial Court Branch 7 of Cebu City, the court appointed *counsel de officio* and denied multi-week continuances, convicting seven appellants of kidnapping and serious illegal detention (two *reclusiones perpetua*, solidary P200,000.00 actual damages and P5,000,000.00 moral and exemplary damages).[^136] The Supreme Court En Banc affirmed with modifications, imposing death for the special complex crime in CBU-45303, *reclusion perpetua* in CBU-45304, reduced penalties for minor James Anthony Uy and solidary awards in each case of P100,000.00 civil indemnity, P25,000.00 temperate, P150,000.00 moral and P100,000.00 exemplary damages, while holding that choice of counsel under Section 14(2) is non-plenary.[^137]
+After *counsel de parte* walked out during trial in Regional Trial Court Branch 7 of Cebu City, the court appointed *counsel de officio* and denied multi-week continuances, convicting seven appellants of kidnapping and serious illegal detention (two *reclusiones perpetua*, solidary P200,000.00 actual damages and P5,000,000.00 moral and exemplary damages).[^138] The Supreme Court En Banc affirmed with modifications, imposing death for the special complex crime in CBU-45303, *reclusion perpetua* in CBU-45304, reduced penalties for minor James Anthony Uy and solidary awards in each case of P100,000.00 civil indemnity, P25,000.00 temperate, P150,000.00 moral and P100,000.00 exemplary damages, while holding that choice of counsel under Section 14(2) is non-plenary.[^139]
 
 ### [*Belleza v. Macasa*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49452): Attorney Disbarment for Violating Right to Counsel
 
-Atty. Alan S. Macasa collected P30,000.00 in attorney's fees and P18,000.00 to post bail for Dolores Belleza's detained son, but abandoned the case and pocketed the bail money.[^138] Reviewing the IBP recommendation of suspension, the Supreme Court En Banc disbarred Macasa for prejudicing his client's rights to bail and counsel under Article III, Sections 13 and 14(2) and ordered him to return P30,000.00 and P18,000.00 with 12 percent annual interest from promulgation until full payment.[^139]
+Atty. Alan S. Macasa collected P30,000.00 in attorney's fees and P18,000.00 to post bail for Dolores Belleza's detained son, but abandoned the case and pocketed the bail money.[^140] Reviewing the IBP recommendation of suspension, the Supreme Court En Banc disbarred Macasa for prejudicing his client's rights to bail and counsel under Article III, Sections 13 and 14(2) and ordered him to return P30,000.00 and P18,000.00 with 12 percent annual interest from promulgation until full payment.[^141]
 
 ### [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980): Right to Bill of Particulars
 
-Charged with plunder involving at least P172,834,500.00 in PDAF kickbacks from 2004 to 2010 or thereabout, Senator Juan Ponce Enrile moved for a bill of particulars, which the Sandiganbayan Third Division denied wholesale.[^140] Partially granting certiorari, the Supreme Court En Banc set aside the denials and ordered the People to submit six specific ultimate particulars within 15 days while denying all other requested particulars, rooting the criminal right to information in Article III, Section 14(1).[^141]
+Charged with plunder involving at least P172,834,500.00 in PDAF kickbacks from 2004 to 2010 or thereabout, Senator Juan Ponce Enrile moved for a bill of particulars, which the Sandiganbayan Third Division denied wholesale.[^142] Partially granting certiorari, the Supreme Court En Banc set aside the denials and ordered the People to submit six specific ultimate particulars within 15 days while denying all other requested particulars, rooting the criminal right to information in Article III, Section 14(1).[^143]
 
 ### [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857): Omission of Essential Spatial Element
 
-Security officer Efren Baguinon, Sr. was convicted under Section 32 of Republic Act No. 7166 (three to five years imprisonment, disqualification and firearm forfeiture) under an Information alleging a barangay name outside his employer's area without alleging a public place.[^142] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals and acquitted him because omitting the spatial element violated Section 14(2) and could not be cured by trial proof of a national highway.[^143]
+Security officer Efren Baguinon, Sr. was convicted under Section 32 of Republic Act No. 7166 (three to five years imprisonment, disqualification and firearm forfeiture) under an Information alleging a barangay name outside his employer's area without alleging a public place.[^144] Granting his Rule 45 petition, the Supreme Court reversed the Court of Appeals and acquitted him because omitting the spatial element violated Section 14(2) and could not be cured by trial proof of a national highway.[^145]
 
 ### [*Pineda v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68954): Non-Inclusion of Negligence in Intentional Evasion Charge
 
-PO2 Arthur M. Pineda was tried in the Manila Metropolitan Trial Court under Article 223 of the Revised Penal Code (conniving with evasion) and convicted by Regional Trial Court Branch 40 and the Court of Appeals under Article 224 (evasion through negligence: three months to one year and two months imprisonment plus eight years and one day temporary special disqualification).[^144] Granting his Rule 45 petition, the Supreme Court reversed and acquitted Pineda because the Information omitted both connivance and negligence and Article 223 (*dolo*) does not include Article 224 (*culpa*) under Section 14(2).[^145]
+PO2 Arthur M. Pineda was tried in the Manila Metropolitan Trial Court under Article 223 of the Revised Penal Code (conniving with evasion) and convicted by Regional Trial Court Branch 40 and the Court of Appeals under Article 224 (evasion through negligence: three months to one year and two months imprisonment plus eight years and one day temporary special disqualification).[^146] Granting his Rule 45 petition, the Supreme Court reversed and acquitted Pineda because the Information omitted both connivance and negligence and Article 223 (*dolo*) does not include Article 224 (*culpa*) under Section 14(2).[^147]
 
 ### [*Villarba v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66301): Formal Amendment and Statutory Synonyms
 
-Omar Villarba challenged his hazing conviction under Republic Act No. 8049 (10 years and one day to 12 years imprisonment, plus solidary P77,305.44 compensatory damages, P200,000.00 moral damages and P102,280.00 attorney's fees and litigation expenses), citing lack of re-arraignment after adding "III" to the victim's name and omission of exact statutory phrasing.[^146] Denying his Rule 45 petition and affirming the Court of Appeals, the Supreme Court held that the formal amendment required no second arraignment and that ordinary factual terms sufficiently informed him of the offense.[^147]
+Omar Villarba challenged his hazing conviction under Republic Act No. 8049 (10 years and one day to 12 years imprisonment, plus solidary P77,305.44 compensatory damages, P200,000.00 moral damages and P102,280.00 attorney's fees and litigation expenses), citing lack of re-arraignment after adding "III" to the victim's name and omission of exact statutory phrasing.[^148] Denying his Rule 45 petition and affirming the Court of Appeals, the Supreme Court held that the formal amendment required no second arraignment and that ordinary factual terms sufficiently informed him of the offense.[^149]
 
 ### [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886): Non-Inclusion of Co-Conspirators and Defense-Caused Delay
 
-Mayor Tahira S. Ismael and Treasurer Aida U. Ajijon appealed their Sandiganbayan convictions over P3,118,005.07 in unremitted GSIS premiums, arguing that omitting other municipal officials violated Section 14(2) notice and that five-year motion delays violated speedy trial and disposition.[^148] Partially granting their petition, the Supreme Court acquitted both of Section 3(e) of Republic Act No. 3019 while modifying their Republic Act No. 8291 convictions (one to three years with P3,000.00 fine for Ajijon and two to four years with P10,000.00 fine for Ismael, both with perpetual absolute disqualification), rejecting both Section 14(2) claims because their own actions were pleaded and they caused the proximal delay.[^149]
+Mayor Tahira S. Ismael and Treasurer Aida U. Ajijon appealed their Sandiganbayan convictions over P3,118,005.07 in unremitted GSIS premiums, arguing that omitting other municipal officials violated Section 14(2) notice and that five-year motion delays violated speedy trial and disposition.[^150] Partially granting their petition, the Supreme Court acquitted both of Section 3(e) of Republic Act No. 3019 while modifying their Republic Act No. 8291 convictions (one to three years with P3,000.00 fine for Ajijon and two to four years with P10,000.00 fine for Ismael, both with perpetual absolute disqualification), rejecting both Section 14(2) claims because their own actions were pleaded and they caused the proximal delay.[^151]
 
 ### [*People v. Francisco*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50115): Pleading Qualifying Circumstances
 
-Florencio Francisco was sentenced to death by the trial court for qualified rape of his 14-year-old daughter under a Complaint that alleged minority without alleging their relationship.[^150] On automatic review, the Supreme Court En Banc modified the conviction to simple rape carrying *reclusion perpetua* and adjusted damages to P50,000.00 civil indemnity, P100,000.00 moral damages and P25,000.00 exemplary damages, holding that Section 14(2) bars qualified rape unless both minority and relationship are specifically alleged.[^151]
+Florencio Francisco was sentenced to death by the trial court for qualified rape of his 14-year-old daughter under a Complaint that alleged minority without alleging their relationship.[^152] On automatic review, the Supreme Court En Banc modified the conviction to simple rape carrying *reclusion perpetua* and adjusted damages to P50,000.00 civil indemnity, P100,000.00 moral damages and P25,000.00 exemplary damages, holding that Section 14(2) bars qualified rape unless both minority and relationship are specifically alleged.[^153]
 
 ### [*People v. Manansala*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55832): Variance for Identical Drug Quantity
 
-Charged with illegal sale of 750 grams of marijuana "found in his possession and control", Chad Manansala was convicted by Regional Trial Court Branch 74 of Olongapo City and the Court of Appeals of illegal possession of the same 750 grams (*reclusion perpetua* and P750,000.00 fine with subsidiary imprisonment).[^152] Affirming the conviction, the Supreme Court held that Section 14(2) is satisfied when the Information charges sale of the exact same single object proved to be illegally possessed.[^153]
+Charged with illegal sale of 750 grams of marijuana "found in his possession and control", Chad Manansala was convicted by Regional Trial Court Branch 74 of Olongapo City and the Court of Appeals of illegal possession of the same 750 grams (*reclusion perpetua* and P750,000.00 fine with subsidiary imprisonment).[^154] Affirming the conviction, the Supreme Court held that Section 14(2) is satisfied when the Information charges sale of the exact same single object proved to be illegally possessed.[^155]
 
 ### [*Pecho v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/34090): Factual Recitals Control Over Caption
 
-Convicted by the Sandiganbayan under Section 3(e) of Republic Act No. 3019 and modified by the Supreme Court to attempted estafa through falsification of documents (two years, four months and one day to 10 years and one day plus P2,000.00 fine), Odon Pecho sought reconsideration claiming denial of his right to be informed.[^154] The Supreme Court En Banc confirmed that factual recitals in the Information govern over statutory labels under the constitutional right to be informed, but set aside its earlier decision and acquitted Pecho because circumstantial evidence failed to prove conspiracy beyond reasonable doubt.[^155]
+Convicted by the Sandiganbayan under Section 3(e) of Republic Act No. 3019 and modified by the Supreme Court to attempted estafa through falsification of documents (two years, four months and one day to 10 years and one day plus P2,000.00 fine), Odon Pecho sought reconsideration claiming denial of his right to be informed.[^156] The Supreme Court En Banc confirmed that factual recitals in the Information govern over statutory labels under the constitutional right to be informed, but set aside its earlier decision and acquitted Pecho because circumstantial evidence failed to prove conspiracy beyond reasonable doubt.[^157]
 
 ### [*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581): Speedy Trial Contrasted with Speedy Disposition
 
-Provincial Treasurer Cesar Matas Cagang filed Rule 65 petitions seeking dismissal of Sandiganbayan cases over multi-year Ombudsman preliminary investigation delays from 2003 to 2011.[^156] Denying the petitions, lifting the temporary restraining order and abandoning *People v. Sandiganbayan, Fifth Division* on including fact-finding investigations, the Supreme Court En Banc quoted Section 14(2) to distinguish judicial speedy trial from Section 16 speedy disposition and ruled that Cagang waived his right by failing to timely invoke it.[^157]
+Provincial Treasurer Cesar Matas Cagang filed Rule 65 petitions seeking dismissal of Sandiganbayan cases over multi-year Ombudsman preliminary investigation delays from 2003 to 2011.[^158] Denying the petitions, lifting the temporary restraining order and abandoning *People v. Sandiganbayan, Fifth Division* on including fact-finding investigations, the Supreme Court En Banc quoted Section 14(2) to distinguish judicial speedy trial from Section 16 speedy disposition and ruled that Cagang waived his right by failing to timely invoke it.[^159]
 
 ### [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140): Prolonged Trial Delay and PAO Gross Negligence
 
-Charged with homicide in 2003 before Regional Trial Court Branch 80 of Morong, Rizal, Randy Dela Cruz and Ricky Vidanes suffered over 14 years of prosecution presentation and nearly 17 years of trial before conviction and Court of Appeals affirmance (with modified solidary P50,000.00 civil indemnity, P50,000.00 moral damages, P50,000.00 temperate damages and 6 percent interest).[^158] Granting their Rule 45 petition, the Supreme Court reversed, acquitted both petitioners for violation of Section 14(2) speedy trial without prejudice to civil action, ordered their release and issued show-cause orders against the judges, prosecutors and defense lawyers.[^159]
+Charged with homicide in 2003 before Regional Trial Court Branch 80 of Morong, Rizal, Randy Dela Cruz and Ricky Vidanes suffered over 14 years of prosecution presentation and nearly 17 years of trial before conviction and Court of Appeals affirmance (with modified solidary P50,000.00 civil indemnity, P50,000.00 moral damages, P50,000.00 temperate damages and 6 percent interest).[^160] Granting their Rule 45 petition, the Supreme Court reversed, acquitted both petitioners for violation of Section 14(2) speedy trial without prejudice to civil action, ordered their release and issued show-cause orders against the judges, prosecutors and defense lawyers.[^161]
 
 ### [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535): Evidentiary Waiver and 12-Year Speedy Trial Delay
 
-In consolidated petitions from the 1991 hazing death of Leonardo Villa, the Supreme Court held that accelerating Fidelito Dizon's trial schedule denied his Section 14(2) right to present evidence without requiring remand given the complete record. It also affirmed the Court of Appeals speedy-trial dismissal of four co-accused whose trial began nearly 12 years after arraignment.[^160] The Supreme Court dismissed the case against deceased petitioner Artemio Villareal and modified the convictions of Dizon and four co-accused to reckless imprudence resulting in homicide (four months and one day to four years and two months, with solidary P50,000.00 civil indemnity, P1,000,000.00 moral damages and 12 percent interest from finality).[^161]
+In consolidated petitions from the 1991 hazing death of Leonardo Villa, the Supreme Court held that accelerating Fidelito Dizon's trial schedule denied his Section 14(2) right to present evidence without requiring remand given the complete record. It also affirmed the Court of Appeals speedy-trial dismissal of four co-accused whose trial began nearly 12 years after arraignment.[^162] The Supreme Court dismissed the case against deceased petitioner Artemio Villareal and modified the convictions of Dizon and four co-accused to reckless imprudence resulting in homicide (four months and one day to four years and two months, with solidary P50,000.00 civil indemnity, P1,000,000.00 moral damages and 12 percent interest from finality).[^163]
 
-### [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186): Statutory 80-Day Limit Under R.A. No. 8493
+### [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186): Historical 80-Day Transition and Unjustified Delay
 
-After Pasig election canvassers were arraigned on 321 consolidated election-offense Informations, repeated prosecutorial absences and refusals to proceed delayed trial for 111 days, leading Regional Trial Court Branch 158 of Pasig City and the Court of Appeals to dismiss the cases.[^162] Denying the People's Rule 45 petition, the Supreme Court affirmed the dismissal, holding that exceeding the 80-day limit under Rule 119, Section 6 and Republic Act No. 8493 without valid exclusions violated Section 14(2) and operated as an acquittal.[^163]
+After the accused pleaded to the 321 election-offense Informations treated as a single offense, 111 days passed between their June 2001 arraignment and their motion to dismiss. The Regional Trial Court of Pasig City, Branch 158 dismissed the cases.[^164] The Supreme Court denied the People's petition for review and affirmed the Court of Appeals' joint decision upholding the dismissal. It found no grave abuse of discretion in applying the then-governing 80-day transitional limit under Rule 119, Section 6 where the prosecution's claimed exclusions did not justify the delay. Dismissal for denial of speedy trial had the effect of acquittal.[^165]
 
 ### [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html): Speedy Trial in Military Court-Martial Review
 
-Arrested in April 1990 over the 1989 coup attempt, Lt. Col. Marcelino Malajacan remained detained for over three years without military appellate action even after General Court Martial No. 8 dismissed the remaining charge on prescription.[^164] Denying the military officials' Rule 45 petition and affirming the Court of Appeals grant of habeas corpus, the Supreme Court En Banc relied on the speedy trial guarantee in Section 14(2), noting that Section 16 extends speedy disposition to all judicial, quasi-judicial and administrative bodies, to hold that military personnel retain constitutional speedy-trial protections despite the lack of review deadlines in the Articles of War.[^165]
+Arrested in April 1990 over the 1989 coup attempt, Lt. Col. Marcelino Malajacan remained detained for over three years without military appellate action even after General Court Martial No. 8 dismissed the remaining charge on prescription.[^166] Denying the military officials' Rule 45 petition and affirming the Court of Appeals grant of habeas corpus, the Supreme Court En Banc relied on the speedy trial guarantee in Section 14(2), noting that Section 16 extends speedy disposition to all judicial, quasi-judicial and administrative bodies, to hold that military personnel retain constitutional speedy-trial protections despite the lack of review deadlines in the Articles of War.[^167]
 
 ### [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467): Collegial Deliberation and Acquittal Without Remand
 
-Imelda R. Marcos was convicted by a Sandiganbayan First Division majority after an informal restaurant lunch bypassed two members of a Special Division and the Special Division was dissolved.[^166] Granting reconsideration, the Supreme Court En Banc acquitted Marcos on reasonable doubt under Section 14(2), annulled the judgment for violating due process and collegial deliberation and held that over six years of delay since indictment barred remand under Sections 14(2) and 16.[^167]
+Imelda R. Marcos was convicted by a Sandiganbayan First Division majority after an informal restaurant lunch bypassed two members of a Special Division and the Special Division was dissolved.[^168] Granting reconsideration, the Supreme Court En Banc acquitted Marcos on reasonable doubt under Section 14(2), annulled the judgment for violating due process and collegial deliberation and held that over six years of delay since indictment barred remand under Sections 14(2) and 16.[^169]
 
 ### [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069): Prohibition on Rule 23 Foreign Depositions
 
-In a prosecution for other deceits in the Manila Metropolitan Trial Court, the court allowed the frail complaining witness's oral deposition to be taken before a Philippine consul in Laos under Rule 23, which Regional Trial Court Branch 27 nullified and the Court of Appeals reinstated.[^168] Granting the accused's Rule 45 petition, the Supreme Court reversed the Court of Appeals and reinstated the Regional Trial Court order, holding that Section 15, Rule 119 governs unavailable prosecution witnesses and foreign Rule 23 depositions violate Section 14(2) confrontation.[^169]
+In a prosecution for other deceits in the Manila Metropolitan Trial Court, the court allowed the frail complaining witness's oral deposition to be taken before a Philippine consul in Laos under Rule 23, which Regional Trial Court Branch 27 nullified and the Court of Appeals reinstated.[^170] Granting the accused's Rule 45 petition, the Supreme Court reversed the Court of Appeals and reinstated the Regional Trial Court order, holding that Section 15, Rule 119 governs unavailable prosecution witnesses and foreign Rule 23 depositions violate Section 14(2) confrontation.[^171]
 
 ### [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855): Safeguarded Written Interrogatories Abroad
 
-In prosecutions for qualified trafficking, illegal recruitment and estafa before Regional Trial Court Branch 88 of Sto. Domingo, Nueva Ecija, the trial court allowed taking Mary Jane Veloso's deposition by written interrogatories under strict safeguards while she was detained on death row in Indonesia, which the Court of Appeals reversed.[^170] Distinguishing [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069),[^171] the Supreme Court reversed the Court of Appeals and reinstated the trial court resolution with modification for consular taking, holding that written cross-interrogatories and trial-judge observation satisfied Section 14(2).[^172]
+In prosecutions for qualified trafficking, illegal recruitment and estafa before Regional Trial Court Branch 88 of Sto. Domingo, Nueva Ecija, the trial court allowed taking Mary Jane Veloso's deposition by written interrogatories under strict safeguards while she was detained on death row in Indonesia, which the Court of Appeals reversed.[^172] Distinguishing [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069),[^173] the Supreme Court reversed the Court of Appeals and reinstated the trial court resolution with modification for consular taking, holding that written cross-interrogatories and trial-judge observation satisfied Section 14(2).[^174]
 
 ### [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209): Implied Waiver of Cross-Examination
 
-Charged with estafa of US\$50,955.70 in Regional Trial Court Branch 44 of Manila, Kim Liong repeatedly postponed hearings and changed counsel after a prosecution witness's direct examination, prompting the court to declare cross-examination waived and the Court of Appeals to deny certiorari.[^173] Denying his Rule 45 petition and affirming the Court of Appeals while noting Section 14(1) by quotation, the Supreme Court held that dilatory conduct waived his Section 14(2) confrontation right and left the direct testimony on record.[^174]
+Charged with estafa of US\$50,955.70 in Regional Trial Court Branch 44 of Manila, Kim Liong repeatedly postponed hearings and changed counsel after a prosecution witness's direct examination, prompting the court to declare cross-examination waived and the Court of Appeals to deny certiorari.[^175] Denying his Rule 45 petition and affirming the Court of Appeals while noting Section 14(1) by quotation, the Supreme Court held that dilatory conduct waived his Section 14(2) confrontation right and left the direct testimony on record.[^176]
 
 ### [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625): Hearsay Statements Outside Res Gestae
 
-Anecito Estibal was convicted of raping his 13-year-old daughter (*reclusion perpetua* without parole, P75,000.00 civil indemnity, P75,000.00 moral damages and P25,000.00 exemplary damages) based on statements the non-testifying complainant made to barangay tanods and police.[^175] On automatic review, the Supreme Court reversed, acquitted Estibal and ordered his immediate release because the deliberate statements lacked spontaneity for *res gestae* and violated Section 14(2) confrontation and presumption of innocence.[^176]
+Anecito Estibal was convicted of raping his 13-year-old daughter (*reclusion perpetua* without parole, P75,000.00 civil indemnity, P75,000.00 moral damages and P25,000.00 exemplary damages) based on statements the non-testifying complainant made to barangay tanods and police.[^177] On automatic review, the Supreme Court reversed, acquitted Estibal and ordered his immediate release because the deliberate statements lacked spontaneity for *res gestae* and violated Section 14(2) confrontation and presumption of innocence.[^178]
 
 ### [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256): Uncross-Examined Lone Eyewitness Testimony
 
-Marlon Ortillas was convicted of murder (*reclusion perpetua* and P100,000.00 indemnity) after repeated resets caused by counsel's illness, judge's leave, a typhoon and missing subpoenas led the trial judge to refuse PAO counsel's request to cross-examine the lone eyewitness.[^177] Reversing the trial court, acquitting Ortillas on reasonable doubt, ordering his immediate release and admonishing the PAO, the Supreme Court held that denying cross-examination violated Section 14(2) and required expunging the direct testimony.[^178]
+Marlon Ortillas was convicted of murder (*reclusion perpetua* and P100,000.00 indemnity) after repeated resets caused by counsel's illness, judge's leave, a typhoon and missing subpoenas led the trial judge to refuse PAO counsel's request to cross-examine the lone eyewitness.[^179] Reversing the trial court, acquitting Ortillas on reasonable doubt, ordering his immediate release and admonishing the PAO, the Supreme Court held that denying cross-examination violated Section 14(2) and required expunging the direct testimony.[^180]
 
 ### [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947): Uninvoked Compulsory Process
 
-Metrobank manager Carlos L. Tanenggee was convicted on five counts of estafa through falsification of commercial documents, which the Court of Appeals affirmed while adding indemnity in the first case (P16,000,000.00, P16,000,000.00, P6,000,000.00, P2,000,000.00 and P3,000,000.00 across the five cases with 18 percent annual interest).[^179] Denying his Rule 45 petition and affirming the Court of Appeals with modified minimum terms of four years and two months of *prision correccional* (to 20 years *reclusion temporal*), the Supreme Court rejected his witness-suppression claim because he never invoked compulsory process under Section 14(2).[^180]
+Metrobank manager Carlos L. Tanenggee was convicted on five counts of estafa through falsification of commercial documents, which the Court of Appeals affirmed while adding indemnity in the first case (P16,000,000.00, P16,000,000.00, P6,000,000.00, P2,000,000.00 and P3,000,000.00 across the five cases with 18 percent annual interest).[^181] Denying his Rule 45 petition and affirming the Court of Appeals with modified minimum terms of four years and two months of *prision correccional* (to 20 years *reclusion temporal*), the Supreme Court rejected his witness-suppression claim because he never invoked compulsory process under Section 14(2).[^182]
 
 ### [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html): Judicial Discipline for Denying Forensic Process
 
-In consolidated administrative complaints, Regional Trial Court Branch 39 Judge Luis D. Dictado denied an indigent accused's motion in a grave threats case to transmit NBI-examined documents to the PC Crime Laboratory for handwriting re-examination and later convicted him.[^181] The Supreme Court En Banc held that the denial violated the accused's Section 14(2) right to compulsory process and dismissed Judge Dictado from the service with prejudice to reinstatement while preserving earned leave benefits.[^182]
+In consolidated administrative complaints, Regional Trial Court Branch 39 Judge Luis D. Dictado denied an indigent accused's motion in a grave threats case to transmit NBI-examined documents to the PC Crime Laboratory for handwriting re-examination and later convicted him.[^183] The Supreme Court En Banc held that the denial violated the accused's Section 14(2) right to compulsory process and dismissed Judge Dictado from the service with prejudice to reinstatement while preserving earned leave benefits.[^184]
 
 ### [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093): Mandatory Presence Stages and Bail Conditions
 
-Charged with child abuse under Republic Act No. 7610, Manolet Lavides was granted bail at P80,000.00 per case (P800,000.00 total) subject to conditions, including condition (d) requiring arraignment prior to bail approval, which the Court of Appeals declared moot after he was arraigned.[^183] Setting aside the Court of Appeals decision and validating the trial court orders except void condition (d), the Supreme Court held that bail cannot be conditioned on prior arraignment and listed the three non-waivable presence stages under Section 14(2).[^184]
+Charged with child abuse under Republic Act No. 7610, Manolet Lavides was granted bail at P80,000.00 per case (P800,000.00 total) subject to conditions, including condition (d) requiring arraignment prior to bail approval, which the Court of Appeals declared moot after he was arraigned.[^185] Setting aside the Court of Appeals decision and validating the trial court orders except void condition (d), the Supreme Court held that bail cannot be conditioned on prior arraignment and listed the three non-waivable presence stages under Section 14(2).[^186]
 
 ### [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521): Jumping Bail and Constructive Docket Notice
 
-Mary Helen Estrada jumped bail after the prosecution rested in her estafa trial (P68,700.00), was convicted in absentia in 1997 (12 to 24 years imprisonment and P68,700.00 restitution) and appealed untimely in 2000 after her 1999 arrest.[^185] Denying habeas corpus and partly granting her Rule 45 petition solely to correct the illegal sentence under Article 315's over-P12,000.00-to-P22,000.00 bracket (an excess of P46,700.00 over P22,000.00) to two years of *prision correccional* to 11 years of *prision mayor*, the Supreme Court held under Section 14(2) that jumping bail waived presence and charged her with constructive notice including docket promulgation.[^186]
+Mary Helen Estrada jumped bail after the prosecution rested in her estafa trial (P68,700.00), was convicted in absentia in 1997 (12 to 24 years imprisonment and P68,700.00 restitution) and appealed untimely in 2000 after her 1999 arrest.[^187] Denying habeas corpus and partly granting her Rule 45 petition solely to correct the illegal sentence under Article 315's over-P12,000.00-to-P22,000.00 bracket (an excess of P46,700.00 over P22,000.00) to two years of *prision correccional* to 11 years of *prision mayor*, the Supreme Court held under Section 14(2) that jumping bail waived presence and charged her with constructive notice including docket promulgation.[^188]
 
 ### [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147): Void Conviction of Unarraigned Fugitive
 
-Rogelio Caloring and co-accused, including unarraigned and at-large Rey Alada, were convicted of kidnapping for ransom by Regional Trial Court Branch 225 of Quezon City, which the Court of Appeals affirmed with modified solidary awards of P100,000.00 civil indemnity, P100,000.00 moral damages and P100,000.00 exemplary damages each plus 6 percent interest.[^187] Following Caloring's death pending appeal, the Supreme Court dismissed the case against Caloring and vacated Alada's conviction without prejudice, holding that Section 14(2) prohibits trial in absentia before arraignment.[^188]
+Rogelio Caloring and co-accused, including unarraigned and at-large Rey Alada, were convicted of kidnapping for ransom by Regional Trial Court Branch 225 of Quezon City, which the Court of Appeals affirmed with modified solidary awards of P100,000.00 civil indemnity, P100,000.00 moral damages and P100,000.00 exemplary damages each plus 6 percent interest.[^189] Following Caloring's death pending appeal, the Supreme Court dismissed the case against Caloring and vacated Alada's conviction without prejudice, holding that Section 14(2) prohibits trial in absentia before arraignment.[^190]
 
 ### [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html): Escape After Arraignment and Appellate Standing
 
-After pleading not guilty and being identified by three victims in a highway robbery with homicide trial, Rex Magumnang escaped from hospital custody, was tried and convicted in absentia alongside Omar Mapalao (*reclusion perpetua*, P60,000.00 death indemnity and actual damages of P40,000.00, P14,000.00 and P3,700.00) and appealed while at large.[^189] The Supreme Court En Banc affirmed the decision in toto, holding that trial and promulgation in absentia complied with Section 14(2) while a fugitive loses standing to appeal unless he surrenders or is arrested within 15 days.[^190]
+After pleading not guilty and being identified by three victims in a highway robbery with homicide trial, Rex Magumnang escaped from hospital custody, was tried and convicted in absentia alongside Omar Mapalao (*reclusion perpetua*, P60,000.00 death indemnity and actual damages of P40,000.00, P14,000.00 and P3,700.00) and appealed while at large.[^191] The Supreme Court En Banc affirmed the decision in toto, holding that trial and promulgation in absentia complied with Section 14(2) while a fugitive loses standing to appeal unless he surrenders or is arrested within 15 days.[^192]
 
 ### [*Visbal v. Vanilla*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058): Premature Archiving Instead of Trial in Absentia
 
-Municipal Trial Court in Cities Judge Wenceslao B. Vanilla immediately archived a criminal case upon issuing an arrest warrant after the arraigned accused changed address without notice.[^191] Adopting the Office of the Court Administrator report that quoted Section 14(2) on the three requisites of trial in absentia, the Supreme Court fined Judge Vanilla P10,000.00 with a stern warning for gross ignorance of Administrative Circular No. 7-A-92.[^192]
+Municipal Trial Court in Cities Judge Wenceslao B. Vanilla immediately archived a criminal case upon issuing an arrest warrant after the arraigned accused changed address without notice.[^193] Adopting the Office of the Court Administrator report that quoted Section 14(2) on the three requisites of trial in absentia, the Supreme Court fined Judge Vanilla P10,000.00 with a stern warning for gross ignorance of Administrative Circular No. 7-A-92.[^194]
 
 ### [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html): 1973-to-1987 Continuity on Trial in Absentia
 
-Arraigned in 1981 for forcible abduction with rape, Joselito Agbulos jumped bail after the prosecution rested in 1984 and was convicted in absentia in 1985 (*reclusion perpetua* and P20,000.00 indemnity).[^193] Dismissing his fugitive appeal and remanding for issuance of the mittimus, the Supreme Court applied Article IV, Section 19 of the 1973 Constitution (reproduced verbatim in Article III, Section 14(2) of the 1987 Constitution) to hold that escape waives trial notice and presence except at identification.[^194]
+Arraigned in 1981 for forcible abduction with rape, Joselito Agbulos jumped bail after the prosecution rested in 1984 and was convicted in absentia in 1985 (*reclusion perpetua* and P20,000.00 indemnity).[^195] Dismissing his fugitive appeal and remanding for issuance of the mittimus, the Supreme Court applied Article IV, Section 19 of the 1973 Constitution (reproduced verbatim in Article III, Section 14(2) of the 1987 Constitution) to hold that escape waives trial notice and presence except at identification.[^196]
 
 ## Related Provisions
 
-- **1987 Constitution, Article III, Section 1 (Due Process Clause):** General guarantee of due process before deprivation of life, liberty or property, distinguished from Section 14(1) as the specific direct root of criminal notice in [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980)[^195] and applied alongside Section 14 in [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324).[^196]
-- **1987 Constitution, Article III, Section 12 (Custodial Investigation Rights):** Governs custodial investigation and choice of counsel during custodial interrogation, distinguished from trial representation under Section 14(2) in [*People v. Larrañaga*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46750)[^197], held inapplicable to an employer's administrative inquiry in [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947)[^198] and applied together with Section 14(2) in [*People v. Santocildes, Jr.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36931).[^199]
-- **Constitution, Article III, Section 13 (Right to Bail):** Applied together with Section 14(2) in [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093)[^200] to invalidate conditioning bail approval on prior arraignment and in [*Belleza v. Macasa*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49452)[^201] to disbar counsel who pocketed bail money.
-- **1987 Constitution, Article III, Section 16 (Speedy Disposition of Cases):** Covers pre-trial, trial and post-trial delays before judicial, quasi-judicial or administrative bodies, contrasted with Section 14(2) speedy trial in [*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581)[^202] and applied alongside Section 14(2) in [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html),[^203] [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467),[^204] [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186),[^205] [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535)[^206] and [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886).[^207]
-- **1973 Constitution, Article IV, Section 19:** Earlier constitutional guarantee of criminal trial rights and trial in absentia reproduced verbatim in Article III, Section 14(2), applied in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^208] and discussed in [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655).[^209]
-- **Republic Act No. 8493 (Speedy Trial Act) and Rule 119, Rules of Court:** Operationalize the constitutional right to a speedy trial through statutory deadlines, exclusions and arraignment-to-trial limits applied in [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186)[^210] and [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140),[^211] while Section 15, Rule 119 governs conditional examination of unavailable prosecution witnesses in [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^212] and [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855).[^213]
-- **Rules 110, 112, 115, 116, 117, 120, 130, 132, 133 and 23, Rules of Court:** Implement Information sufficiency and amendments (Rule 110 in [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857),[^214] [*Villarba v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66301)[^215] and [*People v. Talaue*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69620)[^216]), preliminary investigation (Rule 112 in [*Estrada v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58819)[^217] and [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324)[^218]), rights of accused at trial (Rule 115 in [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209)[^219] and [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256)[^220]), bill of particulars and forensic production (Rule 116 in [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980)[^221] and [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html)[^222]), waiver of defects (Rule 117 in [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147)[^223]), variance and promulgation (Rule 120 in [*Pineda v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68954),[^224] [*People v. Manansala*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55832)[^225] and [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521)[^226]), hearsay and *res gestae* (Rule 130 in [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625)[^227]), cross-examination and proof (Rules 132 and 133 in [*Aguirre v. People*](https://lawphil.net/judjuris/juri1987/oct1987/gr_l-56013_1987.html)[^228] and [*Pecho v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/34090)[^229]) and civil depositions abroad (Rule 23 in [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855)[^230]).
+- **1987 Constitution, Article III, Section 1 (Due Process Clause):** General guarantee of due process before deprivation of life, liberty or property, distinguished from Section 14(1) as the specific direct root of criminal notice in [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980)[^197] and applied alongside Section 14 in [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324).[^198]
+- **1987 Constitution, Article III, Section 12 (Custodial Investigation Rights):** Governs custodial investigation and choice of counsel during custodial interrogation, distinguished from trial representation under Section 14(2) in [*People v. Larrañaga*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46750)[^199], held inapplicable to an employer's administrative inquiry in [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947)[^200] and applied together with Section 14(2) in [*People v. Santocildes, Jr.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36931).[^201]
+- **Constitution, Article III, Section 13 (Right to Bail):** Applied together with Section 14(2) in [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093)[^202] to invalidate conditioning bail approval on prior arraignment and in [*Belleza v. Macasa*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49452)[^203] to disbar counsel who pocketed bail money.
+- **1987 Constitution, Article III, Section 16 (Speedy Disposition of Cases):** Covers pre-trial, trial and post-trial delays before judicial, quasi-judicial or administrative bodies, contrasted with Section 14(2) speedy trial in [*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581)[^204] and applied alongside Section 14(2) in [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html),[^205] [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467),[^206] [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186),[^207] [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535)[^208] and [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886).[^209]
+- **1973 Constitution, Article IV, Section 19:** Earlier constitutional guarantee of criminal trial rights and trial in absentia reproduced verbatim in Article III, Section 14(2), applied in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html)[^210] and discussed in [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655).[^211]
+- **Republic Act No. 8493 (Speedy Trial Act) and Rule 119, Rules of Court:** Operationalize the constitutional right to a speedy trial through statutory deadlines, exclusions and arraignment-to-trial limits applied in [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186)[^212] and [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140),[^213] while Section 15, Rule 119 governs conditional examination of unavailable prosecution witnesses in [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^214] and [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855).[^215]
+- **Rules 110, 112, 115, 116, 117, 120, 130, 132, 133 and 23, Rules of Court:** Implement Information sufficiency and amendments (Rule 110 in [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857),[^216] [*Villarba v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66301)[^217] and [*People v. Talaue*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69620)[^218]), preliminary investigation (Rule 112 in [*Estrada v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58819)[^219] and [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324)[^220]), rights of accused at trial (Rule 115 in [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209)[^221] and [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256)[^222]), bill of particulars and forensic production (Rule 116 in [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980)[^223] and [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html)[^224]), waiver of defects (Rule 117 in [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147)[^225]), variance and promulgation (Rule 120 in [*Pineda v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68954),[^226] [*People v. Manansala*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55832)[^227] and [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521)[^228]), hearsay and *res gestae* (Rule 130 in [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625)[^229]), cross-examination and proof (Rules 132 and 133 in [*Aguirre v. People*](https://lawphil.net/judjuris/juri1987/oct1987/gr_l-56013_1987.html)[^230] and [*Pecho v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/34090)[^231]) and civil depositions abroad (Rule 23 in [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855)[^232]).
 
 ## Key Cases
 
-- [*Aguirre v. People*](https://lawphil.net/judjuris/juri1987/oct1987/gr_l-56013_1987.html):[^231] A Sandiganbayan conviction for direct bribery (two months and one day *arresto mayor*, six years and one day special temporary disqualification, P50.00 fine, P50.00 indemnity and costs) based solely on one employee's uncorroborated account was reversed and the accused acquitted under Section 14(2) because reasonable doubt remained.
-- [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html):[^232] An accused who escaped after arraignment and identification in a highway robbery with homicide trial was validly tried and sentenced in absentia (*reclusion perpetua*, P60,000.00 death indemnity and actual damages of P40,000.00, P14,000.00 and P3,700.00) under Section 14(2), while forfeiting standing to appeal while at large.
-- [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html):[^233] Applying Article IV, Section 19 of the 1973 Constitution reproduced verbatim in Article III, Section 14(2), the Supreme Court dismissed a fugitive's appeal and remanded for mittimus where he jumped bail after arraignment in a forcible abduction with rape trial (*reclusion perpetua* and P20,000.00 indemnity).
-- [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html):[^234] Denying an indigent grave-threats defendant's motion to transmit NBI-examined documents to the PC Crime Laboratory violated his Section 14(2) right to compulsory process and formed one ground for dismissing the trial judge from the service while preserving earned leave benefits.
-- [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html):[^235] Detaining a military officer for over three years awaiting court-martial review after dismissal on prescription violated the right to a speedy trial under Section 14(2) despite no time limit in the Articles of War, requiring affirmance of the Court of Appeals grant of habeas corpus.
-- [*Pecho v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/34090):[^236] The Supreme Court En Banc confirmed that factual recitals in an Information control over its statutory caption under the right to be informed, but set aside its prior conviction and acquitted the accused of attempted estafa through falsification for insufficient proof of conspiracy.
-- [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467):[^237] The Supreme Court En Banc acquitted Imelda R. Marcos for failure of proof beyond reasonable doubt, voided the Sandiganbayan judgment for lack of collegial deliberation and held that over six years of delay since indictment barred remand under Sections 14(2) and 16.
-- [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655):[^238] Perfunctory representation by three successive *de officio* counsels in a capital rape case (death penalty and P75,000.00 indemnity) violated Section 14(2) and required setting aside the judgment, remanding for trial and admonishing the lawyers.
-- [*People v. Santocildes, Jr.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36931):[^239] Representation at a rape trial (*reclusion perpetua* and P50,000.00 indemnity) by a non-lawyer violated Section 14(2) regardless of perceived skill, requiring vacatur and remand for a new trial.
-- [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093):[^240] Setting aside the Court of Appeals decision while preserving P80,000.00-per-case bail (P800,000.00 total), the Supreme Court voided a bail condition requiring prior arraignment and identified arraignment, identification and non-light promulgation as non-waivable presence stages under Section 14(2).
-- [*People v. Francisco*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50115):[^241] Failure to allege father-daughter relationship alongside minority in a rape Complaint barred qualified rape and death under Section 14(2), reducing conviction to simple rape (*reclusion perpetua*, P50,000.00 civil indemnity, P100,000.00 moral damages and P25,000.00 exemplary damages).
-- [*People v. Liwanag*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52584):[^242] Affirming a highway robbery with multiple rape conviction (*reclusion perpetua*, P20,000.00 litigation expenses and attorney's fees and return of P60.00) while reducing moral damages from P1,000,000.00 to P50,000.00, the Supreme Court held that Section 14(2) effective assistance is measured by reasonableness and fair trial.
-- [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256):[^243] Refusing cross-examination of the lone eyewitness in a murder trial (*reclusion perpetua* and P100,000.00 indemnity) without valid waiver violated Section 14(2), requiring expungement of direct testimony and acquittal on reasonable doubt.
-- [*People v. Larrañaga*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46750):[^244] Appointing *counsel de officio* after *counsel de parte* walked out did not violate Section 14(2) because choice of counsel at trial is non-plenary, with convictions affirmed as modified to impose death in CBU-45303, *reclusion perpetua* in CBU-45304, reduced terms for a minor and solidary P100,000.00 civil indemnity, P25,000.00 temperate, P150,000.00 moral and P100,000.00 exemplary damages in each case.
-- [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521):[^245] Jumping bail in a P68,700.00 estafa case waived trial presence and charged the accused with constructive notice including docket promulgation under Section 14(2), though her illegal sentence was modified under Article 315's P12,000.00-to-P22,000.00 bracket (P46,700.00 excess) to two years *prision correccional* to 11 years *prision mayor*.
-- [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186):[^246] Affirming the Court of Appeals affirmance of dismissal of 321 consolidated election-offense cases, the Supreme Court held that 111 days of unjustified prosecutorial delay after arraignment exceeded the 80-day limit under Rule 119 and Republic Act No. 8493 and violated Section 14(2).
-- [*Spouses Romualdez v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/45210):[^247] Denying a petition against COMELEC En Banc resolutions, the Supreme Court held that facial vagueness challenges do not apply to penal laws and Section 45(j) of Republic Act No. 8189 satisfies fair notice under Section 14(1) and (2) as applied.
-- [*Belleza v. Macasa*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49452):[^248] Collecting P30,000.00 attorney's fees and P18,000.00 bail money while abandoning a detained client's defense violated Section 14(2) right to counsel and Section 13 right to bail, resulting in immediate disbarment and restitution with 12 percent annual interest.
-- [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879):[^249] Reversing Sandiganbayan denials, the Supreme Court ordered NBI forensic referral of original prosecution vouchers in court custody because due process under Section 14 gives the accused a reasonable opportunity to present his defense.
-- [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535):[^250] Accelerating defense dates violated Section 14(2) right to present evidence without requiring remand on a complete record while a 12-year trial delay violated speedy trial for four co-accused, with remaining accused convicted of reckless imprudence resulting in homicide (four months and one day to four years and two months, P50,000.00 civil indemnity, P1,000,000.00 moral damages and 12 percent interest).
-- [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069):[^251] Reversing the Court of Appeals and reinstating the Regional Trial Court disallowance, the Supreme Court held that taking an unavailable prosecution witness's oral deposition abroad under Rule 23 violates Section 14(2) confrontation and Section 15, Rule 119.
-- [*People v. Manansala*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55832):[^252] Affirming a marijuana possession conviction (*reclusion perpetua* and P750,000.00 fine with subsidiary imprisonment) under an illegal-sale Information charging the same 750 grams "found in his possession and control", the Supreme Court held that single-object inclusion satisfies Section 14(2).
-- [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947):[^253] Affirming five convictions for estafa through falsification with modified minimum terms of four years and two months of *prision correccional* (and P16,000,000.00, P16,000,000.00, P6,000,000.00, P2,000,000.00 and P3,000,000.00 indemnities at 18 percent annual interest), the Supreme Court held that an accused who never invoked Section 14(2) compulsory process cannot claim witness suppression.
-- [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625):[^254] Reversing a rape conviction (*reclusion perpetua* without parole and P175,000.00 total damages) and acquitting the accused, the Supreme Court held that non-spontaneous statements of a non-testifying complainant are inadmissible hearsay violating Section 14(2) confrontation.
-- [*Estrada v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58819):[^255] Dismissing a Rule 65 certiorari petition, the Supreme Court En Banc held that preliminary investigation confers only statutory rights and does not trigger Section 14(2) or confrontation.
-- [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980):[^256] Partially granting certiorari in a P172,834,500.00 plunder case, the Supreme Court En Banc ordered a bill of particulars on six ultimate details, rooting the criminal right to information in Article III, Section 14(1).
-- [*Dichaves v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62632):[^257] Dismissing certiorari and affirming Ombudsman plunder resolutions alleging P4,097,804,173.17 ill-gotten wealth, P1,102,965,607.50 GSIS and P744,612,450.00 SSS purchases totaling P1,847,578,057.50, P189,700,000.00 commissions and P3,233,104,173.17 deposits, the Supreme Court held that a preliminary investigation respondent has no Section 14(2) right to cross-examine witnesses before standing trial.
-- [*People v. Saragena*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63489):[^258] Reversing a buy-bust conviction for 0.03 gram of shabu and acquitting the accused, the Supreme Court held that missing poseur-buyer testimony, night-time observation doubts and chain-of-custody gaps left reasonable doubt under Section 14(2).
-- [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209):[^259] Denying review and affirming denial of certiorari in a US\$50,955.70 estafa trial, the Supreme Court held that repeated postponements and counsel changes impliedly waived Section 14(2) cross-examination.
-- [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324):[^260] Annulment of Sandiganbayan orders and withdrawal of four P6,000,000.00 PDAF Informations were ordered because the Ombudsman withheld the complaint-affidavit from an unserved respondent, violating Sections 1 and 14.
-- [*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581):[^261] Denying certiorari on Ombudsman preliminary investigation delay under Section 16 while quoting Section 14(2) to distinguish judicial speedy trial, the Supreme Court En Banc abandoned *People v. Sandiganbayan, Fifth Division* on including fact-finding delay.
-- [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855):[^262] Distinguishing [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^263] and reinstating with modification a trial court order for Mary Jane Veloso's deposition by written interrogatories in Indonesia, the Supreme Court held that written cross-interrogatories and trial-judge presence satisfied Section 14(2).
-- [*Villarba v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66301):[^264] Affirming a hazing conviction (10 years and one day to 12 years imprisonment plus P77,305.44 compensatory, P200,000.00 moral and P102,280.00 attorney's fees and litigation expenses), the Supreme Court held that adding "III" to a victim's name required no re-arraignment and factual synonyms met the right to be informed.
-- [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147):[^265] Dismissing a kidnapping-for-ransom appeal upon the appellant's death while leaving P300,000.00 total damages per victim intact for non-appealing co-accused, the Supreme Court vacated the conviction of an unarraigned at-large co-accused without prejudice because Section 14(2) bars trial in absentia prior to arraignment.
-- [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886):[^266] Acquitting petitioners of Section 3(e), Republic Act No. 3019 while modifying their Republic Act No. 8291 convictions (one to three years and P3,000.00 fine for Ajijon and two to four years and P10,000.00 fine for Ismael), the Supreme Court rejected Section 14(2) notice and speedy-trial claims because their acts were alleged and they caused the proximal delay.
-- [*Board of Commissioners of the Bureau of Immigration v. Yuan Wenle*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69039):[^267] Nullifying a trial court habeas corpus ruling and ordering Bureau rule amendments, the Supreme Court En Banc cited Section 14(2) to bar administrative warrants from criminal offenses.
-- [*Conche v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68982):[^268] Recalling a final Court of Appeals entry of judgment in a life-imprisonment and P500,000.00-fine drug conviction and ordering an IBP investigation, the Supreme Court held that retained counsel's gross negligence and falsehoods deprived the accused of effective counsel under Section 14(2).
-- [*Pineda v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68954):[^269] Reversing an evasion-through-negligence conviction (three months to one year and two months plus eight years and one day disqualification) and acquitting the accused, the Supreme Court held that an Information omitting connivance and negligence violated Section 14(2).
-- [*People v. Talaue*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69620):[^270] Granting reconsideration and acquitting a mayor of unremitted GSIS premiums (reversing three to five years imprisonment and P20,000.00 fine), the Supreme Court rejected his Section 14(2) Information objection while acquitting him because the prosecution proved neither his duty to remit nor his intent not to remit.
-- [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857):[^271] Reversing an election gun-ban conviction (three to five years imprisonment, disqualification and firearm forfeiture) and acquitting the accused, the Supreme Court held that omitting the "public place" element rendered the Information fatally defective under Section 14(2).
-- [*Esponja v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70131):[^272] Reversing an illegal-explosives conviction and acquitting the accused, the Supreme Court held that exhibit photograph timestamps contradicting police testimony raised reasonable doubt defeating the presumption of regularity under Section 14(2).
-- [*Guo v. Senate*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70182):[^273] Dismissing a Rule 65 petition against Senate contempt and arrest orders, the Supreme Court En Banc held that Section 14(1) and (2) do not apply to legislative inquiries in aid of legislation.
-- [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140):[^274] Reversing homicide convictions (vacating 8-year-and-1-day to 14-year-and-8-month sentences and lower-court damage awards), the Supreme Court acquitted both accused for nearly 17 years of trial delay under Section 14(2) without prejudice to civil action and held that PAO gross negligence did not waive the right.
+- [*Aguirre v. People*](https://lawphil.net/judjuris/juri1987/oct1987/gr_l-56013_1987.html):[^233] A Sandiganbayan conviction for direct bribery (two months and one day *arresto mayor*, six years and one day special temporary disqualification, P50.00 fine, P50.00 indemnity and costs) based solely on one employee's uncorroborated account was reversed and the accused acquitted under Section 14(2) because reasonable doubt remained.
+- [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html):[^234] An accused who escaped after arraignment and identification in a highway robbery with homicide trial was validly tried and sentenced in absentia (*reclusion perpetua*, P60,000.00 death indemnity and actual damages of P40,000.00, P14,000.00 and P3,700.00) under Section 14(2), while forfeiting standing to appeal while at large.
+- [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html):[^235] Applying Article IV, Section 19 of the 1973 Constitution reproduced verbatim in Article III, Section 14(2), the Supreme Court dismissed a fugitive's appeal and remanded for mittimus where he jumped bail after arraignment in a forcible abduction with rape trial (*reclusion perpetua* and P20,000.00 indemnity).
+- [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html):[^236] Denying an indigent grave-threats defendant's motion to transmit NBI-examined documents to the PC Crime Laboratory violated his Section 14(2) right to compulsory process and formed one ground for dismissing the trial judge from the service while preserving earned leave benefits.
+- [*Abadia v. Court of Appeals*](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html):[^237] Detaining a military officer for over three years awaiting court-martial review after dismissal on prescription violated the right to a speedy trial under Section 14(2) despite no time limit in the Articles of War, requiring affirmance of the Court of Appeals grant of habeas corpus.
+- [*Pecho v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/34090):[^238] The Supreme Court En Banc confirmed that factual recitals in an Information control over its statutory caption under the right to be informed, but set aside its prior conviction and acquitted the accused of attempted estafa through falsification for insufficient proof of conspiracy.
+- [*Marcos v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467):[^239] The Supreme Court En Banc acquitted Imelda R. Marcos for failure of proof beyond reasonable doubt, voided the Sandiganbayan judgment for lack of collegial deliberation and held that over six years of delay since indictment barred remand under Sections 14(2) and 16.
+- [*People v. Bermas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36655):[^240] Perfunctory representation by three successive *de officio* counsels in a capital rape case (death penalty and P75,000.00 indemnity) violated Section 14(2) and required setting aside the judgment, remanding for trial and admonishing the lawyers.
+- [*People v. Santocildes, Jr.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36931):[^241] Representation at a rape trial (*reclusion perpetua* and P50,000.00 indemnity) by a non-lawyer violated Section 14(2) regardless of perceived skill, requiring vacatur and remand for a new trial.
+- [*Lavides v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093):[^242] Setting aside the Court of Appeals decision while preserving P80,000.00-per-case bail (P800,000.00 total), the Supreme Court voided a bail condition requiring prior arraignment and identified arraignment, identification and non-light promulgation as non-waivable presence stages under Section 14(2).
+- [*People v. Francisco*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50115):[^243] Failure to allege father-daughter relationship alongside minority in a rape Complaint barred qualified rape and death under Section 14(2), reducing conviction to simple rape (*reclusion perpetua*, P50,000.00 civil indemnity, P100,000.00 moral damages and P25,000.00 exemplary damages).
+- [*People v. Liwanag*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52584):[^244] Affirming a highway robbery with multiple rape conviction (*reclusion perpetua*, P20,000.00 litigation expenses and attorney's fees and return of P60.00) while reducing moral damages from P1,000,000.00 to P50,000.00, the Supreme Court held that Section 14(2) effective assistance is measured by reasonableness and fair trial.
+- [*People v. Ortillas*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256):[^245] Refusing cross-examination of the lone eyewitness in a murder trial (*reclusion perpetua* and P100,000.00 indemnity) without valid waiver violated Section 14(2), requiring expungement of direct testimony and acquittal on reasonable doubt.
+- [*People v. Larrañaga*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46750):[^246] Appointing *counsel de officio* after *counsel de parte* walked out did not violate Section 14(2) because choice of counsel at trial is non-plenary, with convictions affirmed as modified to impose death in CBU-45303, *reclusion perpetua* in CBU-45304, reduced terms for a minor and solidary P100,000.00 civil indemnity, P25,000.00 temperate, P150,000.00 moral and P100,000.00 exemplary damages in each case.
+- [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521):[^247] Jumping bail in a P68,700.00 estafa case waived trial presence and charged the accused with constructive notice including docket promulgation under Section 14(2), though her illegal sentence was modified under Article 315's P12,000.00-to-P22,000.00 bracket (P46,700.00 excess) to two years *prision correccional* to 11 years *prision mayor*.
+- [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186):[^248] The Supreme Court affirmed the Court of Appeals' decision upholding dismissal of the election-offense cases. The 111 days exceeded the 80-day transitional limit that governed the 2001 arraignment. The prosecution did not justify the claimed exclusions.
+- [*Spouses Romualdez v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/45210):[^249] Denying a petition against COMELEC En Banc resolutions, the Supreme Court held that facial vagueness challenges do not apply to penal laws and Section 45(j) of Republic Act No. 8189 satisfies fair notice under Section 14(1) and (2) as applied.
+- [*Belleza v. Macasa*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49452):[^250] Collecting P30,000.00 attorney's fees and P18,000.00 bail money while abandoning a detained client's defense violated Section 14(2) right to counsel and Section 13 right to bail, resulting in immediate disbarment and restitution with 12 percent annual interest.
+- [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879):[^251] Reversing Sandiganbayan denials, the Supreme Court ordered NBI forensic referral of original prosecution vouchers in court custody because due process under Section 14 gives the accused a reasonable opportunity to present his defense.
+- [*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535):[^252] Accelerating defense dates violated Section 14(2) right to present evidence without requiring remand on a complete record while a 12-year trial delay violated speedy trial for four co-accused, with remaining accused convicted of reckless imprudence resulting in homicide (four months and one day to four years and two months, P50,000.00 civil indemnity, P1,000,000.00 moral damages and 12 percent interest).
+- [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069):[^253] Reversing the Court of Appeals and reinstating the Regional Trial Court disallowance, the Supreme Court held that taking an unavailable prosecution witness's oral deposition abroad under Rule 23 violates Section 14(2) confrontation and Section 15, Rule 119.
+- [*People v. Manansala*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55832):[^254] Affirming a marijuana possession conviction (*reclusion perpetua* and P750,000.00 fine with subsidiary imprisonment) under an illegal-sale Information charging the same 750 grams "found in his possession and control", the Supreme Court held that single-object inclusion satisfies Section 14(2).
+- [*Tanenggee v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947):[^255] Affirming five convictions for estafa through falsification with modified minimum terms of four years and two months of *prision correccional* (and P16,000,000.00, P16,000,000.00, P6,000,000.00, P2,000,000.00 and P3,000,000.00 indemnities at 18 percent annual interest), the Supreme Court held that an accused who never invoked Section 14(2) compulsory process cannot claim witness suppression.
+- [*People v. Estibal*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625):[^256] Reversing a rape conviction (*reclusion perpetua* without parole and P175,000.00 total damages) and acquitting the accused, the Supreme Court held that non-spontaneous statements of a non-testifying complainant are inadmissible hearsay violating Section 14(2) confrontation.
+- [*Estrada v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58819):[^257] Dismissing a Rule 65 certiorari petition, the Supreme Court En Banc held that preliminary investigation confers only statutory rights and does not trigger Section 14(2) or confrontation.
+- [*Enrile v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60980):[^258] Partially granting certiorari in a P172,834,500.00 plunder case, the Supreme Court En Banc ordered a bill of particulars on six ultimate details, rooting the criminal right to information in Article III, Section 14(1).
+- [*Dichaves v. Office of the Ombudsman*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62632):[^259] Dismissing certiorari and affirming Ombudsman plunder resolutions alleging P4,097,804,173.17 ill-gotten wealth, P1,102,965,607.50 GSIS and P744,612,450.00 SSS purchases totaling P1,847,578,057.50, P189,700,000.00 commissions and P3,233,104,173.17 deposits, the Supreme Court held that a preliminary investigation respondent has no Section 14(2) right to cross-examine witnesses before standing trial.
+- [*People v. Saragena*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63489):[^260] Reversing a buy-bust conviction for 0.03 gram of shabu and acquitting the accused, the Supreme Court held that missing poseur-buyer testimony, night-time observation doubts and chain-of-custody gaps left reasonable doubt under Section 14(2).
+- [*Kim Liong v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209):[^261] Denying review and affirming denial of certiorari in a US\$50,955.70 estafa trial, the Supreme Court held that repeated postponements and counsel changes impliedly waived Section 14(2) cross-examination.
+- [*Labay v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64324):[^262] Annulment of Sandiganbayan orders and withdrawal of four P6,000,000.00 PDAF Informations were ordered because the Ombudsman withheld the complaint-affidavit from an unserved respondent, violating Sections 1 and 14.
+- [*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581):[^263] Denying certiorari on Ombudsman preliminary investigation delay under Section 16 while quoting Section 14(2) to distinguish judicial speedy trial, the Supreme Court En Banc abandoned *People v. Sandiganbayan, Fifth Division* on including fact-finding delay.
+- [*People v. Sergio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855):[^264] Distinguishing [*Go v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069)[^265] and reinstating with modification a trial court order for Mary Jane Veloso's deposition by written interrogatories in Indonesia, the Supreme Court held that written cross-interrogatories and trial-judge presence satisfied Section 14(2).
+- [*Villarba v. Court of Appeals*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66301):[^266] Affirming a hazing conviction (10 years and one day to 12 years imprisonment plus P77,305.44 compensatory, P200,000.00 moral and P102,280.00 attorney's fees and litigation expenses), the Supreme Court held that adding "III" to a victim's name required no re-arraignment and factual synonyms met the right to be informed.
+- [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147):[^267] Dismissing a kidnapping-for-ransom appeal upon the appellant's death while leaving P300,000.00 total damages per victim intact for non-appealing co-accused, the Supreme Court vacated the conviction of an unarraigned at-large co-accused without prejudice because Section 14(2) bars trial in absentia prior to arraignment.
+- [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886):[^268] Acquitting petitioners of Section 3(e), Republic Act No. 3019 while modifying their Republic Act No. 8291 convictions (one to three years and P3,000.00 fine for Ajijon and two to four years and P10,000.00 fine for Ismael), the Supreme Court rejected Section 14(2) notice and speedy-trial claims because their acts were alleged and they caused the proximal delay.
+- [*Board of Commissioners of the Bureau of Immigration v. Yuan Wenle*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69039):[^269] Nullifying a trial court habeas corpus ruling and ordering Bureau rule amendments, the Supreme Court En Banc cited Section 14(2) to bar administrative warrants from criminal offenses.
+- [*Conche v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68982):[^270] Recalling a final Court of Appeals entry of judgment in a life-imprisonment and P500,000.00-fine drug conviction and ordering an IBP investigation, the Supreme Court held that retained counsel's gross negligence and falsehoods deprived the accused of effective counsel under Section 14(2).
+- [*Pineda v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68954):[^271] Reversing an evasion-through-negligence conviction (three months to one year and two months plus eight years and one day disqualification) and acquitting the accused, the Supreme Court held that an Information omitting connivance and negligence violated Section 14(2).
+- [*People v. Talaue*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69620):[^272] Granting reconsideration and acquitting a mayor of unremitted GSIS premiums (reversing three to five years imprisonment and P20,000.00 fine), the Supreme Court rejected his Section 14(2) Information objection while acquitting him because the prosecution proved neither his duty to remit nor his intent not to remit.
+- [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857):[^273] Reversing an election gun-ban conviction (three to five years imprisonment, disqualification and firearm forfeiture) and acquitting the accused, the Supreme Court held that omitting the "public place" element rendered the Information fatally defective under Section 14(2).
+- [*Esponja v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70131):[^274] Reversing an illegal-explosives conviction and acquitting the accused, the Supreme Court held that exhibit photograph timestamps contradicting police testimony raised reasonable doubt defeating the presumption of regularity under Section 14(2).
+- [*Guo v. Senate*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70182):[^275] Dismissing a Rule 65 petition against Senate contempt and arrest orders, the Supreme Court En Banc held that Section 14(1) and (2) do not apply to legislative inquiries in aid of legislation.
+- [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140):[^276] Reversing homicide convictions (vacating 8-year-and-1-day to 14-year-and-8-month sentences and lower-court damage awards), the Supreme Court acquitted both accused for nearly 17 years of trial delay under Section 14(2) without prejudice to civil action and held that PAO gross negligence did not waive the right.
 
 ## Suggested Answers
 
@@ -854,53 +872,53 @@ Arraigned in 1981 for forcible abduction with rape, Joselito Agbulos jumped bail
 
 An accused is charged with grave threats based on threatening letters examined solely by an NBI handwriting expert. Lacking funds to hire a private expert, the accused moves before the trial court to transmit the questioned documents to the PC Crime Laboratory for an independent examination. The trial judge denies the motion to avoid making two government agencies clash and later convicts the accused. Was the denial valid under Article III, Section 14(2)?
 
-No, the denial violated the accused's constitutional right to compulsory process to secure the production of evidence in his behalf under Article III, Section 14(2). In [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html),[^275] the Supreme Court En Banc held that even without manifest ill motive, refusing an indigent accused's motion to transmit questioned documents to the PC Crime Laboratory infringed Section 14(2). Similarly, in [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879),[^276] the Supreme Court held that refusing to refer original prosecution exhibits in court custody to the NBI Questioned Documents Section deprived the accused of the reasonable opportunity to present his defense that due process guarantees. The accused should have been allowed supervised forensic re-examination of the prosecution-held originals.
+No, the denial violated the accused's constitutional right to compulsory process to secure the production of evidence in his behalf under Article III, Section 14(2). In [*Felongco v. Dictado*](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html),[^277] the Supreme Court En Banc held that even without manifest ill motive, refusing an indigent accused's motion to transmit questioned documents to the PC Crime Laboratory infringed Section 14(2). Similarly, in [*Marquez v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52879),[^278] the Supreme Court held that refusing to refer original prosecution exhibits in court custody to the NBI Questioned Documents Section deprived the accused of the reasonable opportunity to present his defense that due process guarantees. The accused should have been allowed supervised forensic re-examination of the prosecution-held originals.
 
 ### 2. Trial in Absentia Before Arraignment Versus Post-Arraignment Flight
 
 An Information for kidnapping for ransom is filed against A and B. A is arraigned and participates in trial until the prosecution rests, after which A jumps bail and disappears. B evades arrest from the start and is never arraigned. The trial court proceeds to try both A and B in their absence and convicts both. May both convictions be sustained under Article III, Section 14(2)?
 
-The conviction of A is valid, but the conviction of B is void. Under Article III, Section 14(2), trial in absentia may proceed only after arraignment when the accused has been duly notified and his failure to appear is unjustifiable, as explained in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html).[^277] Because A was arraigned and jumped bail, A is deemed to have waived presence at trial and received constructive notice, as held in [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521),[^278] and A loses standing to appeal while remaining at large, as held in [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html).[^279] By contrast, because B was never arraigned, trying and convicting B in absentia violates Section 14(2) and must be vacated without prejudice to B's prosecution upon arrest, following [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147).[^280]
+The conviction of A is valid, but the conviction of B is void. Under Article III, Section 14(2), trial in absentia may proceed only after arraignment when the accused has been duly notified and his failure to appear is unjustifiable, as explained in [*Republic v. Agbulos*](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html).[^279] Because A was arraigned and jumped bail, A is deemed to have waived presence at trial and received constructive notice, as held in [*Estrada v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521),[^280] and A loses standing to appeal while remaining at large, as held in [*People v. Mapalao*](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html).[^281] By contrast, because B was never arraigned, trying and convicting B in absentia violates Section 14(2) and must be vacated without prejudice to B's prosecution upon arrest, following [*People v. Caloring*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147).[^282]
 
 ### 3. Omission of a Statutory Spatial Element in an Information
 
 An accused is charged with violating the election gun ban under Section 32 of Republic Act No. 7166. The Information alleges that the accused carried a firearm in a named barangay outside his security agency's assignment area without COMELEC authority without alleging that he carried it in a public place. At trial, the prosecution proves that the accused carried the firearm along a national highway. The trial court convicts him. Is the conviction valid under Article III, Section 14(2)?
 
-No, the conviction must be reversed and the accused acquitted. Under Article III, Section 14(2), the accused has the constitutional right to be informed of the nature and cause of the accusation against him, which requires the Information to allege every essential element of the offense. In [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857),[^281] the Supreme Court held that a "public place" is an essential spatial element of Section 32 of Republic Act No. 7166 and merely naming a barangay outside an agency's area fails to allege it. Trial proof that the incident happened along a national highway cannot cure a fatally defective Information. The omission is non-waivable and requires acquittal.[^282]
+No, the conviction must be reversed and the accused acquitted. Under Article III, Section 14(2), the accused has the constitutional right to be informed of the nature and cause of the accusation against him, which requires the Information to allege every essential element of the offense. In [*Baguinon, Sr. v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69857),[^283] the Supreme Court held that a "public place" is an essential spatial element of Section 32 of Republic Act No. 7166 and merely naming a barangay outside an agency's area fails to allege it. Trial proof that the incident happened along a national highway cannot cure a fatally defective Information. The omission is non-waivable and requires acquittal.[^284]
 
 # Quotes
 
-> "In this connection, it is well settled that due process in criminal proceedings requires that (a) the court or tribunal trying the case is properly clothed with judicial power to hear and determine the matter before it; (b) that jurisdiction is lawfully acquired by it over the person of the accused; (c) that the accused is given an opportunity to be heard; and (d) that judgment is rendered only upon lawful hearing."[^283]
+> "In this connection, it is well settled that due process in criminal proceedings requires that (a) the court or tribunal trying the case is properly clothed with judicial power to hear and determine the matter before it; (b) that jurisdiction is lawfully acquired by it over the person of the accused; (c) that the accused is given an opportunity to be heard; and (d) that judgment is rendered only upon lawful hearing."[^285]
 
-> "Patently, in the Senate Committee's hearings conducted on May 7 and 22, 2024, Guo was neither indicted as an accused in a criminal proceeding, nor did the Senate have the authority to convict her as a criminal. Rather, she was merely summoned and required to provide clear and honest responses as a resource person to aid in the legislative process. The issuance of the subpoena compelling her attendance in the public hearings, as well as the succeeding order of arrest citing her in contempt was in accordance with the Senate Rules."[^284]
+> "Patently, in the Senate Committee's hearings conducted on May 7 and 22, 2024, Guo was neither indicted as an accused in a criminal proceeding, nor did the Senate have the authority to convict her as a criminal. Rather, she was merely summoned and required to provide clear and honest responses as a resource person to aid in the legislative process. The issuance of the subpoena compelling her attendance in the public hearings, as well as the succeeding order of arrest citing her in contempt was in accordance with the Senate Rules."[^286]
 
-> "In effect and also due to its long historical use as a necessary component of the constitutional presumption of innocence, the requirement to prove the guilt of an accused beyond reasonable doubt has been engrained with the status of being part of "substantive" due process. In other words, such evidentiary standard now constitutive of what a "sufficient justification for depriving a person of life, liberty, or property" should be. It is indispensable "to command the respect and confidence of the community in applications of the criminal law." Therefore, as it stands now, every fact necessary to constitute the crime with for which an accused is charged must be proven beyond reasonable doubt."[^285]
+> "In effect and also due to its long historical use as a necessary component of the constitutional presumption of innocence, the requirement to prove the guilt of an accused beyond reasonable doubt has been engrained with the status of being part of "substantive" due process. In other words, such evidentiary standard now constitutive of what a "sufficient justification for depriving a person of life, liberty, or property" should be. It is indispensable "to command the respect and confidence of the community in applications of the criminal law." Therefore, as it stands now, every fact necessary to constitute the crime with for which an accused is charged must be proven beyond reasonable doubt."[^287]
 
-> "Au contraire, dispensing with proof of criminal intent for crimes mala prohibita does not discharge the prosecution's burden of proving, beyond reasonable doubt, that the prohibited act was done by the accused intentionally.[89]"[^286]
+> "Au contraire, dispensing with proof of criminal intent for crimes mala prohibita does not discharge the prosecution's burden of proving, beyond reasonable doubt, that the prohibited act was done by the accused intentionally.[89]"[^288]
 
-> "Justice J.B.L. Reyes, writing for the Court, emphatically declared in Lozada v. Hernandez, that the “rights conferred upon accused persons to participate in preliminary investigations concerning themselves depend upon the provisions of law by which such rights are specifically secured, rather than upon the phrase ‘due process of law’.” This reiterates Justice Jose P. Laurel’s oft-quoted pronouncement in Hashim v. Boncan that “the right to a preliminary investigation is statutory, not constitutional.” In short, the rights of a respondent in a preliminary investigation are merely statutory rights, not constitutional due process rights. An investigation to determine probable cause for the filing of an information does not initiate a criminal action so as to trigger into operation Section 14(2), Article III of the Constitution. It is the filing of a complaint or information in court that initiates a criminal action."[^287]
+> "Justice J.B.L. Reyes, writing for the Court, emphatically declared in Lozada v. Hernandez, that the “rights conferred upon accused persons to participate in preliminary investigations concerning themselves depend upon the provisions of law by which such rights are specifically secured, rather than upon the phrase ‘due process of law’.” This reiterates Justice Jose P. Laurel’s oft-quoted pronouncement in Hashim v. Boncan that “the right to a preliminary investigation is statutory, not constitutional.” In short, the rights of a respondent in a preliminary investigation are merely statutory rights, not constitutional due process rights. An investigation to determine probable cause for the filing of an information does not initiate a criminal action so as to trigger into operation Section 14(2), Article III of the Constitution. It is the filing of a complaint or information in court that initiates a criminal action."[^289]
 
-> "However, the prosecution cannot seek refuge in the presumption of regularity in the performance of duties of law enforcement. The Constitution's emphasis on the right to be presumed innocent cannot be undermined by merely applying the rule of presumption of regularity. The burden of proof still lies with the prosecution to prove guilt beyond reasonable doubt, regardless of any presumption of regularity. In circumstances of reasonable doubt, the constitutionally protected presumption of innocence must prevail."[^288]
+> "However, the prosecution cannot seek refuge in the presumption of regularity in the performance of duties of law enforcement. The Constitution's emphasis on the right to be presumed innocent cannot be undermined by merely applying the rule of presumption of regularity. The burden of proof still lies with the prosecution to prove guilt beyond reasonable doubt, regardless of any presumption of regularity. In circumstances of reasonable doubt, the constitutionally protected presumption of innocence must prevail."[^290]
 
-> "The right to counsel must be more than just the presence of a lawyer in the courtroom or the mere propounding of standard questions and objections. The right to counsel means that the accused is amply accorded legal assistance extended by a counsel who commits himself to the cause for the defense and acts accordingly. The right assumes an active involvement by the lawyer in the proceedings, particularly at the trial of the case, his bearing constantly in mind of the basic rights of the accused, his being well-versed on the case, and his knowing the fundamental procedures, essential laws and existing jurisprudence. The right of an accused to counsel finds substance in the performance by the lawyer of his sworn duty of fidelity to his client. Tersely put, it means an efficient and truly decisive legal assistance and not a simple perfunctory representation."[^289]
+> "The right to counsel must be more than just the presence of a lawyer in the courtroom or the mere propounding of standard questions and objections. The right to counsel means that the accused is amply accorded legal assistance extended by a counsel who commits himself to the cause for the defense and acts accordingly. The right assumes an active involvement by the lawyer in the proceedings, particularly at the trial of the case, his bearing constantly in mind of the basic rights of the accused, his being well-versed on the case, and his knowing the fundamental procedures, essential laws and existing jurisprudence. The right of an accused to counsel finds substance in the performance by the lawyer of his sworn duty of fidelity to his client. Tersely put, it means an efficient and truly decisive legal assistance and not a simple perfunctory representation."[^291]
 
-> "Coupled with the presumption that counsel’s performance was reasonable under the circumstances, as long as the trial was fair in that the accused was accorded due process by means of an effective assistance of counsel, then the constitutional requirement that an accused shall have the right to be heard by himself and counsel is satisfied."[^290]
+> "Coupled with the presumption that counsel’s performance was reasonable under the circumstances, as long as the trial was fair in that the accused was accorded due process by means of an effective assistance of counsel, then the constitutional requirement that an accused shall have the right to be heard by himself and counsel is satisfied."[^292]
 
-> "In the same breath, the choice of counsel by the accused in a criminal prosecution is not a plenary one. If the chosen counsel deliberately makes himself scarce, the court is not precluded from appointing a de oficio counsel whom it considers competent and independent to enable the trial to proceed until the counsel of choice enters his appearance. Otherwise, the pace of a criminal prosecution will be entirely dictated by the accused to the detriment of the eventual resolution of the case."[^291]
+> "In the same breath, the choice of counsel by the accused in a criminal prosecution is not a plenary one. If the chosen counsel deliberately makes himself scarce, the court is not precluded from appointing a de oficio counsel whom it considers competent and independent to enable the trial to proceed until the counsel of choice enters his appearance. Otherwise, the pace of a criminal prosecution will be entirely dictated by the accused to the detriment of the eventual resolution of the case."[^293]
 
-> "Hence, while the information may be sufficient for purposes of stating the cause and the crime an accused is charged, the allegations may still be inadequate for purposes of enabling him to properly plead and prepare for trial."[^292]
+> "Hence, while the information may be sufficient for purposes of stating the cause and the crime an accused is charged, the allegations may still be inadequate for purposes of enabling him to properly plead and prepare for trial."[^294]
 
-> "What determines the real nature and cause of accusation against an accused is the actual recital of facts stated in the information or complaint and not the caption or preamble of the information or complaint nor the specification of the provision of law alleged to have been violated, they being conclusions of law. An incorrect caption is not a fatal mistake."[^293]
+> "What determines the real nature and cause of accusation against an accused is the actual recital of facts stated in the information or complaint and not the caption or preamble of the information or complaint nor the specification of the provision of law alleged to have been violated, they being conclusions of law. An incorrect caption is not a fatal mistake."[^295]
 
-> "The present case squarely falls under these exceptions. The failure of petitioners' counsel to timely invoke their constitutional right to a speedy trial before the RTC constitutes gross negligence, which directly led to the prolonged deprivation of petitioners' liberty and fundamental rights. Such negligence cannot be equated to petitioners' mere acquiescence to the delay or a voluntary waiver of the right. Petitioners, being laypersons unfamiliar with the intricacies of the law and court procedures, cannot be expected to assert and protect their legal rights with the same competence and diligence as members of the Bar. Without a final verdict from the court, petitioners remain ordinary citizens seeking justice through the legal system. Thus, to deny them the protection of their constitutional right on the sole basis of their counsel's negligence would be a grave injustice to the very essence of the courts of justice, which are mandated to dispense justice efficiently and fairly."[^294]
+> "The present case squarely falls under these exceptions. The failure of petitioners' counsel to timely invoke their constitutional right to a speedy trial before the RTC constitutes gross negligence, which directly led to the prolonged deprivation of petitioners' liberty and fundamental rights. Such negligence cannot be equated to petitioners' mere acquiescence to the delay or a voluntary waiver of the right. Petitioners, being laypersons unfamiliar with the intricacies of the law and court procedures, cannot be expected to assert and protect their legal rights with the same competence and diligence as members of the Bar. Without a final verdict from the court, petitioners remain ordinary citizens seeking justice through the legal system. Thus, to deny them the protection of their constitutional right on the sole basis of their counsel's negligence would be a grave injustice to the very essence of the courts of justice, which are mandated to dispense justice efficiently and fairly."[^296]
 
-> "The procedure for taking depositions in criminal cases recognizes the prosecution's right to preserve testimonial evidence and prove its case despite the unavailability of its witness. It cannot, however, give license to prosecutorial indifference or unseemly involvement in a prosecution witness' absence from trial. To rule otherwise would effectively deprive the accused of his fundamental right to be confronted with the witnesses against him."[^295]
+> "The procedure for taking depositions in criminal cases recognizes the prosecution's right to preserve testimonial evidence and prove its case despite the unavailability of its witness. It cannot, however, give license to prosecutorial indifference or unseemly involvement in a prosecution witness' absence from trial. To rule otherwise would effectively deprive the accused of his fundamental right to be confronted with the witnesses against him."[^297]
 
-> "Indubitably, the constitutional rights of Cristina and Julius are equally safeguarded. The parameters laid down by the trial court are sufficient in detail ensuring that Mary Jane will give her testimony under oath to deter lying by the threat of perjury charge. She is still subjected to cross-examination so as to determine the presence of any falsehood in her testimony. Lastly, the guidelines enable the trial court judge to observe her demeanor as a witness and assess her credibility."[^296]
+> "Indubitably, the constitutional rights of Cristina and Julius are equally safeguarded. The parameters laid down by the trial court are sufficient in detail ensuring that Mary Jane will give her testimony under oath to deter lying by the threat of perjury charge. She is still subjected to cross-examination so as to determine the presence of any falsehood in her testimony. Lastly, the guidelines enable the trial court judge to observe her demeanor as a witness and assess her credibility."[^298]
 
-> "Art. III, §14(2) of the Constitution authorizing trials in absentia allows the accused to be absent at the trial but not at certain stages of the proceedings, to wit: (a) at arraignment and plea, whether of innocence or of guilt, (b) during trial whenever necessary for identification purposes, and (c) at the promulgation of sentence, unless it is for a light offense, in which case the accused may appear by counsel or representative. At such stages of the proceedings, his presence is required and cannot be waived. As pointed out in Borja v. Mendoza, in an opinion by Justice, later Chief Justice, Enrique Fernando, there can be no trial in absentia unless the accused has been arraigned."[^297]
+> "Art. III, §14(2) of the Constitution authorizing trials in absentia allows the accused to be absent at the trial but not at certain stages of the proceedings, to wit: (a) at arraignment and plea, whether of innocence or of guilt, (b) during trial whenever necessary for identification purposes, and (c) at the promulgation of sentence, unless it is for a light offense, in which case the accused may appear by counsel or representative. At such stages of the proceedings, his presence is required and cannot be waived. As pointed out in Borja v. Mendoza, in an opinion by Justice, later Chief Justice, Enrique Fernando, there can be no trial in absentia unless the accused has been arraigned."[^299]
 
-> "The doctrine laid down in that case has been modified by the Bill of Rights, which now allows trial in absentia. Now the prisoner cannot by simply escaping thwart his continued prosecution and possibly eventual conviction provided only that: a) he has been arraigned; b) he has been duly notified of the trial; and c) his failure to appear is unjustified."[^298]
+> "The doctrine laid down in that case has been modified by the Bill of Rights, which now allows trial in absentia. Now the prisoner cannot by simply escaping thwart his continued prosecution and possibly eventual conviction provided only that: a) he has been arraigned; b) he has been duly notified of the trial; and c) his failure to appear is unjustified."[^300]
 
 # Tips
 
@@ -925,7 +943,7 @@ No, the conviction must be reversed and the accused acquitted. Under Article III
 > [!TIP]
 > **Speedy Trial Checklist**
 > 1. **Weigh all four factors:** Length of delay, reasons for delay, assertion of the right and prejudice are balanced together ([*Villareal v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/25535), [*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886) and [*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140)). Counting days alone does not decide the claim.
-> 2. **Check the statutory clock:** Compare the gap after arraignment with the 80-day limit under Rule 119 and Republic Act No. 8493, as the Supreme Court did with the 111-day delay in [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186).
+> 2. **Identify the applicable clocks:** Check the deadline for starting trial and, separately, the limit measured from the first day of trial under Rule 119. Apply any shorter governing period and record the basis for any exclusions. Do not use the historical 80-day limit in [*People v. Hernandez*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186) as the deadline for a current case.
 > 3. **Trace who caused the delay:** Delay caused or sought by the defense defeats the claim ([*Ismael v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68886)). Counsel's gross negligence in failing to invoke the right is not the accused's waiver ([*Dela Cruz v. People*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70140)).
 > 4. **Name the correct provision:** Use Section 14(2) for delay in a criminal trial and Section 16 for delay before investigating or administrative bodies ([*Cagang v. Sandiganbayan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64581)).
 
@@ -1004,246 +1022,248 @@ No, the conviction must be reversed and the accused acquitted. Under Article III
 [^56]: Id.
 [^57]: Supra note 44.
 [^58]: [*People v. Hernandez*, G.R. NOS. 154218 & 154372, August 28, 2006](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43186).
-[^59]: [*Abadia v. Court of Appeals*, G.R. No. 105597, September 23, 1994](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html).
-[^60]: [*Marcos v. Sandiganbayan*, G.R. No. 126995, October 6, 1998](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467).
-[^61]: Id.
-[^62]: [*Go v. People*, G.R. No. 185527, July 18, 2012](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069).
+[^59]: [Revised Rules of Criminal Procedure, Rule 119, Sections 1-4](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/369).
+[^60]: [Republic Act No. 8493, Sections 6, 7 and 9](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4634).
+[^61]: [*Abadia v. Court of Appeals*, G.R. No. 105597, September 23, 1994](https://lawphil.net/judjuris/juri1994/sep1994/gr_105597_1994.html).
+[^62]: [*Marcos v. Sandiganbayan*, G.R. No. 126995, October 6, 1998](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36467).
 [^63]: Id.
-[^64]: [*People v. Sergio*, G.R. No. 240053, October 9, 2019](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855).
-[^65]: Supra note 62.
-[^66]: Supra note 64.
-[^67]: [*People v. Estibal*, G.R. No. 208749, November 26, 2014](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625).
-[^68]: Id.
-[^69]: [*People v. Ortillas*, G.R. No. 137666, May 20, 2004](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256).
+[^64]: [*Go v. People*, G.R. No. 185527, July 18, 2012](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55069).
+[^65]: Id.
+[^66]: [*People v. Sergio*, G.R. No. 240053, October 9, 2019](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65855).
+[^67]: Supra note 64.
+[^68]: Supra note 66.
+[^69]: [*People v. Estibal*, G.R. No. 208749, November 26, 2014](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/58625).
 [^70]: Id.
-[^71]: [*Kim Liong v. People*, G.R. No. 200630, June 4, 2018](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209).
-[^72]: Supra note 2.
-[^73]: Id.
-[^74]: [*Felongco v. Dictado*, A.M. No. RTJ-86-50, June 28, 1993](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html).
+[^71]: [*People v. Ortillas*, G.R. No. 137666, May 20, 2004](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46256).
+[^72]: Id.
+[^73]: [*Kim Liong v. People*, G.R. No. 200630, June 4, 2018](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64209).
+[^74]: Supra note 2.
 [^75]: Id.
-[^76]: [*Tanenggee v. People*, G.R. No. 179448, June 26, 2013](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947).
-[^77]: [*Republic v. Agbulos*, G.R. No. 73875, May 18, 1993](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html).
-[^78]: [*Visbal v. Vanilla*, A.M. No. MTJ-06-1651 (Formerly OCA IPI No. 04-1576-MTJ), April 7, 2009](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058).
-[^79]: Supra note 77.
-[^80]: [*People v. Caloring*, G.R. No. 250980, March 15, 2022](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147).
-[^81]: [*Lavides v. Court of Appeals*, G.R. No. 129670, February 1, 2000](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093).
-[^82]: Id.
-[^83]: [*Estrada v. People*, G.R. NO. 162371, August 25, 2005](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521).
-[^84]: [*People v. Mapalao*, G.R. No. 92415, May 14, 1991](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html).
-[^85]: Supra note 78.
-[^86]: Supra note 77.
-[^87]: Id.
-[^88]: Id.
-[^89]: Supra note 24.
-[^90]: Supra note 7.
-[^91]: Id.
-[^92]: Id.
+[^76]: [*Felongco v. Dictado*, A.M. No. RTJ-86-50, June 28, 1993](https://lawphil.net/judjuris/juri1993/jun1993/am_rtj-86-50_1993.html).
+[^77]: Id.
+[^78]: [*Tanenggee v. People*, G.R. No. 179448, June 26, 2013](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55947).
+[^79]: [*Republic v. Agbulos*, G.R. No. 73875, May 18, 1993](https://lawphil.net/judjuris/juri1993/may1993/gr_73875_1993.html).
+[^80]: [*Visbal v. Vanilla*, A.M. No. MTJ-06-1651 (Formerly OCA IPI No. 04-1576-MTJ), April 7, 2009](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49058).
+[^81]: Supra note 79.
+[^82]: [*People v. Caloring*, G.R. No. 250980, March 15, 2022](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68147).
+[^83]: [*Lavides v. Court of Appeals*, G.R. No. 129670, February 1, 2000](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/51093).
+[^84]: Id.
+[^85]: [*Estrada v. People*, G.R. NO. 162371, August 25, 2005](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/42521).
+[^86]: [*People v. Mapalao*, G.R. No. 92415, May 14, 1991](https://lawphil.net/judjuris/juri1991/may1991/gr_92415_1991.html).
+[^87]: Supra note 80.
+[^88]: Supra note 79.
+[^89]: Id.
+[^90]: Id.
+[^91]: Supra note 24.
+[^92]: Supra note 7.
 [^93]: Id.
 [^94]: Id.
 [^95]: Id.
 [^96]: Id.
 [^97]: Id.
-[^98]: Supra note 9.
+[^98]: Id.
 [^99]: Id.
-[^100]: Supra note 11.
+[^100]: Supra note 9.
 [^101]: Id.
-[^102]: Supra note 12.
+[^102]: Supra note 11.
 [^103]: Id.
-[^104]: Supra note 13.
+[^104]: Supra note 12.
 [^105]: Id.
-[^106]: Supra note 4.
+[^106]: Supra note 13.
 [^107]: Id.
-[^108]: Supra note 2.
+[^108]: Supra note 4.
 [^109]: Id.
-[^110]: Supra note 15.
+[^110]: Supra note 2.
 [^111]: Id.
-[^112]: Supra note 16.
+[^112]: Supra note 15.
 [^113]: Id.
-[^114]: Supra note 17.
+[^114]: Supra note 16.
 [^115]: Id.
-[^116]: Supra note 21.
+[^116]: Supra note 17.
 [^117]: Id.
-[^118]: Id.
+[^118]: Supra note 21.
 [^119]: Id.
 [^120]: Id.
 [^121]: Id.
 [^122]: Id.
-[^123]: Supra note 29.
+[^123]: Id.
 [^124]: Id.
-[^125]: Supra note 28.
+[^125]: Supra note 29.
 [^126]: Id.
-[^127]: Id.
+[^127]: Supra note 28.
 [^128]: Id.
 [^129]: Id.
 [^130]: Id.
 [^131]: Id.
-[^132]: Supra note 26.
+[^132]: Id.
 [^133]: Id.
-[^134]: Supra note 24.
+[^134]: Supra note 26.
 [^135]: Id.
-[^136]: Supra note 32.
+[^136]: Supra note 24.
 [^137]: Id.
-[^138]: Supra note 31.
+[^138]: Supra note 32.
 [^139]: Id.
-[^140]: Supra note 36.
+[^140]: Supra note 31.
 [^141]: Id.
-[^142]: Supra note 38.
+[^142]: Supra note 36.
 [^143]: Id.
-[^144]: Supra note 40.
+[^144]: Supra note 38.
 [^145]: Id.
-[^146]: Supra note 42.
+[^146]: Supra note 40.
 [^147]: Id.
-[^148]: Supra note 44.
+[^148]: Supra note 42.
 [^149]: Id.
-[^150]: Supra note 45.
+[^150]: Supra note 44.
 [^151]: Id.
-[^152]: Supra note 46.
+[^152]: Supra note 45.
 [^153]: Id.
-[^154]: Supra note 47.
+[^154]: Supra note 46.
 [^155]: Id.
-[^156]: Supra note 49.
+[^156]: Supra note 47.
 [^157]: Id.
-[^158]: Supra note 53.
+[^158]: Supra note 49.
 [^159]: Id.
-[^160]: Supra note 34.
+[^160]: Supra note 53.
 [^161]: Id.
-[^162]: Supra note 58.
+[^162]: Supra note 34.
 [^163]: Id.
-[^164]: Supra note 59.
+[^164]: Supra note 58.
 [^165]: Id.
-[^166]: Supra note 60.
+[^166]: Supra note 61.
 [^167]: Id.
 [^168]: Supra note 62.
 [^169]: Id.
 [^170]: Supra note 64.
-[^171]: Supra note 62.
-[^172]: Supra note 64.
-[^173]: Supra note 71.
-[^174]: Id.
-[^175]: Supra note 67.
+[^171]: Id.
+[^172]: Supra note 66.
+[^173]: Supra note 64.
+[^174]: Supra note 66.
+[^175]: Supra note 73.
 [^176]: Id.
 [^177]: Supra note 69.
 [^178]: Id.
-[^179]: Supra note 76.
+[^179]: Supra note 71.
 [^180]: Id.
-[^181]: Supra note 74.
+[^181]: Supra note 78.
 [^182]: Id.
-[^183]: Supra note 81.
+[^183]: Supra note 76.
 [^184]: Id.
 [^185]: Supra note 83.
 [^186]: Id.
-[^187]: Supra note 80.
+[^187]: Supra note 85.
 [^188]: Id.
-[^189]: Supra note 84.
+[^189]: Supra note 82.
 [^190]: Id.
-[^191]: Supra note 78.
+[^191]: Supra note 86.
 [^192]: Id.
-[^193]: Supra note 77.
+[^193]: Supra note 80.
 [^194]: Id.
-[^195]: Supra note 36.
-[^196]: Supra note 13.
-[^197]: Supra note 32.
-[^198]: Supra note 76.
-[^199]: Supra note 26.
-[^200]: Supra note 81.
-[^201]: Supra note 31.
-[^202]: Supra note 49.
-[^203]: Supra note 59.
-[^204]: Supra note 60.
-[^205]: Supra note 58.
-[^206]: Supra note 34.
-[^207]: Supra note 44.
-[^208]: Supra note 77.
-[^209]: Supra note 24.
-[^210]: Supra note 58.
-[^211]: Supra note 53.
-[^212]: Supra note 62.
-[^213]: Supra note 64.
-[^214]: Supra note 38.
-[^215]: Supra note 42.
-[^216]: Supra note 21.
-[^217]: Supra note 11.
-[^218]: Supra note 13.
-[^219]: Supra note 71.
-[^220]: Supra note 69.
-[^221]: Supra note 36.
-[^222]: Supra note 74.
-[^223]: Supra note 80.
-[^224]: Supra note 40.
-[^225]: Supra note 46.
-[^226]: Supra note 83.
-[^227]: Supra note 67.
-[^228]: Supra note 17.
-[^229]: Supra note 47.
-[^230]: Supra note 64.
-[^231]: Supra note 17.
-[^232]: Supra note 84.
-[^233]: Supra note 77.
-[^234]: Supra note 74.
-[^235]: Supra note 59.
-[^236]: Supra note 47.
-[^237]: Supra note 60.
-[^238]: Supra note 24.
-[^239]: Supra note 26.
-[^240]: Supra note 81.
-[^241]: Supra note 45.
-[^242]: Supra note 28.
-[^243]: Supra note 69.
-[^244]: Supra note 32.
-[^245]: Supra note 83.
-[^246]: Supra note 58.
-[^247]: Supra note 4.
-[^248]: Supra note 31.
-[^249]: Supra note 2.
-[^250]: Supra note 34.
-[^251]: Supra note 62.
-[^252]: Supra note 46.
-[^253]: Supra note 76.
-[^254]: Supra note 67.
-[^255]: Supra note 11.
-[^256]: Supra note 36.
-[^257]: Supra note 12.
-[^258]: Supra note 16.
-[^259]: Supra note 71.
-[^260]: Supra note 13.
-[^261]: Supra note 49.
-[^262]: Supra note 64.
-[^263]: Supra note 62.
-[^264]: Supra note 42.
-[^265]: Supra note 80.
-[^266]: Supra note 44.
-[^267]: Supra note 9.
-[^268]: Supra note 29.
-[^269]: Supra note 40.
-[^270]: Supra note 21.
-[^271]: Supra note 38.
-[^272]: Supra note 15.
-[^273]: Supra note 7.
-[^274]: Supra note 53.
-[^275]: Supra note 74.
-[^276]: Supra note 2.
-[^277]: Supra note 77.
-[^278]: Supra note 83.
-[^279]: Supra note 84.
-[^280]: Supra note 80.
-[^281]: Supra note 38.
-[^282]: Id.
-[^283]: Supra note 2.
-[^284]: Supra note 7.
-[^285]: Supra note 9.
-[^286]: Supra note 21.
-[^287]: Supra note 11.
-[^288]: Supra note 15.
-[^289]: Supra note 24.
-[^290]: Supra note 28.
-[^291]: Supra note 32.
-[^292]: Supra note 36.
-[^293]: Supra note 47.
-[^294]: Supra note 53.
-[^295]: Supra note 62.
-[^296]: Supra note 64.
-[^297]: Supra note 81.
-[^298]: Supra note 77.
+[^195]: Supra note 79.
+[^196]: Id.
+[^197]: Supra note 36.
+[^198]: Supra note 13.
+[^199]: Supra note 32.
+[^200]: Supra note 78.
+[^201]: Supra note 26.
+[^202]: Supra note 83.
+[^203]: Supra note 31.
+[^204]: Supra note 49.
+[^205]: Supra note 61.
+[^206]: Supra note 62.
+[^207]: Supra note 58.
+[^208]: Supra note 34.
+[^209]: Supra note 44.
+[^210]: Supra note 79.
+[^211]: Supra note 24.
+[^212]: Supra note 58.
+[^213]: Supra note 53.
+[^214]: Supra note 64.
+[^215]: Supra note 66.
+[^216]: Supra note 38.
+[^217]: Supra note 42.
+[^218]: Supra note 21.
+[^219]: Supra note 11.
+[^220]: Supra note 13.
+[^221]: Supra note 73.
+[^222]: Supra note 71.
+[^223]: Supra note 36.
+[^224]: Supra note 76.
+[^225]: Supra note 82.
+[^226]: Supra note 40.
+[^227]: Supra note 46.
+[^228]: Supra note 85.
+[^229]: Supra note 69.
+[^230]: Supra note 17.
+[^231]: Supra note 47.
+[^232]: Supra note 66.
+[^233]: Supra note 17.
+[^234]: Supra note 86.
+[^235]: Supra note 79.
+[^236]: Supra note 76.
+[^237]: Supra note 61.
+[^238]: Supra note 47.
+[^239]: Supra note 62.
+[^240]: Supra note 24.
+[^241]: Supra note 26.
+[^242]: Supra note 83.
+[^243]: Supra note 45.
+[^244]: Supra note 28.
+[^245]: Supra note 71.
+[^246]: Supra note 32.
+[^247]: Supra note 85.
+[^248]: Supra note 58.
+[^249]: Supra note 4.
+[^250]: Supra note 31.
+[^251]: Supra note 2.
+[^252]: Supra note 34.
+[^253]: Supra note 64.
+[^254]: Supra note 46.
+[^255]: Supra note 78.
+[^256]: Supra note 69.
+[^257]: Supra note 11.
+[^258]: Supra note 36.
+[^259]: Supra note 12.
+[^260]: Supra note 16.
+[^261]: Supra note 73.
+[^262]: Supra note 13.
+[^263]: Supra note 49.
+[^264]: Supra note 66.
+[^265]: Supra note 64.
+[^266]: Supra note 42.
+[^267]: Supra note 82.
+[^268]: Supra note 44.
+[^269]: Supra note 9.
+[^270]: Supra note 29.
+[^271]: Supra note 40.
+[^272]: Supra note 21.
+[^273]: Supra note 38.
+[^274]: Supra note 15.
+[^275]: Supra note 7.
+[^276]: Supra note 53.
+[^277]: Supra note 76.
+[^278]: Supra note 2.
+[^279]: Supra note 79.
+[^280]: Supra note 85.
+[^281]: Supra note 86.
+[^282]: Supra note 82.
+[^283]: Supra note 38.
+[^284]: Id.
+[^285]: Supra note 2.
+[^286]: Supra note 7.
+[^287]: Supra note 9.
+[^288]: Supra note 21.
+[^289]: Supra note 11.
+[^290]: Supra note 15.
+[^291]: Supra note 24.
+[^292]: Supra note 28.
+[^293]: Supra note 32.
+[^294]: Supra note 36.
+[^295]: Supra note 47.
+[^296]: Supra note 53.
+[^297]: Supra note 64.
+[^298]: Supra note 66.
+[^299]: Supra note 83.
+[^300]: Supra note 79.
 
 ---
 
