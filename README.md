@@ -115,6 +115,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Civil Code, Article 2154 | [Solutio Indebiti](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2154.md) |
 | Civil Code, Article 2176 | [Quasi-Delicts](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2176.md) |
 | Civil Code, Article 2177 | [Quasi-Delict, Criminal Negligence and Double Recovery](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2177.md) |
+| Civil Code, Article 2179 | [Plaintiff's Negligence and Contributory Negligence](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2179.md) |
 | Civil Code, Article 2180 | [Vicarious liability](03-civil-law/civil-code/book-4-title-17-extra-contractual-obligations/art-2180.md) |
 | Civil Code, Article 2199 | [Actual or compensatory damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2199.md) |
 | Civil Code, Article 2200 | [Actual loss and lost profits](03-civil-law/civil-code/book-4-title-18-damages-1/art-2200.md) |
