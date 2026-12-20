@@ -123,6 +123,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Civil Code, Article 2202 | [Natural and probable consequences in crimes and quasi-delicts](03-civil-law/civil-code/book-4-title-18-damages-1/art-2202.md) |
 | Civil Code, Article 2208 | [Attorney's fees and litigation expenses](03-civil-law/civil-code/book-4-title-18-damages-1/art-2208.md) |
 | Civil Code, Article 2209 | [Indemnity for Delay in Monetary Obligations and Legal Interest](03-civil-law/civil-code/book-4-title-18-damages-1/art-2209.md) |
+| Civil Code, Article 2217 | [Moral Damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2217.md) |
 | Family Code, Article 1 | [Definition and nature of marriage](03-civil-law/family-code/title-01-marriage/art-001.md) |
 | Family Code, Article 2 | [Essential requisites of marriage](03-civil-law/family-code/title-01-marriage/art-002.md) |
 | Family Code, Article 3 | [Formal requisites of marriage](03-civil-law/family-code/title-01-marriage/art-003.md) |
