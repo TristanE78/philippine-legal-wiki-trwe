@@ -128,6 +128,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Civil Code, Article 2221 | [Nominal Damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2221.md) |
 | Civil Code, Article 2224 | [Temperate or Moderate Damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2224.md) |
 | Civil Code, Article 2226 | [Liquidated Damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2226.md) |
+| Civil Code, Article 2229 | [Exemplary or Corrective Damages](03-civil-law/civil-code/book-4-title-18-damages-1/art-2229.md) |
 | Family Code, Article 1 | [Definition and nature of marriage](03-civil-law/family-code/title-01-marriage/art-001.md) |
 | Family Code, Article 2 | [Essential requisites of marriage](03-civil-law/family-code/title-01-marriage/art-002.md) |
 | Family Code, Article 3 | [Formal requisites of marriage](03-civil-law/family-code/title-01-marriage/art-003.md) |
