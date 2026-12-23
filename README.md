@@ -142,6 +142,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Revised Penal Code, Article 100 | [Civil liability arising from crime](06-criminal-law/revised-penal-code/book-1-title-05-civil-liability/art-100.md) |
 | Revised Penal Code, Article 124 | [Arbitrary detention](06-criminal-law/revised-penal-code/book-2-title-02-crimes-against-the-fundamental-laws-of-t/art-124.md) |
 | Revised Penal Code, Article 148 | [Direct assault](06-criminal-law/revised-penal-code/book-2-title-03-crimes-against-public-order/art-148.md) |
+| Revised Penal Code, Article 246 | [Parricide](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-246.md) |
 | Revised Penal Code, Article 248 | [Murder](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-248.md) |
 | Revised Penal Code, Article 266-A | [Rape](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-266a.md) |
 | Revised Penal Code, Article 315 | [Swindling (Estafa)](06-criminal-law/revised-penal-code/book-2-title-10-crimes-against-property/art-315.md) |
