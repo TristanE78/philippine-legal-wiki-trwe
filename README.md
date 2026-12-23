@@ -152,3 +152,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Revised Penal Code, Article 353 | [Definition of libel](06-criminal-law/revised-penal-code/book-2-title-13-crimes-against-honor/art-353.md) |
 | RA 10175, Section 4 | [Cybercrime offenses and cyberlibel](06-criminal-law/cybercrime-prevention-act-of-2012-ra-10175/chapter-02-punishable-acts/sec-04.md) |
 | Rules of Court, Rule 2, Section 2 | [Cause of action, defined](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-02-cause-of-action-defined.md) |
+| Rules of Court, Rule 2, Section 4 | [Splitting a single cause of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-04-splitting-a-single-cause-of-action-effect-of.md) |
