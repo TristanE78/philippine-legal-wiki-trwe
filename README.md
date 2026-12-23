@@ -145,6 +145,7 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Revised Penal Code, Article 246 | [Parricide](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-246.md) |
 | Revised Penal Code, Article 248 | [Murder](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-248.md) |
 | Revised Penal Code, Article 249 | [Homicide](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-249.md) |
+| Revised Penal Code, Article 263 | [Serious Physical Injuries](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-263.md) |
 | Revised Penal Code, Article 266-A | [Rape](06-criminal-law/revised-penal-code/book-2-title-08-crimes-against-persons/art-266a.md) |
 | Revised Penal Code, Article 315 | [Swindling (Estafa)](06-criminal-law/revised-penal-code/book-2-title-10-crimes-against-property/art-315.md) |
 | Revised Penal Code, Article 320 | [Destructive arson](06-criminal-law/revised-penal-code/book-2-title-10-crimes-against-property/art-320.md) |
