@@ -155,3 +155,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 2, Section 3 | [One suit for a single cause of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-03-one-suit-for-a-single-cause-of-action.md) |
 | Rules of Court, Rule 2, Section 4 | [Splitting a single cause of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-04-splitting-a-single-cause-of-action-effect-of.md) |
 | Rules of Court, Rule 2, Section 6 | [Misjoinder of causes of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-06-misjoinder-of-causes-of-action.md) |
+| Rules of Court, Rule 3, Section 1 | [Who may be parties; plaintiff and defendant](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-01-who-may-be-parties-plaintiff-and-defendant.md) |
