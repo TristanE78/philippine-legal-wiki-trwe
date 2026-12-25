@@ -157,3 +157,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 2, Section 5 | [Joinder of causes of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-05-joinder-of-causes-of-action.md) |
 | Rules of Court, Rule 2, Section 6 | [Misjoinder of causes of action](07-remedial-law/civil-procedure/rule-02-cause-of-action/sec-06-misjoinder-of-causes-of-action.md) |
 | Rules of Court, Rule 3, Section 1 | [Who may be parties; plaintiff and defendant](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-01-who-may-be-parties-plaintiff-and-defendant.md) |
+| Rules of Court, Rule 3, Section 2 | [Parties in interest](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-02-parties-in-interest.md) |
