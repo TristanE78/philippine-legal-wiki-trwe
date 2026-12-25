@@ -161,3 +161,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 3, Section 7 | [Compulsory joinder of indispensable parties](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-07-compulsory-joinder-of-indispensable-parties.md) |
 | Rules of Court, Rule 3, Section 8 | [Necessary party](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-08-necessary-party.md) |
 | Rules of Court, Rule 3, Section 11 | [Misjoinder and non-joinder of parties](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-11-misjoinder-and-non-joinder-of-parties.md) |
+| Rules of Court, Rule 3, Section 12 | [Class suit](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-12-class-suit.md) |
