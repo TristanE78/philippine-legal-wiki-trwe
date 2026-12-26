@@ -13,7 +13,7 @@ review_status: reviewed
 publication_approved: true
 generated:
   by: claude/claude-opus-5-6
-  at: "2026-12-25T22:31:05Z"
+  at: "2026-12-26T23:15:12Z"
 sources:
   - id: "civil-procedure-2019"
     title: "2019 Amendments to the 1997 Rules of Civil Procedure, A.M. No. 19-10-20-SC"
@@ -797,66 +797,69 @@ The complaint failed on two requisites. The injury of each plaintiff differed in
 
 ### [*Legaspi v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69570): Missing Proof of the Class
 
-After the May 9, 2022 elections, a signature campaign document called the APELA asked for a manual recount of the votes in Pangasinan. The Commission on Elections replied through its Law Department on May 31 and July 7, 2022 with guidance on the proper procedures. Legaspi and 31 other petitioners then went directly to the Supreme Court by certiorari and mandamus. They described the case as a class suit for more than 71,000 voters who had signed the APELA. They attached only its first page and left out the signature pages.[^191]
+After the May 9, 2022 elections, a signature campaign document called the APELA asked for a manual recount of the votes in Pangasinan. The Commission on Elections replied through its Law Department on May 31 and July 7, 2022 with guidance on the proper procedures. Legaspi and 31 other petitioners then went directly to the Supreme Court by certiorari and mandamus. They filed it as a class suit for all voters of Pangasinan who were allegedly denied their rights. They claimed to represent more than 71,000 voters who had signed the APELA. They attached only its first page and left out the signature pages.[^191]
 
-The Supreme Court dismissed the petition on several grounds. One of them was that the case could not be designated as a class suit under Rule 3, Section 12:[^192]
+The size of the class was disputed. The Commission on Elections argued that 32 petitioners from nine cities and municipalities could not represent 2,096,936 registered voters from all 48 cities and municipalities of the province. The petitioners replied that they represented the interests of 72,000 voters who had signed the APELA.[^192] The Supreme Court did not decide the issue by comparing these numbers. It relied on the lack of proof of the class and of authority to represent the signatories.[^193]
+
+The Supreme Court dismissed the petition on several grounds. One of them was that the case could not be designated as a class suit under Rule 3, Section 12:[^194]
 
 1. Without the signature pages, the Supreme Court could not determine whether the voters were so numerous that joinder was impracticable.
 2. It also could not determine whether the petitioners were sufficiently numerous or representative of the class.
 3. Signing the campaign document did not automatically make a voter a participant in the court case. The supposed representatives needed sufficient authorization.
 4. The Supreme Court could not speculate on how many of the voters wanted the petition litigated on their behalf.
 
-The other grounds included defective verification, lack of legal standing, lack of an actual case and the unavailability of mandamus. The class suit ruling is therefore one of several reasons for the dismissal. It shows that proof of the class must be attached and not merely described.[^193]
+The other grounds were defective verification, lack of legal standing, lack of an actual case or controversy, failure to exhaust administrative remedies and the unavailability of both certiorari and mandamus. The class suit ruling is therefore one of several reasons for the dismissal. The ruling on verification is discussed under [Rule 7, Section 4](../rule-07-parts-and-contents-of-a-pleading/sec-04-verification.md). It shows that proof of the class must be attached and not merely described.[^195]
 
 ## Related Provisions
 
 | Provision | Relationship to Rule 3, Section 12 | Supporting Case |
 |---|---|---|
-| [Rule 3, Section 1 (Who may be parties)](sec-01-who-may-be-parties-plaintiff-and-defendant.md) | Limits parties to natural or juridical persons and entities authorized by law. An unincorporated group may rely on Section 12 if members sue for the rest | [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) [^194] |
-| [Rule 3, Section 2 (Parties in interest)](sec-02-parties-in-interest.md) | Requires a plaintiff who stands to be benefited or injured by the judgment. A person with no interest cannot represent a class | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^195] and [*Sulo ng Bayan, Inc. v. Gregorio Araneta, Inc.*](https://lawphil.net/judjuris/juri1976/aug1976/gr_31061_1976.html) [^196] |
-| [Rule 3, Section 3 (Representatives as parties)](sec-03-representatives-as-parties.md) | Governs suits by an authorized representative for persons whose rights are separate | [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) [^197] and [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) [^198] |
-| [Rule 3, Section 6 (Permissive joinder of parties)](sec-06-permissive-joinder-of-parties.md) | Allows persons with separate claims from the same transaction or series of transactions to join in one complaint | [*In Re: Request of the Heirs of the Passengers of the Doña Paz*](https://lawphil.net/judjuris/juri1988/mar1988/am_88-1-646-0_1988.html) [^199] and [*Cadalin v. Philippine Overseas Employment Administration's Administrator*](https://lawphil.net/judjuris/juri1994/dec1994/gr_104776_1994.html) [^200] |
-| [Rule 3, Section 7 (Compulsory joinder of indispensable parties)](sec-07-compulsory-joinder-of-indispensable-parties.md) | States the general rule to which a class suit is an exception | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^201] |
-| [Rule 3, Section 11 (Misjoinder and non-joinder of parties)](sec-11-misjoinder-and-non-joinder-of-parties.md) | Allows the court to drop plaintiffs who were improperly joined as a class | [*Ortigas & Company, Limited Partnership v. Ruiz*](https://lawphil.net/judjuris/juri1987/mar1987/gr_l-33952_1987.html) [^202] |
-| [Rule 3, Section 15 (Entity without juridical personality as defendant)](sec-15-entity-without-juridical-personality-as-defendant.md) | Allows persons who are not organized as a juridical entity to be sued under their common name | [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) [^203] |
-| [Rule 3, Section 16 (Death of party and duty of counsel)](sec-16-death-of-party-duty-of-counsel.md) | Governs substitution by heirs or legal representatives. Class members must intervene instead | [*Gonzales v. Philippine Amusement and Gaming Corporation*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46439) [^204] |
-| [Rule 3, Section 21 (Indigent party)](sec-21-indigent-party.md) | Governs exemption from fees. The older rule on pauper litigants was Section 22 | [*Acar v. Rosal*](https://lawphil.net/judjuris/juri1967/mar1967/gr_l-21707_1967.html) [^205] and [*Bulig-Bulig Kita Kamag-Anak Association v. Sulpicio Lines, Inc.*](https://lawphil.net/judjuris/juri1989/may1989/gr_84750_1989.html) [^206] |
-| Rule 8, Section 4 (Capacity) | Requires a pleading to state facts on capacity to sue or authority to sue as a representative | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^207] and [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) [^208] |
-| Rule 19 (Intervention) | Requires a legal interest in the litigation. Section 12 separately grants the right to a party in interest | [*Francisco, Jr. v. House of Representatives*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/47018) [^209] |
-| Rule 141, Section 1 (Payment of fees) | Requires full payment of docket fees upon filing | [*National Power Corporation v. Abdo*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68976) [^210] |
-| 1987 Constitution, Article II, Section 16 | Protects the right to a balanced and healthful ecology that was enforced through a class suit | [*Oposa v. Factoran, Jr.*](https://lawphil.net/judjuris/juri1993/jul1993/gr_101083_1993.html) [^211] |
-| Labor Code, Article 242 | Allows a legitimate labor organization to sue in its registered name | [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) [^212] |
+| [Rule 3, Section 1 (Who may be parties)](sec-01-who-may-be-parties-plaintiff-and-defendant.md) | Limits parties to natural or juridical persons and entities authorized by law. An unincorporated group may rely on Section 12 if members sue for the rest | [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) [^196] |
+| [Rule 3, Section 2 (Parties in interest)](sec-02-parties-in-interest.md) | Requires a plaintiff who stands to be benefited or injured by the judgment. A person with no interest cannot represent a class | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^197] and [*Sulo ng Bayan, Inc. v. Gregorio Araneta, Inc.*](https://lawphil.net/judjuris/juri1976/aug1976/gr_31061_1976.html) [^198] |
+| [Rule 3, Section 3 (Representatives as parties)](sec-03-representatives-as-parties.md) | Governs suits by an authorized representative for persons whose rights are separate | [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) [^199] and [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) [^200] |
+| [Rule 3, Section 6 (Permissive joinder of parties)](sec-06-permissive-joinder-of-parties.md) | Allows persons with separate claims from the same transaction or series of transactions to join in one complaint | [*In Re: Request of the Heirs of the Passengers of the Doña Paz*](https://lawphil.net/judjuris/juri1988/mar1988/am_88-1-646-0_1988.html) [^201] and [*Cadalin v. Philippine Overseas Employment Administration's Administrator*](https://lawphil.net/judjuris/juri1994/dec1994/gr_104776_1994.html) [^202] |
+| [Rule 3, Section 7 (Compulsory joinder of indispensable parties)](sec-07-compulsory-joinder-of-indispensable-parties.md) | States the general rule to which a class suit is an exception | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^203] |
+| [Rule 3, Section 11 (Misjoinder and non-joinder of parties)](sec-11-misjoinder-and-non-joinder-of-parties.md) | Allows the court to drop plaintiffs who were improperly joined as a class | [*Ortigas & Company, Limited Partnership v. Ruiz*](https://lawphil.net/judjuris/juri1987/mar1987/gr_l-33952_1987.html) [^204] |
+| [Rule 3, Section 15 (Entity without juridical personality as defendant)](sec-15-entity-without-juridical-personality-as-defendant.md) | Allows persons who are not organized as a juridical entity to be sued under their common name | [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) [^205] |
+| [Rule 3, Section 16 (Death of party and duty of counsel)](sec-16-death-of-party-duty-of-counsel.md) | Governs substitution by heirs or legal representatives. Class members must intervene instead | [*Gonzales v. Philippine Amusement and Gaming Corporation*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46439) [^206] |
+| [Rule 3, Section 21 (Indigent party)](sec-21-indigent-party.md) | Governs exemption from fees. The older rule on pauper litigants was Section 22 | [*Acar v. Rosal*](https://lawphil.net/judjuris/juri1967/mar1967/gr_l-21707_1967.html) [^207] and [*Bulig-Bulig Kita Kamag-Anak Association v. Sulpicio Lines, Inc.*](https://lawphil.net/judjuris/juri1989/may1989/gr_84750_1989.html) [^208] |
+| [Rule 7, Section 4 (Verification)](../rule-07-parts-and-contents-of-a-pleading/sec-04-verification.md) | Governs the verification of a class suit petition that must be verified. The affiants need personal knowledge or authentic documents | [*Legaspi v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69570) [^209] |
+| Rule 8, Section 4 (Capacity) | Requires a pleading to state facts on capacity to sue or authority to sue as a representative | [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) [^210] and [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) [^211] |
+| Rule 19 (Intervention) | Requires a legal interest in the litigation. Section 12 separately grants the right to a party in interest | [*Francisco, Jr. v. House of Representatives*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/47018) [^212] |
+| Rule 141, Section 1 (Payment of fees) | Requires full payment of docket fees upon filing | [*National Power Corporation v. Abdo*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68976) [^213] |
+| 1987 Constitution, Article II, Section 16 | Protects the right to a balanced and healthful ecology that was enforced through a class suit | [*Oposa v. Factoran, Jr.*](https://lawphil.net/judjuris/juri1993/jul1993/gr_101083_1993.html) [^214] |
+| Labor Code, Article 242 | Allows a legitimate labor organization to sue in its registered name | [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) [^215] |
 
 ## Key Cases
 
 The cases are listed by date. Full facts and dispositions are in the Case Discussions above.
 
-- [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) (1947): Members of an unincorporated association must all be parties unless some of them sue as representatives under Section 12 or the rule on common names applies.[^213]
-- [*Dimayuga v. Court of Industrial Relations*](https://lawphil.net/judjuris/juri1957/may1957/gr_l-10213_1957.html) (1957): A case does not become a class suit through a verbal statement of counsel during a hearing.[^214]
-- [*Valencia v. City of Dumaguete*](https://lawphil.net/judjuris/juri1962/aug1962/gr_l-17799_1962.html) (1962): Refund claims are separate because each payor may recover only what he personally paid.[^215]
-- [*Magdalena Estate, Inc. v. Kapisanan ng mga Manggagawa sa Magdalena Estate, Inc.*](https://lawphil.net/judjuris/juri1963/may1963/gr_l-18336_1963.html) (1963): Substantial compliance was enough in an industrial court that was not bound by technical rules of evidence.[^216]
-- [*Acar v. Rosal*](https://lawphil.net/judjuris/juri1967/mar1967/gr_l-21707_1967.html) (1967): The named plaintiffs in a class suit bear the docket fee and their own indigence is enough for exemption.[^217]
-- [*Mathay v. The Consolidated Bank and Trust Company*](https://lawphil.net/judjuris/juri1974/aug1974/gr_l_23136_1974.html) (1974): The complaint must state the common subject matter, the class and its number. A common question of law is not a common interest.[^218]
-- [*Sulo ng Bayan, Inc. v. Gregorio Araneta, Inc.*](https://lawphil.net/judjuris/juri1976/aug1976/gr_31061_1976.html) (1976): A corporation with no interest in the land of its members cannot represent them in a class suit.[^219]
-- [*Federation of Free Farmers v. Court of Appeals*](https://lawphil.net/judjuris/juri1981/sep1981/gr_41161_1981.html) (1981): Numerous plantation laborers properly sued as a class for their statutory share in sugar proceeds.[^220]
-- [*Lakas ng Manggagawang Makabayan (LAKAS) v. Marcelo Enterprises*](https://lawphil.net/judjuris/juri1982/nov1982/gr_l-38258_1982.html) (1982): When a federation has no authority to sue, the complaint should be amended so that the aggrieved employees may continue.[^221]
-- [*Ortigas & Company, Limited Partnership v. Ruiz*](https://lawphil.net/judjuris/juri1987/mar1987/gr_l-33952_1987.html) (1987): Occupants of separate portions of land have no common interest. Only the principal plaintiff may remain.[^222]
-- [*Legarda v. Savellano*](https://lawphil.net/judjuris/juri1988/feb1988/gr_l-38892_1988.html) (1988): Members of the same class are substantially the same parties for purposes of res judicata.[^223]
-- [*In Re: Request of the Heirs of the Passengers of the Doña Paz*](https://lawphil.net/judjuris/juri1988/mar1988/am_88-1-646-0_1988.html) (1988): A class suit needs only one right that belongs in common to many. Separate claims for damages call for permissive joinder.[^224]
-- [*Bulig-Bulig Kita Kamag-Anak Association v. Sulpicio Lines, Inc.*](https://lawphil.net/judjuris/juri1989/may1989/gr_84750_1989.html) (1989): A class suit on liability followed by individual suits for damages is not allowed.[^225]
-- [*Oposa v. Factoran, Jr.*](https://lawphil.net/judjuris/juri1993/jul1993/gr_101083_1993.html) (1993): Minors may sue as a class for themselves, their generation and succeeding generations to protect the right to a balanced and healthful ecology.[^226]
-- [*Cadalin v. Philippine Overseas Employment Administration's Administrator*](https://lawphil.net/judjuris/juri1994/dec1994/gr_104776_1994.html) (1994): Workers with different contracts and places of work do not form a class. They may at most join as plaintiffs.[^227]
-- [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) (1996): A union case on separate causes of action of employees is a representative suit and not a class suit.[^228]
-- [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) (1996): Courts must exercise utmost caution. The requisites must be alleged and proved and not first raised on review.[^229]
-- [*Francisco, Jr. v. House of Representatives*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/47018) (2003): A citizens' class suit fails when divergent issues show that not all interests can be represented.[^230]
-- [*Gonzales v. Philippine Amusement and Gaming Corporation*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46439) (2004): Class members should intervene and not seek substitution after the death of the named petitioner.[^231]
-- [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) (2005): A petition by only one party is not a class suit but may be a representative suit.[^232]
-- [*Banda v. Ermita*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/53874) (2010): Three factors determine fair and adequate representation. Conflict within the class defeats a class suit.[^233]
-- [*Juana Complex I Homeowners Association, Inc. v. Fil-Estate Land, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33143) (2012): The closure of a road was of common interest to all commuters and motorists who used it.[^234]
-- [*Provincial Bus Operators Association of the Philippines v. Department of Labor and Employment*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64411) (2018): An association should show special reasons for suing by itself rather than through a class suit of its members.[^235]
-- [*Maynilad Water and Services, Inc. v. National Water Resources Board*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68742) (2021): There must at least be a showing that the members could not have sued as a class.[^236]
-- [*National Power Corporation v. Abdo*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68976) (2023): The trial court must determine the sufficiency of the parties. Different kinds of property damage are not a common subject matter.[^237]
-- [*Legaspi v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69570) (2024): The class must be proved. Signing a campaign document does not authorize court representation.[^238]
+- [*Anti-Chinese League of the Philippines v. Felix*](https://lawphil.net/judjuris/juri1947/feb1947/gr_l-998_1947.html) (1947): Members of an unincorporated association must all be parties unless some of them sue as representatives under Section 12 or the rule on common names applies.[^216]
+- [*Dimayuga v. Court of Industrial Relations*](https://lawphil.net/judjuris/juri1957/may1957/gr_l-10213_1957.html) (1957): A case does not become a class suit through a verbal statement of counsel during a hearing.[^217]
+- [*Valencia v. City of Dumaguete*](https://lawphil.net/judjuris/juri1962/aug1962/gr_l-17799_1962.html) (1962): Refund claims are separate because each payor may recover only what he personally paid.[^218]
+- [*Magdalena Estate, Inc. v. Kapisanan ng mga Manggagawa sa Magdalena Estate, Inc.*](https://lawphil.net/judjuris/juri1963/may1963/gr_l-18336_1963.html) (1963): Substantial compliance was enough in an industrial court that was not bound by technical rules of evidence.[^219]
+- [*Acar v. Rosal*](https://lawphil.net/judjuris/juri1967/mar1967/gr_l-21707_1967.html) (1967): The named plaintiffs in a class suit bear the docket fee and their own indigence is enough for exemption.[^220]
+- [*Mathay v. The Consolidated Bank and Trust Company*](https://lawphil.net/judjuris/juri1974/aug1974/gr_l_23136_1974.html) (1974): The complaint must state the common subject matter, the class and its number. A common question of law is not a common interest.[^221]
+- [*Sulo ng Bayan, Inc. v. Gregorio Araneta, Inc.*](https://lawphil.net/judjuris/juri1976/aug1976/gr_31061_1976.html) (1976): A corporation with no interest in the land of its members cannot represent them in a class suit.[^222]
+- [*Federation of Free Farmers v. Court of Appeals*](https://lawphil.net/judjuris/juri1981/sep1981/gr_41161_1981.html) (1981): Numerous plantation laborers properly sued as a class for their statutory share in sugar proceeds.[^223]
+- [*Lakas ng Manggagawang Makabayan (LAKAS) v. Marcelo Enterprises*](https://lawphil.net/judjuris/juri1982/nov1982/gr_l-38258_1982.html) (1982): When a federation has no authority to sue, the complaint should be amended so that the aggrieved employees may continue.[^224]
+- [*Ortigas & Company, Limited Partnership v. Ruiz*](https://lawphil.net/judjuris/juri1987/mar1987/gr_l-33952_1987.html) (1987): Occupants of separate portions of land have no common interest. Only the principal plaintiff may remain.[^225]
+- [*Legarda v. Savellano*](https://lawphil.net/judjuris/juri1988/feb1988/gr_l-38892_1988.html) (1988): Members of the same class are substantially the same parties for purposes of res judicata.[^226]
+- [*In Re: Request of the Heirs of the Passengers of the Doña Paz*](https://lawphil.net/judjuris/juri1988/mar1988/am_88-1-646-0_1988.html) (1988): A class suit needs only one right that belongs in common to many. Separate claims for damages call for permissive joinder.[^227]
+- [*Bulig-Bulig Kita Kamag-Anak Association v. Sulpicio Lines, Inc.*](https://lawphil.net/judjuris/juri1989/may1989/gr_84750_1989.html) (1989): A class suit on liability followed by individual suits for damages is not allowed.[^228]
+- [*Oposa v. Factoran, Jr.*](https://lawphil.net/judjuris/juri1993/jul1993/gr_101083_1993.html) (1993): Minors may sue as a class for themselves, their generation and succeeding generations to protect the right to a balanced and healthful ecology.[^229]
+- [*Cadalin v. Philippine Overseas Employment Administration's Administrator*](https://lawphil.net/judjuris/juri1994/dec1994/gr_104776_1994.html) (1994): Workers with different contracts and places of work do not form a class. They may at most join as plaintiffs.[^230]
+- [*Liana's Supermarket v. National Labor Relations Commission*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33760) (1996): A union case on separate causes of action of employees is a representative suit and not a class suit.[^231]
+- [*Board of Optometry v. Colet*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33962) (1996): Courts must exercise utmost caution. The requisites must be alleged and proved and not first raised on review.[^232]
+- [*Francisco, Jr. v. House of Representatives*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/47018) (2003): A citizens' class suit fails when divergent issues show that not all interests can be represented.[^233]
+- [*Gonzales v. Philippine Amusement and Gaming Corporation*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/46439) (2004): Class members should intervene and not seek substitution after the death of the named petitioner.[^234]
+- [*Manila International Airport Authority v. Rivera Village Lessee Homeowners Association, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43700) (2005): A petition by only one party is not a class suit but may be a representative suit.[^235]
+- [*Banda v. Ermita*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/53874) (2010): Three factors determine fair and adequate representation. Conflict within the class defeats a class suit.[^236]
+- [*Juana Complex I Homeowners Association, Inc. v. Fil-Estate Land, Inc.*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/33143) (2012): The closure of a road was of common interest to all commuters and motorists who used it.[^237]
+- [*Provincial Bus Operators Association of the Philippines v. Department of Labor and Employment*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64411) (2018): An association should show special reasons for suing by itself rather than through a class suit of its members.[^238]
+- [*Maynilad Water and Services, Inc. v. National Water Resources Board*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68742) (2021): There must at least be a showing that the members could not have sued as a class.[^239]
+- [*National Power Corporation v. Abdo*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68976) (2023): The trial court must determine the sufficiency of the parties. Different kinds of property damage are not a common subject matter.[^240]
+- [*Legaspi v. Commission on Elections*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69570) (2024): The class must be proved. Signing a campaign document does not authorize court representation.[^241]
 
 ## Suggested Answers
 
@@ -880,33 +883,33 @@ Atty. Cruz files an original petition for prohibition as a purported class suit 
 
 # Quotes
 
-> "It is only during the hearing of December 21, 1953 when petitioners were about to rest their case that counsel made the verbal manifestation that he was submitting the case as a class suit"[^239]
+> "It is only during the hearing of December 21, 1953 when petitioners were about to rest their case that counsel made the verbal manifestation that he was submitting the case as a class suit"[^242]
 
-> "The interest that appellants, plaintiffs and intervenors, and the CMI stockholders had in the subject matter of this suit — the portion of stocks offering of the Bank left unsubscribed by CMI stockholders who failed to exercise their right to subscribe on or before January 15, 1963 — was several, not common or general in the sense required by the statute. Each one of the appellants and the CMI stockholders had determinable interest; each one had a right, if any, only to his respective portion of the stocks. No one of them had any right to, or any interest in, the stock to which another was entitled."[^240]
+> "The interest that appellants, plaintiffs and intervenors, and the CMI stockholders had in the subject matter of this suit — the portion of stocks offering of the Bank left unsubscribed by CMI stockholders who failed to exercise their right to subscribe on or before January 15, 1963 — was several, not common or general in the sense required by the statute. Each one of the appellants and the CMI stockholders had determinable interest; each one had a right, if any, only to his respective portion of the stocks. No one of them had any right to, or any interest in, the stock to which another was entitled."[^243]
 
-> "Under the first requisite, the person who sues must have an interest in the controversy, common with those for whom he sues, and there must be that unity of interest between him and all such other persons which would entitle them to maintain the action if suit was brought by them jointly."[^241]
+> "Under the first requisite, the person who sues must have an interest in the controversy, common with those for whom he sues, and there must be that unity of interest between him and all such other persons which would entitle them to maintain the action if suit was brought by them jointly."[^244]
 
-> "What makes the situation a proper case for a class suit is the circumstance that there is only one right or cause of action pertaining or belonging in common to many persons, not separately or severally to distinct individuals."[^242]
+> "What makes the situation a proper case for a class suit is the circumstance that there is only one right or cause of action pertaining or belonging in common to many persons, not separately or severally to distinct individuals."[^245]
 
-> "Where there is a multiplicity of such parties, each must show such lack, in propria persona as it were."[^243]
+> "Where there is a multiplicity of such parties, each must show such lack, in propria persona as it were."[^246]
 
-> "Before going any further, We must first focus on some procedural matters. Petitioners instituted Civil Case No. 90-777 as a class suit. The original defendant and the present respondents did not take issue with this matter. Nevertheless, We hereby rule that the said civil case is indeed a class suit. The subject matter of the complaint is of common and general interest not just to several, but to all citizens of the Philippines. Consequently, since the parties are so numerous, it, becomes impracticable, if not totally impossible, to bring all of them before the court. We likewise declare that the plaintiffs therein are numerous and representative enough to ensure the full protection of all concerned interests. Hence, all the requisites for the filing of a valid class suit under Section 12, Rule 3 of the Revised Rules of Court are present both in the said civil case and in the instant petition, the latter being but an incident to the former."[^244]
+> "Before going any further, We must first focus on some procedural matters. Petitioners instituted Civil Case No. 90-777 as a class suit. The original defendant and the present respondents did not take issue with this matter. Nevertheless, We hereby rule that the said civil case is indeed a class suit. The subject matter of the complaint is of common and general interest not just to several, but to all citizens of the Philippines. Consequently, since the parties are so numerous, it, becomes impracticable, if not totally impossible, to bring all of them before the court. We likewise declare that the plaintiffs therein are numerous and representative enough to ensure the full protection of all concerned interests. Hence, all the requisites for the filing of a valid class suit under Section 12, Rule 3 of the Revised Rules of Court are present both in the said civil case and in the instant petition, the latter being but an incident to the former."[^247]
 
-> "Courts must exercise utmost caution before allowing a class suit, which is the exception to the requirement of joinder of all indispensable parties. For while no difficulty may arise if the decision secured is favorable to the plaintiffs, a quandary would result if the decision were otherwise as those who were deemed impleaded by their self-appointed representatives would certainly claim denial of due process."[^245]
+> "Courts must exercise utmost caution before allowing a class suit, which is the exception to the requirement of joinder of all indispensable parties. For while no difficulty may arise if the decision secured is favorable to the plaintiffs, a quandary would result if the decision were otherwise as those who were deemed impleaded by their self-appointed representatives would certainly claim denial of due process."[^248]
 
-> "As such, the more proper procedure would have been for them to file a Motion for Intervention as expressly provided for in Section 12, Rule 3 of the Rules of Court, and not a Motion for Substitution under Section 17 of the same rule. Ideally, such a Motion for Intervention should be filed before the possibility of abatement is raised by the death of the named/representative party (or parties) to the class suit; or where such is not possible, within a reasonable time from the death of the named or representative party."[^246]
+> "As such, the more proper procedure would have been for them to file a Motion for Intervention as expressly provided for in Section 12, Rule 3 of the Rules of Court, and not a Motion for Substitution under Section 17 of the same rule. Ideally, such a Motion for Intervention should be filed before the possibility of abatement is raised by the death of the named/representative party (or parties) to the class suit; or where such is not possible, within a reasonable time from the death of the named or representative party."[^249]
 
-> "Obviously, the petition cannot be considered a class suit under Sec. 12, Rule 3 of the Rules of Court, the requisites therefor not being present in the case, notably because the petition does not allege the existence and prove the requisites of a class suit, i.e., that the subject matter of the controversy is one of common or general interest to many persons and the parties are so numerous that it is impracticable to bring them all before the court, and because it was brought only by one party."[^247]
+> "Obviously, the petition cannot be considered a class suit under Sec. 12, Rule 3 of the Rules of Court, the requisites therefor not being present in the case, notably because the petition does not allege the existence and prove the requisites of a class suit, i.e., that the subject matter of the controversy is one of common or general interest to many persons and the parties are so numerous that it is impracticable to bring them all before the court, and because it was brought only by one party."[^250]
 
-> "Indeed, in MVRS Publications, Inc. v. Islamic Da'wah Council of the Philippines, Inc., we observed that an element of a class suit or representative suit is the adequacy of representation. In determining the question of fair and adequate representation of members of a class, the court must consider (a) whether the interest of the named party is coextensive with the interest of the other members of the class; (b) the proportion of those made a party, as it so bears, to the total membership of the class; and (c) any other factor bearing on the ability of the named party to speak for the rest of the class."[^248]
+> "Indeed, in MVRS Publications, Inc. v. Islamic Da'wah Council of the Philippines, Inc., we observed that an element of a class suit or representative suit is the adequacy of representation. In determining the question of fair and adequate representation of members of a class, the court must consider (a) whether the interest of the named party is coextensive with the interest of the other members of the class; (b) the proportion of those made a party, as it so bears, to the total membership of the class; and (c) any other factor bearing on the ability of the named party to speak for the rest of the class."[^251]
 
-> "The necessary elements for the maintenance of a class suit are: 1) the subject matter of controversy is one of common or general interest to many persons; 2) the parties affected are so numerous that it is impracticable to bring them all to court; and 3) the parties bringing the class suit are sufficiently numerous or representative of the class and can fully protect the interests of all concerned."[^249]
+> "The necessary elements for the maintenance of a class suit are: 1) the subject matter of controversy is one of common or general interest to many persons; 2) the parties affected are so numerous that it is impracticable to bring them all to court; and 3) the parties bringing the class suit are sufficiently numerous or representative of the class and can fully protect the interests of all concerned."[^252]
 
-> "In other words, the association should show special reasons for bringing the action themselves rather than as a class suit, allowed when the subject matter of the controversy is one of common or general interest to many persons. In a class suit, a number of the members of the class are permitted to sue and to defend for the benefit of all the members so long as they are sufficiently numerous and representative of the class to which they belong."[^250]
+> "In other words, the association should show special reasons for bringing the action themselves rather than as a class suit, allowed when the subject matter of the controversy is one of common or general interest to many persons. In a class suit, a number of the members of the class are permitted to sue and to defend for the benefit of all the members so long as they are sufficiently numerous and representative of the class to which they belong."[^253]
 
-> "A plain reading of the cited rule enjoins the trial court to determine the sufficiency of the parties, both in terms of numbers and representation to fully protect the interests of all concerned."[^251]
+> "A plain reading of the cited rule enjoins the trial court to determine the sufficiency of the parties, both in terms of numbers and representation to fully protect the interests of all concerned."[^254]
 
-> "Here, Legaspi, et al. allege that they are representing more than 71,000 voters from the Province of Pangasinan who signed the APELA and had the same filed before COMELEC for appropriate action. The problem with this assertion is that Legaspi, et al. failed to attach the APELA's signature pages for the Court's verification. The Court, thus, cannot make an adequate determination as to whether the parties affected are so numerous that it is impracticable to join them all to the present proceedings, or even as to whether Legaspi, et al. are sufficiently numerous or representative of the supposed class they represent, or that they can fully protect the interests of all concerned. Moreover, participation in the APELA's signature campaign does not automatically equate to any signatory's participation in the present proceedings without sufficient authorization for their supposed representatives to do so. The Court cannot speculate as to how many of the supposed 71,000 or more voters from Pangasinan actually desire to have the instant petition litigated on their behalf. With no sufficient basis for the Court's consideration, the instant petition cannot be designated as a class suit vis-à-vis the signatories to the APELA."[^252]
+> "Here, Legaspi, et al. allege that they are representing more than 71,000 voters from the Province of Pangasinan who signed the APELA and had the same filed before COMELEC for appropriate action. The problem with this assertion is that Legaspi, et al. failed to attach the APELA's signature pages for the Court's verification. The Court, thus, cannot make an adequate determination as to whether the parties affected are so numerous that it is impracticable to join them all to the present proceedings, or even as to whether Legaspi, et al. are sufficiently numerous or representative of the supposed class they represent, or that they can fully protect the interests of all concerned. Moreover, participation in the APELA's signature campaign does not automatically equate to any signatory's participation in the present proceedings without sufficient authorization for their supposed representatives to do so. The Court cannot speculate as to how many of the supposed 71,000 or more voters from Pangasinan actually desire to have the instant petition litigated on their behalf. With no sufficient basis for the Court's consideration, the instant petition cannot be designated as a class suit vis-à-vis the signatories to the APELA."[^255]
 
 # Tips
 
@@ -1174,65 +1177,68 @@ Atty. Cruz files an original petition for prohibition as a purported class suit 
 [^191]: Supra note 32.
 [^192]: Id.
 [^193]: Id.
-[^194]: Supra note 81.
-[^195]: Supra note 2.
-[^196]: Supra note 11.
-[^197]: Supra note 66.
-[^198]: Supra note 44.
-[^199]: Supra note 3.
-[^200]: Supra note 6.
-[^201]: Supra note 2.
-[^202]: Supra note 19.
-[^203]: Supra note 81.
-[^204]: Supra note 46.
-[^205]: Supra note 50.
-[^206]: Supra note 49.
-[^207]: Supra note 2.
-[^208]: Supra note 44.
-[^209]: Supra note 4.
-[^210]: Supra note 9.
-[^211]: Supra note 25.
-[^212]: Supra note 66.
-[^213]: Supra note 81.
-[^214]: Supra note 33.
-[^215]: Supra note 21.
-[^216]: Supra note 85.
-[^217]: Supra note 50.
-[^218]: Supra note 10.
-[^219]: Supra note 11.
-[^220]: Supra note 27.
-[^221]: Supra note 63.
-[^222]: Supra note 19.
-[^223]: Supra note 55.
-[^224]: Supra note 3.
-[^225]: Supra note 49.
-[^226]: Supra note 25.
-[^227]: Supra note 6.
-[^228]: Supra note 66.
-[^229]: Supra note 2.
-[^230]: Supra note 4.
-[^231]: Supra note 46.
-[^232]: Supra note 44.
-[^233]: Supra note 7.
-[^234]: Supra note 8.
-[^235]: Supra note 68.
-[^236]: Supra note 71.
-[^237]: Supra note 9.
-[^238]: Supra note 32.
-[^239]: Supra note 33.
-[^240]: Supra note 10.
-[^241]: Supra note 11.
-[^242]: Supra note 3.
-[^243]: Id.
-[^244]: Supra note 25.
-[^245]: Supra note 2.
-[^246]: Supra note 46.
-[^247]: Supra note 44.
-[^248]: Supra note 7.
-[^249]: Supra note 8.
-[^250]: Supra note 68.
-[^251]: Supra note 9.
-[^252]: Supra note 32.
+[^194]: Id.
+[^195]: Id.
+[^196]: Supra note 81.
+[^197]: Supra note 2.
+[^198]: Supra note 11.
+[^199]: Supra note 66.
+[^200]: Supra note 44.
+[^201]: Supra note 3.
+[^202]: Supra note 6.
+[^203]: Supra note 2.
+[^204]: Supra note 19.
+[^205]: Supra note 81.
+[^206]: Supra note 46.
+[^207]: Supra note 50.
+[^208]: Supra note 49.
+[^209]: Supra note 32.
+[^210]: Supra note 2.
+[^211]: Supra note 44.
+[^212]: Supra note 4.
+[^213]: Supra note 9.
+[^214]: Supra note 25.
+[^215]: Supra note 66.
+[^216]: Supra note 81.
+[^217]: Supra note 33.
+[^218]: Supra note 21.
+[^219]: Supra note 85.
+[^220]: Supra note 50.
+[^221]: Supra note 10.
+[^222]: Supra note 11.
+[^223]: Supra note 27.
+[^224]: Supra note 63.
+[^225]: Supra note 19.
+[^226]: Supra note 55.
+[^227]: Supra note 3.
+[^228]: Supra note 49.
+[^229]: Supra note 25.
+[^230]: Supra note 6.
+[^231]: Supra note 66.
+[^232]: Supra note 2.
+[^233]: Supra note 4.
+[^234]: Supra note 46.
+[^235]: Supra note 44.
+[^236]: Supra note 7.
+[^237]: Supra note 8.
+[^238]: Supra note 68.
+[^239]: Supra note 71.
+[^240]: Supra note 9.
+[^241]: Supra note 32.
+[^242]: Supra note 33.
+[^243]: Supra note 10.
+[^244]: Supra note 11.
+[^245]: Supra note 3.
+[^246]: Id.
+[^247]: Supra note 25.
+[^248]: Supra note 2.
+[^249]: Supra note 46.
+[^250]: Supra note 44.
+[^251]: Supra note 7.
+[^252]: Supra note 8.
+[^253]: Supra note 68.
+[^254]: Supra note 9.
+[^255]: Supra note 32.
 
 ---
 ← [Misjoinder and non joinder of parties](sec-11-misjoinder-and-non-joinder-of-parties.md) · ↑ [Rule 3](overview.md) · [Alternative defendants](sec-13-alternative-defendants.md) →
