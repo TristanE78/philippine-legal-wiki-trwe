@@ -167,3 +167,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 4, Section 2 | [Venue of personal actions](07-remedial-law/civil-procedure/rule-04-venue-of-actions/sec-02-venue-of-personal-actions.md) |
 | Rules of Court, Rule 4, Section 3 | [Venue of actions against nonresidents](07-remedial-law/civil-procedure/rule-04-venue-of-actions/sec-03-venue-of-actions-against-nonresidents.md) |
 | Rules of Court, Rule 6, Section 2 | [Pleadings allowed](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-02-pleadings-allowed.md) |
+| Rules of Court, Rule 6, Section 7 | [Compulsory counterclaim](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-07-compulsory-counterclaim.md) |
