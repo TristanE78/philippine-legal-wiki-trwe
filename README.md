@@ -174,3 +174,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 7, Section 5 | [Certification against forum shopping](07-remedial-law/civil-procedure/rule-07-parts-and-contents-of-a-pleading/sec-05-certification-against-forum-shopping.md) |
 | Rules of Court, Rule 8, Section 1 | [In general](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-01-in-general.md) |
 | Rules of Court, Rule 8, Section 2 | [Alternative causes of action or defenses](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-02-alternative-causes-of-action-or-defenses.md) |
+| Rules of Court, Rule 8, Section 7 | [Action or defense based on document](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-07-action-or-defense-based-on-document.md) |
