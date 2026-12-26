@@ -165,3 +165,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 3, Section 13 | [Alternative defendants](07-remedial-law/civil-procedure/rule-03-parties-to-civil-actions/sec-13-alternative-defendants.md) |
 | Rules of Court, Rule 4, Section 1 | [Venue of real actions](07-remedial-law/civil-procedure/rule-04-venue-of-actions/sec-01-venue-of-real-actions.md) |
 | Rules of Court, Rule 4, Section 3 | [Venue of actions against nonresidents](07-remedial-law/civil-procedure/rule-04-venue-of-actions/sec-03-venue-of-actions-against-nonresidents.md) |
+| Rules of Court, Rule 6, Section 2 | [Pleadings allowed](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-02-pleadings-allowed.md) |
