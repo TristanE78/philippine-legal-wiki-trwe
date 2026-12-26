@@ -172,4 +172,5 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 6, Section 8 | [Cross-claim](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-08-cross-claim.md) |
 | Rules of Court, Rule 7, Section 4 | [Verification](07-remedial-law/civil-procedure/rule-07-parts-and-contents-of-a-pleading/sec-04-verification.md) |
 | Rules of Court, Rule 7, Section 5 | [Certification against forum shopping](07-remedial-law/civil-procedure/rule-07-parts-and-contents-of-a-pleading/sec-05-certification-against-forum-shopping.md) |
+| Rules of Court, Rule 8, Section 1 | [In general](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-01-in-general.md) |
 | Rules of Court, Rule 8, Section 2 | [Alternative causes of action or defenses](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-02-alternative-causes-of-action-or-defenses.md) |
