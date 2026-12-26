@@ -169,3 +169,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 6, Section 2 | [Pleadings allowed](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-02-pleadings-allowed.md) |
 | Rules of Court, Rule 6, Section 5 | [Defenses](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-05-defenses.md) |
 | Rules of Court, Rule 6, Section 7 | [Compulsory counterclaim](07-remedial-law/civil-procedure/rule-06-kinds-of-pleadings/sec-07-compulsory-counterclaim.md) |
+| Rules of Court, Rule 8, Section 2 | [Alternative causes of action or defenses](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-02-alternative-causes-of-action-or-defenses.md) |
