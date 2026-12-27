@@ -8,8 +8,8 @@ tags:
   - remedial-law
   - civil-procedure
   - rule-06
-status: stable
-review_status: reviewed
+status: draft
+review_status: candidate
 publication_approved: true
 generated:
   by: claude/claude-opus-5-6
@@ -392,7 +392,7 @@ A ruling that sustains the defense can end the claim for good. Under Rule 15, Se
 
 In [*Bohol Resort*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68959),[^120] the Supreme Court held that the 2019 Amendments applied to the pending case even though the Regional Trial Court had dismissed the complaint under the 1997 Rules.[^121] Quoting Rule 8, Section 12(d), the Supreme Court explained that for affirmative defenses under the first paragraph of Rule 6, Section 5(b) such as prescription, the trial court may conduct a summary hearing within 15 calendar days from the filing of the answer and must resolve those defenses within 30 calendar days from the termination of the summary hearing.[^122] If denied, affirmative defenses shall not be the subject of a motion for reconsideration or a petition for certiorari, prohibition or mandamus, but may be raised on appeal after a judgment on the merits.[^123]
 
-In [*PNB Binalbagan Branch*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68560),[^124] the Supreme Court added that under the 2019 Amendments to the 1997 Rules of Civil Procedure, prescription remains an allowable ground for a motion to dismiss under Rule 15, Section 12(a)(1). It may also be invoked as an affirmative defense in the answer under Rule 6, Section 5(b) with an optional summary hearing within the time frames in Rule 8, Section 12(d).[^125] Rule 8, Section 1 facilitates early determination of prescription by requiring parties to plead the evidence supporting or refuting their claims and defenses.[^126]
+In [*PNB Binalbagan Branch*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68560),[^124] the Supreme Court added that under the 2019 Amendments to the 1997 Rules of Civil Procedure, prescription remains an allowable ground for a motion to dismiss. The applicable provision is Rule 15, Section 12(a)(3), not Section 12(a)(1) cited in the decision.[^civil-procedure-2019] It may also be invoked as an affirmative defense in the answer under Rule 6, Section 5(b) with an optional summary hearing within the time frames in Rule 8, Section 12(d).[^125] Rule 8, Section 1 facilitates early determination of prescription by requiring parties to plead the evidence supporting or refuting their claims and defenses.[^126]
 
 Even under the summary-hearing procedure, an affirmative defense cannot justify outright dismissal when the ground for dismissal is not indubitable. In [*Bohol Resort*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68959),[^127] the trial court first dismissed the complaint for lack of cause of action. On reconsideration it changed the ground to prescription and counted ten years from December 16, 1986.[^128] The case had not reached trial.[^129] The Supreme Court affirmed the remand for a full-blown trial because determining whether reconveyance had prescribed depended on disputed facts: whether the underlying deed of sale was void (making reconveyance imprescriptible), whether extrinsic fraud was proved at trial (triggering a ten-year prescriptive period) and whether the buyer was an innocent purchaser for value.[^130] The Supreme Court also reversed an outright dismissal in [*Gatmaytan*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66314)[^131] because the issues required a full-blown trial. In [*Selerio*](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66672),[^132] it found that the action had not prescribed. It added that the trial court should have deferred the issue until after trial because the ground was not indubitable.[^133]
 
