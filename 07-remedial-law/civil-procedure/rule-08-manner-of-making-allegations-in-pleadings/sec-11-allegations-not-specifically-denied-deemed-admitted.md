@@ -8,9 +8,9 @@ tags:
   - remedial-law
   - civil-procedure
   - rule-08
-status: draft
-review_status: candidate
-publication_approved: false
+status: stable
+review_status: reviewed
+publication_approved: true
 generated:
   by: antigravity
   at: "2026-12-30T01:23:25Z"
