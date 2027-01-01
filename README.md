@@ -180,5 +180,6 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 8, Section 11 | [Allegations not specifically denied deemed admitted](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-11-allegations-not-specifically-denied-deemed-admitted.md) |
 | Rules of Court, Rule 8, Section 12 | [Affirmative defenses](07-remedial-law/civil-procedure/rule-08-manner-of-making-allegations-in-pleadings/sec-12-affirmative-defenses.md) |
 | Rules of Court, Rule 9, Section 1 | [Defenses and objections not pleaded](07-remedial-law/civil-procedure/rule-09-effect-of-failure-to-plead/sec-01-defenses-and-objections-not-pleaded.md) |
+| Rules of Court, Rule 9, Section 2 | [Compulsory counterclaim, or cross-claim, not set up barred](07-remedial-law/civil-procedure/rule-09-effect-of-failure-to-plead/sec-02-compulsory-counterclaim-or-cross-claim-not-set-up-barred.md) |
 | Rules of Court, Rule 9, Section 3 | [Default; declaration of](07-remedial-law/civil-procedure/rule-09-effect-of-failure-to-plead/sec-03-default-d-eclaration-of.md) |
 | Rules of Court, Rule 10, Section 3 | [Amendments by leave of court](07-remedial-law/civil-procedure/rule-10-amended-and-supplemental-pleadings/sec-03-amendments-by-leave-of-court.md) |
