@@ -183,3 +183,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 9, Section 2 | [Compulsory counterclaim, or cross-claim, not set up barred](07-remedial-law/civil-procedure/rule-09-effect-of-failure-to-plead/sec-02-compulsory-counterclaim-or-cross-claim-not-set-up-barred.md) |
 | Rules of Court, Rule 9, Section 3 | [Default; declaration of](07-remedial-law/civil-procedure/rule-09-effect-of-failure-to-plead/sec-03-default-d-eclaration-of.md) |
 | Rules of Court, Rule 10, Section 3 | [Amendments by leave of court](07-remedial-law/civil-procedure/rule-10-amended-and-supplemental-pleadings/sec-03-amendments-by-leave-of-court.md) |
+| Rules of Court, Rule 10, Section 5 | [No amendment necessary to conform to or authorize presentation of evidence](07-remedial-law/civil-procedure/rule-10-amended-and-supplemental-pleadings/sec-05-no-amendment-necessary-to-conform-to-or-authorize-presentation-of-evidence.md) |
