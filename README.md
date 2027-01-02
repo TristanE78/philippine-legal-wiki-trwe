@@ -186,5 +186,6 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 10, Section 5 | [No amendment necessary to conform to or authorize presentation of evidence](07-remedial-law/civil-procedure/rule-10-amended-and-supplemental-pleadings/sec-05-no-amendment-necessary-to-conform-to-or-authorize-presentation-of-evidence.md) |
 | Rules of Court, Rule 14, Section 5 | [Service in person on defendant](07-remedial-law/civil-procedure/rule-14-summons/sec-05-service-in-person-on-defendant.md) |
 | Rules of Court, Rule 14, Section 6 | [Substituted service](07-remedial-law/civil-procedure/rule-14-summons/sec-06-substituted-service.md) |
+| Rules of Court, Rule 14, Section 12 | [Service upon domestic private juridical entity](07-remedial-law/civil-procedure/rule-14-summons/sec-12-service-upon-domestic-private-juridical-entity.md) |
 | Rules of Court, Rule 14, Section 16 | [Service upon defendant whose identity or whereabouts are unknown](07-remedial-law/civil-procedure/rule-14-summons/sec-16-service-upon-defendant-whose-identity-or-whereabouts-are-unknown.md) |
 | Rules of Court, Rule 14, Section 17 | [Extraterritorial service](07-remedial-law/civil-procedure/rule-14-summons/sec-17-extraterritorial-service.md) |
