@@ -189,3 +189,4 @@ For corrections or feedback, email [ojorewrt@gmail.com](mailto:ojorewrt@gmail.co
 | Rules of Court, Rule 14, Section 12 | [Service upon domestic private juridical entity](07-remedial-law/civil-procedure/rule-14-summons/sec-12-service-upon-domestic-private-juridical-entity.md) |
 | Rules of Court, Rule 14, Section 16 | [Service upon defendant whose identity or whereabouts are unknown](07-remedial-law/civil-procedure/rule-14-summons/sec-16-service-upon-defendant-whose-identity-or-whereabouts-are-unknown.md) |
 | Rules of Court, Rule 14, Section 17 | [Extraterritorial service](07-remedial-law/civil-procedure/rule-14-summons/sec-17-extraterritorial-service.md) |
+| Rules of Court, Rule 15, Section 9 | [Omnibus motion](07-remedial-law/civil-procedure/rule-15-motions/sec-09-omnibus-motion.md) |
